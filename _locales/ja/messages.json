@@ -1,0 +1,1635 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "設定場所：$path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "内蔵アイコンで、グループにもアイコンにも選択肢を"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "グループにぴったりの図柄を選べるほか、アイコンに適した画像が見つからないときにも、新たな選択肢が加わります。メンバーはすべての内蔵アイコンを透かしなしで表示できます。"
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "検索候補の提供元を選べるように"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "検索候補の提供元として Google、Bing、Baidu を選び、設定で切り替えられます。候補の表示が気になる場合は、いつでもオフにできます。"
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "狭いメニューに、あと少しの余裕を"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "コンパクトなメニューは好きだけど、グループ名があと数文字だけ収まらない。そんなときは、新しい「追加の幅」設定で少し広げて、文字のための余裕を作れます。"
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "検索ボックスの表示を改善"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "クリエイティブ壁紙のテーマで検索候補の文字色が正しく表示されない問題と、標準テーマで検索ボックスにフォーカスすると意図しない黒い枠線が表示される問題を修正しました。"
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "クリエイティブ壁紙に「DailyPicks」が登場"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "「DailyPicks」は独自の画像提供元を使い、毎日更新されます。「設定 → テーマと壁紙 → クリエイティブ壁紙」で「DailyPicks」を選ぶと有効になります。新しいタブの右クリックメニューから画像の由来を確認したり、「元の画像を開く」を選んで高解像度の元画像を新しいタブで表示したりできます。"
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "画像の壁紙切り替えがよりスムーズに"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "新しい画像の読み込みが終わるまで現在の壁紙が表示され、その後、新しい画像が自然にフェードインします。"
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "メンバーシップ購入時に支払い方法を選ぶと支払いボタンが見える"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "支払い方法をクリックしたときに「支払いに進む」ボタンが見えない場合は、ダイアログがボタンの位置まで自動でスクロールします。"
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "固定列レイアウトのアイコンの最大サイズを誰でも設定可能に"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "1行に表示するアイコンの数と最大サイズを設定し、ウィンドウの幅が変わっても好みのレイアウトを保てます。"
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "スワイプでのグループ切り替えがよりスムーズに"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "対応ブラウザーでは、続けてスワイプしたときに次のグループへ切り替えやすくなりました。"
+  },
+  "update_promotion_changelog_title": {
+    "message": "更新情報を好きなタイミングで確認"
+  },
+  "update_promotion_changelog_description": {
+    "message": "新機能のお知らせが自動でポップアップすることはなくなりました。設定の「バージョン情報」からいつでも確認できます。よく使うグループに変更履歴アイコンを追加してバッジを有効にすると、未読の更新件数がひと目でわかります。"
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "固定列数レイアウトのドラッグ操作を改善"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "順番に並べるだけなら、ドラッグ時にほかのアイコンが自動で空いた位置を埋めます。自由に配置したい場合は、空白を残して好きな行や列に置けます。配置先のガイドを追加し、ドラッグ中にページが跳ねる問題も修正しました。アイコンのレイアウト設定で「固定列数」に切り替えてお試しください。"
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "外観プレビューとガイド"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "調整しながらホームページの見た目を確認できます。ガイドがサイズや間隔を示し、数値の説明とともに、各設定がレイアウトにどう影響するかをわかりやすく伝えます。"
+  },
+  "update_promotion_search_history_title": {
+    "message": "検索履歴"
+  },
+  "update_promotion_search_history_description": {
+    "message": "最近の検索を5件保存し、クリックで再検索できます。履歴は端末内にのみ保存されます。「設定 → 検索」で有効にできます。"
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "アイコン名を非表示"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "シンプルモードでアイコン名を非表示にし、文字が占めるスペースを減らせます。「設定 → 外観 → アイコンの外観 → スタイル」で有効にできます。"
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "アイコンサイズの上限"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "固定列数レイアウトのアイコンサイズに上限を設定して、ワイド画面でも好みの大きさを保てます。"
+  },
+  "adjust_preview_size_limit": {
+    "message": "最大サイズ：$size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "上限に到達"
+  },
+  "icon_max_size": {
+    "message": "最大サイズ"
+  },
+  "adjust_preview_shared_width": {
+    "message": "利用可能な領域が基準 · 検索ボックスとアイコン配置に適用"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "検索ボックスで利用可能な領域が基準"
+  },
+  "adjust_preview_standard_size": {
+    "message": "標準サイズ $size$ が基準",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "表示幅の 1/$columns$ を基準とし、最大サイズを上限とします",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "現在のアイコンの高さが基準です"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "現在の「大きさ」は $size$% で、残りの横方向のスペースは $remaining$% です",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "残りの横方向のスペースを列間に均等に分けた幅が基準です"
+  },
+  "wallpaper_compression_title": {
+    "message": "画像のサイズが上限を超えています"
+  },
+  "wallpaper_compression_description": {
+    "message": "壁紙のスムーズな読み込みを維持するため、画像サイズの上限を 2.5 MB にしています。ご自身で画像を圧縮して再アップロードするか、自動圧縮をご利用ください。自動圧縮により画質や解像度が低下する場合があります。透明な部分は白色になります。"
+  },
+  "wallpaper_compression_confirm": {
+    "message": "自動圧縮"
+  },
+  "export_to_bookmarks": {
+    "message": "ブックマークにエクスポート"
+  },
+  "bookmarks_export_description": {
+    "message": "すべてのグループのウェブサイトアイコンをブラウザーのブックマークにエクスポートします。グループ、名前、URL、順序は保持されますが、アイコンの外観データは含まれません。"
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "アカウントを作成してログインすると、ウェブサイトのグループと設定を複数の端末間で同期できます。新しいアカウントを作成してログインすると、この端末のウェブサイトのグループと設定がクラウドに完全にバックアップされます。"
+  },
+  "bookmarks_export_folder_name": {
+    "message": "フォルダー名"
+  },
+  "bookmarks_export_name_required": {
+    "message": "フォルダー名を入力してください。"
+  },
+  "bookmarks_export_permission_required": {
+    "message": "エクスポートするにはブラウザーのブックマークへのアクセスを許可してください。"
+  },
+  "bookmarks_export_create_failed": {
+    "message": "エクスポート先のフォルダーを作成できませんでした。ブックマークの権限を確認して再試行してください。"
+  },
+  "bookmarks_export_completed": {
+    "message": "エクスポート完了"
+  },
+  "bookmarks_export_partial": {
+    "message": "エクスポートが一部完了"
+  },
+  "bookmarks_export_total": {
+    "message": "検出"
+  },
+  "bookmarks_export_added": {
+    "message": "追加済み"
+  },
+  "bookmarks_export_filtered": {
+    "message": "スキップ"
+  },
+  "bookmarks_export_failed": {
+    "message": "失敗"
+  },
+  "bookmarks_export_location": {
+    "message": "ブックマークツールバーの先頭に「$folder$」を作成しました。",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "エクスポートにはアイコンの外観データは含まれません。拡張機能内部の機能へのショートカットはエクスポートされません。"
+  },
+  "bookmarks_export_view": {
+    "message": "ブックマークを表示"
+  },
+  "bookmarks_export_download": {
+    "message": "ブックマークファイルをダウンロード"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "$shortcut$ でブックマークマネージャーを開き、ブックマークツールバー内のエクスポートしたフォルダーを確認してください。",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "追加されなかった項目"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "追加されなかった項目はありません"
+  },
+  "bookmarks_export_reason": {
+    "message": "理由"
+  },
+  "bookmarks_export_internal": {
+    "message": "拡張機能内部の機能へのショートカット"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "グループのフォルダー作成に失敗したため未追加"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "追加失敗"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "グループのフォルダー「$group$」を作成できませんでした。",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "ブックマークマネージャーを開けませんでした。ブラウザーのメニューから確認してください。"
+  },
+  "bookmarks_export_done": {
+    "message": "完了"
+  },
+  "bookmarks_export_submit": {
+    "message": "エクスポート"
+  },
+  "wallpaper_blur": { "message": "壁紙のぼかし" },
+  "standby_page_blur": { "message": "待機ページのぼかし" },
+  "manually_adjust_blur_amount": { "message": "ぼかしの強さを手動で調整" },
+  "wallpaper_blur_percentage": { "message": "ぼかしの強さ" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "オフの場合は、事前にぼかした画像を使用して負荷を抑えます。オンにすると、ぼかしの強さをリアルタイムで調整してより自然な仕上がりにできますが、処理負荷が増える場合があります。"
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "オフの場合は、既定のぼかしの強さを使用します。オンにすると、ぼかしの強さをリアルタイムで調整できます。動く壁紙のリアルタイムぼかしは、処理負荷を増やす場合があります。"
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "月額会員はバスに1回乗るくらい、\n年間会員は平日のランチ1食くらいの料金。\nお気に入りの風景を毎日に。"
+  },
+  "feature_promotion_got_it": { "message": "わかりました" },
+  "extension_name": {
+    "message": "MONKNOW 新しいタブ - パーソナライズされたパネル"
+  },
+  "extension_desc": {
+    "message": "Webサイトリンクのグループ管理、リアルタイムのクラウド同期、ダークテーマに対応した、夢に見た新しいタブです。"
+  },
+  "wallpaper_tag_animated": { "message": "アニメーション" },
+  "wallpaper_tag_random": { "message": "ランダム生成" },
+  "wallpaper_tag_daily_update": { "message": "毎日更新" },
+  "wallpaper_tag_independent_source": { "message": "独自の画像ソース" },
+  "creative_wallpaper": { "message": "クリエイティブ壁紙" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · 会員特典を先行体験",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "会員特典のお知らせを閉じる"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "会員ではない状態でクリエイティブ壁紙をお試し中のため、ホームページに会員特典のお知らせが表示されています。\n非表示にするには、「設定 → テーマと壁紙 → 壁紙」で公式壁紙、ローカル壁紙、または単色背景に切り替えてください。会員になると、このお知らせは自動的に非表示になります。"
+  },
+  "explore_membership_benefits": { "message": "会員特典をもっと見る" },
+  "creative_wallpaper_trial_description": {
+    "message": "会員登録前でもクリエイティブ壁紙をお試しいただけます。使用中はホームページに会員特典へのリンクが表示されます。"
+  },
+  "page_colors_follow_wallpaper": { "message": "ページの配色を壁紙に合わせる" },
+  "icon_colors_follow_wallpaper": {
+    "message": "アイコンの配色を壁紙に合わせる"
+  },
+  "wallpaper_koi_pond": { "message": "錦鯉の池" },
+  "wallpaper_tides": { "message": "潮汐" },
+  "wallpaper_tides_palette_blue": { "message": "空色" },
+  "wallpaper_tides_palette_lagoon": { "message": "碧海" },
+  "wallpaper_tides_palette_dusk": { "message": "夕暮れ" },
+  "wallpaper_clouds": { "message": "雲" },
+  "wallpaper_paper_landscape": { "message": "紙上の遠山" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "水墨" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "青緑" },
+  "wallpaper_paper_landscape_palette_smoky_purple": { "message": "霞紫" },
+  "palette": { "message": "配色" },
+  "wallpaper_koi_pond_palette_jade": { "message": "翡翠" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "晴天" },
+  "wallpaper_clouds_palette_sunset": { "message": "夕焼け" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "月白" },
+  "wallpaper_koi_pond_palette_amber": { "message": "琥珀" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "紅" },
+  "search": {
+    "message": "検索"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "membership": { "message": "メンバーシップ" },
+  "monknow_web": { "message": "MONKNOW Web" },
+  "current_status": { "message": "現在のステータス" },
+  "refresh": { "message": "更新" },
+  "basic_features_ready": { "message": "基本機能を利用できます" },
+  "choose_membership_plan_description": {
+    "message": "以下からメンバーシッププランを選択してください。"
+  },
+  "choose_membership_plan": { "message": "メンバーシッププランを選択" },
+  "membership_payment_plan_unavailable": {
+    "message": "現在、メンバーシッププランを利用できません。"
+  },
+  "membership_plan_monthly": { "message": "月額プラン" },
+  "membership_plan_yearly": { "message": "年額プラン" },
+  "membership_billing_cycle_monthly": { "message": "月次" },
+  "membership_billing_cycle_yearly": { "message": "年次" },
+  "payment_method": { "message": "支払い方法" },
+  "membership_payment_provider_alipay": { "message": "Alipay" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": {
+    "message": "国際決済"
+  },
+  "payment_redirect_to_provider": {
+    "message": "支払いを完了するため、$provider$に移動します。",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "payment_auto_renewal_description": {
+    "message": "メンバーシップは$billing_cycle$自動更新されます。メンバーシップでいつでも停止できます。",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "このメンバーシップは自動更新されません。期間終了後に手動で更新できます。"
+  },
+  "proceed_to_payment": { "message": "支払いに進む" },
+  "membership_payment_confirmation_title": { "message": "支払いを確認" },
+  "membership_payment_confirmation_description": {
+    "message": "支払いページが開きました。そちらで支払いを完了し、確認のためここに戻ってください。"
+  },
+  "membership_payment_completed": { "message": "支払いが完了しました" },
+  "membership_payment_not_now": { "message": "今はしない" },
+  "membership_payment_order_unavailable": {
+    "message": "このメンバーシッププランは利用できません。"
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "自動更新はすでに有効になっているため、手動更新は必要ありません。"
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "現在のメンバーシップが有効な間は、自動更新を有効にできません。"
+  },
+  "membership_active": { "message": "メンバーシップは有効です" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "$provider$による自動更新。",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "更新周期：$billing_cycle$。",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "更新金額：$renewal_amount$。",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "次回更新：$next_renewal_at$。",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "メンバーシップは$expires_at$まで有効です。更新するにはメンバーシッププランを選択してください。",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "メンバーシップは$expires_at$まで有効です。自動更新はオフで、現在の期間終了後は再開されません。",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "membership_auto_renewal_management": { "message": "自動更新を管理" },
+  "membership_auto_renewal_management_description": {
+    "message": "今後の自動請求を停止するには、ここで自動更新をキャンセルしてください。"
+  },
+  "cancel_auto_renewal": { "message": "自動更新をキャンセル" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "キャンセル後も、現在のメンバーシップは有効期限まで利用できます。その後は自動更新されず、自動更新をすぐに復元することはできません。メンバーシップを継続して利用するには、有効期限後に新しいプランを購入してください。"
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "メンバーシップの状態が変更されたため、現在は自動更新をキャンセルできません。更新してからもう一度お試しください。"
+  },
+  "membership_benefits_register_description": {
+    "message": "アカウント登録後、プランを選んで会員サービスを有効にできます。"
+  },
+  "membership_benefits_join_description": {
+    "message": "会員サービスを有効にすると、上記の特典をご利用いただけます。"
+  },
+  "membership_register_now": { "message": "今すぐ登録" },
+  "membership_register_title": {
+    "message": "会員特典を保護するため、会員サービスの有効化にはアカウント登録が必要です"
+  },
+  "membership_register_sync_description": {
+    "message": "メールアドレスだけで登録できます。登録してログインすると、現在のサイトと設定がクラウドに同期され、別のデバイスでも設定し直さずに使えます。"
+  },
+  "membership_join_now": { "message": "今すぐ入会" },
+  "membership_status": { "message": "メンバーシップのステータス" },
+  "membership_benefits": { "message": "メンバーシップの特典" },
+  "membership_duration_records": { "message": "メンバーシップ履歴" },
+  "membership_duration_record_created_at": { "message": "作成日時" },
+  "membership_duration_record_expires_at": { "message": "有効期限" },
+  "membership_duration_record_source": { "message": "ソース" },
+  "membership_duration_record_order_id": { "message": "注文ID" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$日延長",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": { "message": "手動購入" },
+  "membership_duration_record_source_autoRenewal": { "message": "自動更新" },
+  "membership_duration_records_empty": {
+    "message": "メンバーシップ履歴はまだありません。"
+  },
+  "general": {
+    "message": "全般"
+  },
+  "theme_and_wallpaper": {
+    "message": "テーマと壁紙"
+  },
+  "appearance": {
+    "message": "外観"
+  },
+  "about_and_feedback": {
+    "message": "概要とフィードバック"
+  },
+  "feedback_and_rating": {
+    "message": "フィードバックと評価"
+  },
+  "feedback": {
+    "message": "フィードバック"
+  },
+  "rate_five_stars": {
+    "message": "5つ星で評価"
+  },
+  "about": {
+    "message": "概要"
+  },
+  "about_us": {
+    "message": "概要"
+  },
+  "homepage": {
+    "message": "ホーム"
+  },
+  "changelog": {
+    "message": "更新履歴"
+  },
+  "privacy_policy": {
+    "message": "プライバシーポリシー"
+  },
+  "terms_of_use": {
+    "message": "利用規約"
+  },
+  "contact": {
+    "message": "連絡先"
+  },
+  "open_target": {
+    "message": "開く場所"
+  },
+  "current_tab": {
+    "message": "現在のタブ"
+  },
+  "new_tab": {
+    "message": "新しいタブ"
+  },
+  "background_tab": {
+    "message": "バックグラウンドタブ"
+  },
+  "open": {
+    "message": "開く"
+  },
+  "open_all": {
+    "message": "すべて開く"
+  },
+  "open_in_new_tab": {
+    "message": "新しいタブで開く"
+  },
+  "open_in_background_tab": {
+    "message": "バックグラウンドタブで開く"
+  },
+  "open_in_incognito_window": {
+    "message": "シークレットウィンドウで開く"
+  },
+  "search_results": {
+    "message": "検索結果"
+  },
+  "search_engine": {
+    "message": "検索エンジン"
+  },
+  "logo": { "message": "ロゴ" },
+  "search_box_appearance": { "message": "検索ボックスの外観" },
+  "icon_appearance": { "message": "アイコンの外観" },
+  "search_engine_order": { "message": "検索エンジンの順序" },
+  "official_search_engine": { "message": "公式検索エンジン" },
+  "custom_search_engine": { "message": "カスタム検索エンジン" },
+  "add_search_engine": { "message": "検索エンジンを追加" },
+  "edit_search_engine": { "message": "検索エンジンを編集" },
+  "format_invalid": { "message": "形式が正しくありません" },
+  "custom_search_engine_url_hint": {
+    "message": "検索キーワードには %s を使用します。例: https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "詳しい手順を見る" },
+  "no_search_engine": { "message": "検索エンジンはありません" },
+  "no_custom_search_engine": { "message": "カスタム検索エンジンはありません" },
+  "included_in_order": { "message": "並べ替え対象" },
+  "action": { "message": "操作" },
+  "move_up": { "message": "上へ" },
+  "move_down": { "message": "下へ" },
+  "theme": {
+    "message": "テーマ"
+  },
+  "sidebar": {
+    "message": "サイドバー"
+  },
+  "wallpaper": {
+    "message": "壁紙"
+  },
+  "light_theme": {
+    "message": "ライトテーマ"
+  },
+  "dark_theme": {
+    "message": "ダークテーマ"
+  },
+  "follow_the_system": {
+    "message": "システム設定に従う"
+  },
+  "left_side": {
+    "message": "左側"
+  },
+  "right_side": {
+    "message": "右側"
+  },
+  "auto_hide": {
+    "message": "自動非表示"
+  },
+  "narrow_menu": {
+    "message": "狭いメニュー"
+  },
+  "sidebar_extra_width": {
+    "message": "追加の幅"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% では元の幅を維持し、100% では幅広メニューと同じ幅になります。自動非表示がオフの場合、ウィンドウのスペースが不足すると自動的に幅が狭くなります。"
+  },
+  "local": {
+    "message": "ローカル"
+  },
+  "solid_color": {
+    "message": "モノクローム"
+  },
+  "standby_page": {
+    "message": "スタンバイページ"
+  },
+  "enable_standby_page": {
+    "message": "スタンバイページを有効にする"
+  },
+  "show_on_new_tabs": {
+    "message": "新しいタブで表示"
+  },
+  "show_after_inactivity": {
+    "message": "一定時間操作がないときに表示"
+  },
+  "standby_page_clock": {
+    "message": "スタンバイページの時計"
+  },
+  "enable_clock": {
+    "message": "時計を有効にする"
+  },
+  "standby_page_weather": {
+    "message": "スタンバイページの天気"
+  },
+  "enable_weather": {
+    "message": "天気を有効にする"
+  },
+  "main_view": {
+    "message": "メインビュー"
+  },
+  "display_width": {
+    "message": "表示幅"
+  },
+  "icon": {
+    "message": "アイコン"
+  },
+  "style": { "message": "スタイル" },
+  "layout": { "message": "レイアウト" },
+  "arrangement": { "message": "配置方法" },
+  "auto_fit_columns": { "message": "自動列数" },
+  "fixed_columns": { "message": "固定列数" },
+  "column_count": { "message": "列数" },
+  "show_notification_badge": {
+    "message": "通知バッジを表示"
+  },
+  "show_add_button": {
+    "message": "追加ボタンを表示"
+  },
+  "row_gap": {
+    "message": "行間隔"
+  },
+  "column_gap": {
+    "message": "列間隔"
+  },
+  "width": {
+    "message": "幅"
+  },
+  "height": {
+    "message": "高さ"
+  },
+  "border_radius": {
+    "message": "角の丸み"
+  },
+  "opacity": {
+    "message": "不透明度"
+  },
+  "shadow": {
+    "message": "影"
+  },
+  "size": {
+    "message": "大きさ"
+  },
+  "simple": {
+    "message": "シンプル"
+  },
+  "detailed": {
+    "message": "詳細"
+  },
+  "preset_layout_0": {
+    "message": "クラシック"
+  },
+  "preset_layout_1": {
+    "message": "クラシック（コンパクト）"
+  },
+  "preset_layout_2": {
+    "message": "シンプル"
+  },
+  "preset_layout_3": {
+    "message": "シンプル（コンパクト）"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "added_successfully": {
+    "message": "追加しました"
+  },
+  "all": {
+    "message": "すべて"
+  },
+  "important": {
+    "message": "重要"
+  },
+  "incomplete": {
+    "message": "未完成"
+  },
+  "completed": {
+    "message": "完了"
+  },
+  "icon_category_popular": {
+    "message": "人気"
+  },
+  "icon_category_shopping": {
+    "message": "ショッピング"
+  },
+  "icon_category_social": {
+    "message": "ソーシャル"
+  },
+  "icon_category_entertainment": {
+    "message": "エンターテインメント"
+  },
+  "icon_category_news_and_reading": {
+    "message": "ニュースと読書"
+  },
+  "icon_category_productivity": {
+    "message": "生産性"
+  },
+  "icon_category_internal_apps": {
+    "message": "内部アプリ"
+  },
+  "icon_category_graphics": {
+    "message": "グラフィック"
+  },
+  "icon_category_lifestyle": {
+    "message": "ライフスタイル"
+  },
+  "icon_category_travel": {
+    "message": "旅行"
+  },
+  "icon_category_technology_and_education": {
+    "message": "技術と教育"
+  },
+  "icon_category_finance": {
+    "message": "金融"
+  },
+  "wallpaper_category_nature": {
+    "message": "自然"
+  },
+  "wallpaper_category_people": {
+    "message": "人物"
+  },
+  "wallpaper_category_animals": {
+    "message": "動物"
+  },
+  "wallpaper_category_architecture": {
+    "message": "建築"
+  },
+  "wallpaper_category_anime": {
+    "message": "アニメ"
+  },
+  "add_manually": {
+    "message": "手動で追加"
+  },
+  "add_icon": {
+    "message": "アイコンを追加"
+  },
+  "edit": {
+    "message": "編集"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "multi_select_delete": { "message": "複数選択して削除" },
+  "selected_icon_count": {
+    "message": "$count$ 個のアイコンを選択中",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "選択した $count$ 個のアイコンを削除しますか？",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "本当に削除しますか？"
+  },
+  "hide": {
+    "message": "非表示"
+  },
+  "add_group": {
+    "message": "グループを追加"
+  },
+  "edit_group": {
+    "message": "グループを編集"
+  },
+  "name": {
+    "message": "名前"
+  },
+  "modify": {
+    "message": "編集"
+  },
+  "modified_successfully": {
+    "message": "変更しました"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "confirm": {
+    "message": "確認"
+  },
+  "add_and_continue": {
+    "message": "追加して続行"
+  },
+  "upload_icon": {
+    "message": "アイコンをアップロード"
+  },
+  "address": {
+    "message": "住所"
+  },
+  "website_name": {
+    "message": "ウェブサイト名"
+  },
+  "desc": {
+    "message": "説明"
+  },
+  "website_desc_optional": {
+    "message": "ウェブサイトの説明"
+  },
+  "background_color": {
+    "message": "背景色"
+  },
+  "official": {
+    "message": "公式"
+  },
+  "official_lib": {
+    "message": "公式ライブラリ"
+  },
+  "exit_preview": {
+    "message": "プレビューを終了"
+  },
+  "preview": {
+    "message": "プレビュー"
+  },
+  "searching": {
+    "message": "検索中"
+  },
+  "not_found": {
+    "message": "見つかりません"
+  },
+  "request_inclusion": {
+    "message": "掲載リクエスト"
+  },
+  "request_submitted_successfully": {
+    "message": "リクエストを送信しました"
+  },
+  "thats_all": {
+    "message": "これで全部です"
+  },
+  "it_is_empty": {
+    "message": "空です"
+  },
+  "text": {
+    "message": "テキスト"
+  },
+  "upload": {
+    "message": "アップロードする"
+  },
+  "icon_text": {
+    "message": "アイコンテキスト"
+  },
+  "required": {
+    "message": "必須"
+  },
+  "edit_icon": {
+    "message": "アイコンを編集"
+  },
+  "group": {
+    "message": "グループ"
+  },
+  "loading": {
+    "message": "読み込み中"
+  },
+  "replace": {
+    "message": "置き換え"
+  },
+  "change_interval": {
+    "message": "間隔を変更"
+  },
+  "second_unit": {
+    "message": "秒"
+  },
+  "minute_unit": {
+    "message": "分"
+  },
+  "hour_unit": {
+    "message": "時"
+  },
+  "category": {
+    "message": "カテゴリー"
+  },
+  "unknown": {
+    "message": "不明"
+  },
+  "never": {
+    "message": "なし"
+  },
+  "24_hour_format": {
+    "message": "24 時間制"
+  },
+  "scroll_or_click": {
+    "message": "スクロールまたはクリック"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "ここに表示する天気の都市を選択"
+  },
+  "city": {
+    "message": "都市"
+  },
+  "not_selected": {
+    "message": "未選択"
+  },
+  "choose_city": {
+    "message": "都市を選択"
+  },
+  "temperature_unit": {
+    "message": "温度単位"
+  },
+  "celsius": {
+    "message": "摂氏"
+  },
+  "fahrenheit": {
+    "message": "華氏"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "MONKNOW 新しいタブページへようこそ"
+  },
+  "set_nickname_first": {
+    "message": "まずニックネームを設定"
+  },
+  "skip": {
+    "message": "スキップ"
+  },
+  "prev_step": {
+    "message": "前のステップ"
+  },
+  "next_step": {
+    "message": "次のステップ"
+  },
+  "allow_access": {
+    "message": "アクセスを許可"
+  },
+  "next_one": {
+    "message": "次へ"
+  },
+  "next_wallpaper": {
+    "message": "次の壁紙"
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "download_wallpaper": {
+    "message": "壁紙をダウンロード"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "アカウントをお持ちですか？今すぐログイン"
+  },
+  "sign_in_now": {
+    "message": "今すぐログイン"
+  },
+  "skip_setup_and_enter": {
+    "message": "ガイドをスキップして直接入る"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "登録せずに直接入る"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "ログインせずに直接入る"
+  },
+  "sign_up_again": {
+    "message": "間違ったメールアドレス？ 再登録"
+  },
+  "stay_logged_out": {
+    "message": "ログインせずに続ける"
+  },
+  "please_complete_form": {
+    "message": "必須項目をすべて入力してください。"
+  },
+  "welcome_back": {
+    "message": "お帰りなさい"
+  },
+  "sign_in": {
+    "message": "ログイン"
+  },
+  "email": {
+    "message": "メールアドレス"
+  },
+  "password": {
+    "message": "パスワード"
+  },
+  "forgot_password": {
+    "message": "パスワードをお忘れですか？"
+  },
+  "no_account_sign_up_now": {
+    "message": "アカウントをお持ちでないですか？今すぐ登録"
+  },
+  "email_not_found": {
+    "message": "このメールアドレスのアカウントはありません。"
+  },
+  "email_format_invalid": {
+    "message": "メール形式が無効です。"
+  },
+  "captcha_expired": {
+    "message": "キャプチャの有効期限が切れました。"
+  },
+  "captcha_invalid": {
+    "message": "キャプチャが無効です。"
+  },
+  "email_or_password_invalid": {
+    "message": "メールアドレスまたはパスワードが無効です。"
+  },
+  "visitor_backup_first_login_description": {
+    "message": "アカウントへの初回ログイン時に、現在のゲストデータがそのアカウントにバックアップされます。"
+  },
+  "visitor_backup_required_for_login": {
+    "message": "現在のゲストデータをバックアップできない場合は、ログインを中止する"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "ウェブサイトのグループを事前にバックアップするには、「設定 → 全般 → アイコン」からブックマークにエクスポートし、ログイン後にインポートしてください。"
+  },
+  "visitor_backup_login_stopped": {
+    "message": "このアカウントはログイン済みのため、現在のゲストデータをバックアップできません。ログインを中止しました。"
+  },
+  "user_full_backup_in_progress": {
+    "message": "このアカウントは現在データをバックアップ中です。"
+  },
+  "email_already_registered": {
+    "message": "このメールアドレスはすでに登録されています。"
+  },
+  "reset_password": {
+    "message": "パスワードをリセット"
+  },
+  "create_account_to_sync_data": {
+    "message": "データを同期するためのアカウントを作成"
+  },
+  "password_reset_email_sent": {
+    "message": "$email$にパスワード再設定メールを送信しました。受信トレイを確認してパスワードを再設定してください。",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "登録"
+  },
+  "captcha": {
+    "message": "画像認証"
+  },
+  "visitor_slogan_1": {
+    "message": "デバイスを同期するにはログインしてください、"
+  },
+  "visitor_slogan_2": {
+    "message": "別のデバイスでも続きから再開できます。"
+  },
+  "change_nickname": {
+    "message": "ニックネームを変更"
+  },
+  "change_profile_picture": {
+    "message": "プロフィール画像を変更"
+  },
+  "change_password": {
+    "message": "パスワードを変更"
+  },
+  "sign_out": {
+    "message": "ログアウト"
+  },
+  "new_nickname": {
+    "message": "新しいニックネーム"
+  },
+  "nickname": {
+    "message": "ニックネーム"
+  },
+  "inconsistent": {
+    "message": "一致しません"
+  },
+  "old_password": {
+    "message": "現在のパスワード"
+  },
+  "new_password": {
+    "message": "新しいパスワード"
+  },
+  "confirm_new_password": {
+    "message": "新しいパスワードを確認"
+  },
+  "old_password_incorrect": {
+    "message": "現在のパスワードが正しくありません。"
+  },
+  "network_error": {
+    "message": "ネットワークエラー"
+  },
+  "server_error": {
+    "message": "サーバーエラー"
+  },
+  "app_error": {
+    "message": "アプリケーションエラー"
+  },
+  "user_state_not_ready": {
+    "message": "ユーザーの状態がまだ準備できていません"
+  },
+  "unknown_error": {
+    "message": "不明なエラー"
+  },
+  "user_changed": {
+    "message": "ユーザーが変更されました"
+  },
+  "success": {
+    "message": "成功"
+  },
+  "failed": {
+    "message": "失敗"
+  },
+  "info": {
+    "message": "情報"
+  },
+  "warning": {
+    "message": "警告"
+  },
+  "image_size_can_not_exceed": {
+    "message": "画像サイズは $size_limit$ を超えることはできません。",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "インポートしました"
+  },
+  "import_from_bookmarks": {
+    "message": "ブックマークからインポート"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "選択したブックマークが多すぎます。設定 → 全般 → ブックマークからインポートで、分けてインポートしてください。"
+  },
+  "select_bookmarks_to_import": {
+    "message": "インポートするブックマークを選択します"
+  },
+  "need_bookmarks_permission": {
+    "message": "ブックマークをインポートするにはアクセスを許可してください。"
+  },
+  "all_bookmarks": {
+    "message": "すべてのブックマーク"
+  },
+  "target_group": {
+    "message": "移動先グループ"
+  },
+  "not_recognized": {
+    "message": "認識できません"
+  },
+  "file_url_not_supported": {
+    "message": "ローカルファイルを開くことは現在サポートされていません"
+  },
+  "not_supported_in_this_browser": {
+    "message": "このブラウザではサポートされていません"
+  },
+  "todo": {
+    "message": "タスク"
+  },
+  "add_task": {
+    "message": "タスクを追加"
+  },
+  "delete_all_completed_tasks": {
+    "message": "完了したタスクをすべて削除"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "完了したタスクをすべて削除してもよろしいですか？"
+  },
+  "any_plans": {
+    "message": "予定はありますか？"
+  },
+  "any_important_plans": {
+    "message": "重要な予定はありますか？"
+  },
+  "scroll_to_switch_groups": {
+    "message": "スクロールしてグループを切り替えます"
+  },
+  "remember_last_opened_group": {
+    "message": "最後に開いたグループを記憶"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "竜巻"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "トロピカルストーム"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "ハリケーン"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "激しい雷雨"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "雷雨"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "雨と雪"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "雨とみぞれ"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "雪とみぞれ"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "凍結する霧雨"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "霧雨"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "凍るような雨"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "にわか雨"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "雨"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "雪のにわか雨"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "軽い雪"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "吹雪"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "雪"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "ひょう"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "雨またはみぞれ"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "ほこり"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "霧"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "もや"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "煙"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "強風"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "風が強い"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "寒い"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "曇り"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "おおむね曇り"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "おおむね曇り"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "所により曇り"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "所により曇り"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "晴れ"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "晴天"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "晴れ"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "晴れ"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "雨とひょう"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "暑い"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "孤立した雷雨"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "所により雷雨"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "所により雨"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "激しい雨"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "所により雪"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "大雪"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "猛吹雪"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "利用不可"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "雷雨"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "雪のにわか雨"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "所により雷雨"
+  },
+  "membership_benefit_remove_ad_rebate": {
+    "message": "気が散るものを取り除く"
+  },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "見なくていい、避けなくていい"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "メンバーシップに登録すると、新しいタブ内の広告と商業的なプロモーションが自動的に削除され、選んだコンテンツだけが残ります。皆さまのご支援により、商業提携による収益への依存を少しずつ減らし、よりニーズに寄り添う製品を目指せます。"
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "拡張機能を離れても、よく使うサイトはそばに"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "スマートフォン、タブレット、パソコンのどれでも、MONKNOW Webにログインすれば、同期したグループとアイコンを確認し、サイトを直接開けます。"
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "MONKNOW Webを開く"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "ただの画像ではありません"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "背景にも、ちょっと楽しい仕掛けを。マウスを動かしたり、配色を変えたり、もう一度タブを開いたりして、景色の新しい表情を見つけてみてください。今後もクリエイティブ壁紙を順次追加していきます。見てみたい景色があれば、ぜひメールでお聞かせください。"
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "お気に入りの壁紙を順番に"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "好きな画像をローカル壁紙ライブラリに追加できます。会員は最大 $limit$ 枚の壁紙を保存し、1 枚を選んで表示するか、間隔を設定して自動で切り替えられます。",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "壁紙のぼかし具合を手動で調整"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "くっきりも、やわらかくも、お好みで"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "画像壁紙とクリエイティブ壁紙のぼかし具合を好みに合わせて調整し、景色の細部を残すか、背景をやわらかく見せるかを選べます。待機ページでぼかしを有効にした場合にも同じ設定が適用されます。"
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "狭いメニューの幅を調整"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "もう少し広く、ちょうどよく"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "グループ名があと数文字で見切れてしまうときは、狭いメニューの幅を少し広げて、文字のためのスペースを増やせます。"
+  },
+  "hide_icon_label": { "message": "アイコン名を非表示" },
+  "membership_benefit_builtin_icon": {
+    "message": "内蔵アイコンを透かしなしで"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "グループにもアイコンにも、もっと選択肢を"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "すべての内蔵アイコンを透かしなしで表示できます。"
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "シンプルモードでアイコン名を非表示"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "見慣れたアイコンなら、ひと目でわかる"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "アイコン下の名前を非表示にし、文字が占めていたスペースをなくして、アイコンをよりコンパクトに配置します。"
+  },
+  "membership_benefit_hide_search": { "message": "検索バーを隠す" },
+  "membership_benefit_hide_search_subtitle": { "message": "少ないのも、いい" },
+  "membership_benefit_hide_search_description": {
+    "message": "よく使うサイトと壁紙だけを残します。"
+  },
+  "membership_benefit_custom_search": { "message": "カスタム検索エンジン" },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "あるいは、自分らしい検索を"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "よく使う検索エンジンを追加して、いつでも切り替えられます。"
+  },
+  "show_search_box": { "message": "検索バーを表示" },
+  "membership_benefit_philosophy": {
+    "message": "ツールは負担を増やすべきではありません。新しいタブを開くたび、静かに始められることを願っています。"
+  },
+  "hide_search_box": { "message": "検索バーを隠す" },
+  "builtin_icon": {
+    "message": "内蔵アイコン"
+  },
+  "builtin_icon_more": {
+    "message": "もっと見る"
+  },
+  "builtin_icon_field": {
+    "message": "アイコン"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "メンバーシップ未加入の場合、プレミアムアイコンには MK+ の透かしが表示されます。"
+  },
+  "builtin_icon_free": {
+    "message": "無料"
+  },
+  "select_builtin_icon": {
+    "message": "アイコンを選択"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "仕事と学習"
+  },
+  "builtin_icon_category_tools": {
+    "message": "ツール"
+  },
+  "builtin_icon_category_development": {
+    "message": "開発"
+  },
+  "builtin_icon_category_finance": {
+    "message": "金融"
+  },
+  "builtin_icon_category_life": {
+    "message": "生活"
+  },
+  "builtin_icon_category_media": {
+    "message": "エンタメと創作"
+  },
+  "find_website_image": { "message": "ウェブサイトから画像を探す" },
+  "find_website_image_hint": { "message": "または、ウェブサイトから探す" },
+  "website_image": { "message": "ウェブサイトの画像" },
+  "need_website_image_permission": {
+    "message": "画像を探すには、すべてのウェブサイトへのアクセスを許可してください。"
+  },
+  "website_image_not_found": {
+    "message": "ウェブサイト内に利用可能な画像が見つかりません"
+  },
+  "local_wallpaper_library": {
+    "message": "ローカル壁紙ライブラリ"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "既定の枠"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "デフォルト枠の画像は、メンバーシップが有効でない場合や選択した壁紙が利用できない場合に表示されます。画像はいつでも変更できますが、枠は常に先頭に固定され、移動や削除はできません。"
+  },
+  "local_wallpaper_move_forward": {
+    "message": "前へ移動"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "後ろへ移動"
+  },
+  "local_wallpaper_apply": {
+    "message": "現在の壁紙に設定"
+  },
+  "local_wallpaper_usage": {
+    "message": "使用中 $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "アップロードについて"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "壁紙画像はクラウドストレージにアップロードされます。わいせつ・性的、暴力的過激主義、権利侵害、その他の違法または禁止された内容をアップロードしないでください。法令やストレージサービスの規則に違反する画像はアクセスが制限され、読み込めなくなる場合があります。元のファイルはご自身で保管してください。"
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "この壁紙はすべてのデバイスのライブラリから削除されます。続行しますか？"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "切り替え間隔は公式ライブラリと共通です。ローカル壁紙のスライドショーには Plus が必要です。"
+  },
+  "local_wallpaper_plus_description": {
+    "message": "会員は最大 $limit$ 枚のローカル壁紙を保存し、自動切り替えの間隔を自由に設定できます。",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "画像を変更" },
+  "update_promotion_title": {
+    "message": "新しくなった機能をご紹介"
+  },
+  "update_promotion_changelog_link": {
+    "message": "このバージョンの更新履歴を見る"
+  },
+  "wallpaper_flight": { "message": "飛行" },
+  "wallpaper_flight_variant_islands": { "message": "島々" },
+  "wallpaper_flight_variant_planets": { "message": "惑星" },
+  "wallpaper_glide": {
+    "message": "滑走"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "雪の上"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "砂の上"
+  },
+  "search_suggestions": {
+    "message": "検索候補"
+  },
+  "search_suggestions_setting_description": {
+    "message": "キーワードを入力すると、選択したサービスの検索候補が表示されます。取得できるかどうかは、現在のネットワーク環境とサービスの稼働状況によって異なります。"
+  },
+  "not_used": {
+    "message": "使用しない"
+  },
+  "search_suggestions_guide_description": {
+    "message": "検索候補の提供元を選べます。キーワードを入力すると、拡張機能がその提供元に直接送信し、返された候補を表示します。"
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "有効にして設定を開く"
+  },
+  "search_suggestions_permission_description": {
+    "message": "このサービスの検索候補を取得するには、拡張機能による $domain$ へのアクセスを許可してください。",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "今は使用しない"
+  },
+  "search_history": {
+    "message": "検索履歴"
+  },
+  "search_history_setting_description": {
+    "message": "最近の検索を5件まで、このデバイスにのみ保存します。"
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "前に検索した言葉を、もう思い出さなくても"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "最近の検索履歴を5件まで保存し、クリックで再検索できます。履歴はこのデバイスにのみ保存されます。"
+  },
+  "changelog_version_info": {
+    "message": "バージョン情報"
+  },
+  "changelog_current_version": {
+    "message": "現在のバージョン（$version$）",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "未読の更新"
+  },
+  "changelog_full_log": {
+    "message": "すべての変更履歴"
+  },
+  "changelog_unread": {
+    "message": "未読"
+  },
+  "changelog_no_unread": {
+    "message": "未読の更新はありません"
+  },
+  "changelog_view_all": {
+    "message": "すべての更新を見る"
+  },
+  "changelog_add_icon": {
+    "message": "変更履歴アイコンを追加"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "変更履歴アイコンが「$group_name$」グループに追加され、いつでも更新内容を確認できます。「$settings_path$」で「$badge_setting$」を有効にすると、アイコンに未読件数も表示されます。",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "すべて既読にする"
+  },
+  "daily_picks": {
+    "message": "DailyPicks"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "壁紙の情報"
+  },
+  "daily_picks_open_original_image": {
+    "message": "元の画像を開く"
+  },
+  "daily_picks_open_source": {
+    "message": "この壁紙について詳しく見る"
+  },
+  "daily_picks_preferred_region": {
+    "message": "優先する地域"
+  },
+  "daily_picks_source_with_region": {
+    "message": "提供元：$source$（$region$）",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "公開日時：$time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "提供元：$source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

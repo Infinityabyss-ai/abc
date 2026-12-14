@@ -1,0 +1,1669 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "Hier zu finden: $path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "Integrierte Symbole, mehr Auswahl für Gruppen und Symbole"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "Wählen Sie passendere Symbole für Ihre Gruppen und eine weitere Möglichkeit, wenn Sie für ein Symbol kein geeignetes Bild finden. Mitglieder können alle integrierten Symbole ohne Wasserzeichen anzeigen."
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "Suchvorschläge vom Anbieter deiner Wahl"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "Wähle Google, Bing oder Baidu für Suchvorschläge und wechsle den Anbieter in den Einstellungen. Wenn dich die Vorschläge ablenken, kannst du sie jederzeit ausschalten."
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "Etwas mehr Platz im schmalen Menü"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "Du magst das kompakte schmale Menü, aber bei Gruppennamen fehlen immer ein paar Buchstaben? Mit der neuen Einstellung „Zusätzliche Breite“ kannst du es etwas verbreitern und dem Text mehr Platz geben."
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "Ein stimmigeres Suchfeld"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "Falsche Textfarben bei Suchvorschlägen in kreativen Hintergrundbildthemen sowie ein unerwarteter schwarzer Rahmen beim Fokussieren des Suchfelds im Standardthema wurden behoben."
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "Neues kreatives Hintergrundbild DailyPicks"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "DailyPicks nutzt eine eigene Bildquelle und wird täglich aktualisiert. Wähle zum Aktivieren DailyPicks unter Einstellungen → Thema und Hintergrundbild → Kreative Hintergrundbilder. Im Kontextmenü des neuen Tabs findest du Informationen zur Herkunft des Bildes und kannst über „Originalbild öffnen“ das hochauflösende Original in einem neuen Tab ansehen."
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "Flüssigere Wechsel zwischen Hintergrundbildern"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "Das aktuelle Bild bleibt sichtbar, bis das neue geladen ist. Dann geht es sanft in das neue Bild über."
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "Beim Kauf einer Mitgliedschaft ist die Zahlungsschaltfläche nach der Auswahl der Zahlungsmethode sichtbar"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "Wenn die Schaltfläche „Zur Zahlung“ nach dem Klick auf eine Zahlungsmethode nicht sichtbar ist, scrollt das Dialogfenster automatisch zur Schaltfläche."
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "Maximale Symbolgröße bei fester Spaltenzahl für alle verfügbar"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "Lege fest, wie viele Symbole in eine Zeile passen und wie groß sie höchstens werden, damit das Layout bei verschiedenen Fensterbreiten deinen Vorstellungen entspricht."
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "Flüssigerer Gruppenwechsel beim Wischen"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "In unterstützten Browsern gelangst du bei mehreren Wischbewegungen hintereinander leichter zur nächsten Gruppe."
+  },
+  "update_promotion_changelog_title": {
+    "message": "Updates lesen, wann du möchtest"
+  },
+  "update_promotion_changelog_description": {
+    "message": "Hinweise auf neue Funktionen erscheinen nicht mehr automatisch als Pop-up. Du findest sie jederzeit unter „Versionsinformationen“ in den Einstellungen. Füge das Änderungsprotokoll-Symbol zu einer häufig genutzten Gruppe hinzu und aktiviere Benachrichtigungsabzeichen, um die Anzahl ungelesener Updates zu sehen."
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "Verbessertes Ziehen in Layouts mit fester Spaltenanzahl"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "Für eine einfache Reihenfolge rücken die anderen Symbole beim Ziehen automatisch nach. Für eine eigene Anordnung kannst du Lücken lassen und Symbole in den gewünschten Zeilen und Spalten platzieren. Ablagehinweise wurden ergänzt und Seitensprünge beim Ziehen behoben. Probiere es aus: Wähle in den Einstellungen für das Symbollayout „Feste Spaltenanzahl“."
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "Vorschau und Hilfslinien"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "Sieh dir deine Startseite während der Anpassung an. Hilfslinien markieren Größen und Abstände. Erläuterungen zu den Werten zeigen, wie jede Einstellung das Layout beeinflusst."
+  },
+  "update_promotion_search_history_title": {
+    "message": "Suchverlauf"
+  },
+  "update_promotion_search_history_description": {
+    "message": "Die letzten 5 Suchanfragen speichern und per Klick erneut suchen. Nur lokal gespeichert. Aktiviere die Funktion unter Einstellungen → Suche."
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "Symbolnamen ausblenden"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "Symbolnamen im einfachen Modus ausblenden, um Platz zu sparen. Aktiviere die Funktion unter Einstellungen → Aussehen → Erscheinungsbild des Symbols → Stil."
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "Maximale Symbolgröße"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "Lege eine maximale Symbolgröße für Layouts mit fester Spaltenanzahl fest, damit die Symbole auch auf breiten Bildschirmen deine bevorzugte Größe behalten."
+  },
+  "adjust_preview_size_limit": {
+    "message": "Maximale Größe: $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "Limit erreicht"
+  },
+  "icon_max_size": {
+    "message": "Maximale Größe"
+  },
+  "adjust_preview_shared_width": {
+    "message": "Relativ zum verfügbaren Bereich · Gilt für Suchfeld und Symbolanordnung"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "Relativ zum verfügbaren Bereich des Suchfelds"
+  },
+  "adjust_preview_standard_size": {
+    "message": "Basierend auf der Standardgröße $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "Basierend auf 1/$columns$ der Anzeigebreite, begrenzt durch die maximale Größe",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "Basierend auf der aktuellen Symbolhöhe"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "„Größe“ beträgt aktuell $size$%, sodass $remaining$% des horizontalen Platzes übrig bleiben",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "Als Grundlage dient der verbleibende horizontale Platz, gleichmäßig auf die Spaltenzwischenräume verteilt"
+  },
+  "wallpaper_compression_title": {
+    "message": "Bild überschreitet die Größenbegrenzung"
+  },
+  "wallpaper_compression_description": {
+    "message": "Damit Hintergrundbilder weiterhin flüssig geladen werden, begrenzen wir die Bildgröße auf 2.5 MB. Sie können das Bild selbst komprimieren und erneut hochladen oder es automatisch von uns komprimieren lassen. Die automatische Komprimierung kann die Bildqualität oder Auflösung verringern. Transparente Bereiche werden weiß."
+  },
+  "wallpaper_compression_confirm": {
+    "message": "Automatisch komprimieren"
+  },
+  "export_to_bookmarks": {
+    "message": "In Lesezeichen exportieren"
+  },
+  "bookmarks_export_description": {
+    "message": "Website-Symbole aller Gruppen als Browser-Lesezeichen exportieren. Gruppen, Namen, URLs und Reihenfolge bleiben erhalten, Darstellungsdaten der Symbole nicht."
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "Wir empfehlen, ein Konto zu erstellen und sich anzumelden, um Website-Gruppen und Einstellungen geräteübergreifend zu synchronisieren. Nachdem Sie ein neues Konto erstellt und sich angemeldet haben, werden die Website-Gruppen und Einstellungen auf diesem Gerät vollständig in der Cloud gesichert."
+  },
+  "bookmarks_export_folder_name": {
+    "message": "Ordnername"
+  },
+  "bookmarks_export_name_required": {
+    "message": "Geben Sie einen Ordnernamen ein."
+  },
+  "bookmarks_export_permission_required": {
+    "message": "Erlauben Sie den Zugriff auf Browser-Lesezeichen zum Exportieren."
+  },
+  "bookmarks_export_create_failed": {
+    "message": "Der Exportordner konnte nicht erstellt werden. Prüfen Sie die Lesezeichenberechtigung und versuchen Sie es erneut."
+  },
+  "bookmarks_export_completed": {
+    "message": "Export abgeschlossen"
+  },
+  "bookmarks_export_partial": {
+    "message": "Export teilweise abgeschlossen"
+  },
+  "bookmarks_export_total": {
+    "message": "Gefunden"
+  },
+  "bookmarks_export_added": {
+    "message": "Hinzugefügt"
+  },
+  "bookmarks_export_filtered": {
+    "message": "Übersprungen"
+  },
+  "bookmarks_export_failed": {
+    "message": "Fehlgeschlagen"
+  },
+  "bookmarks_export_location": {
+    "message": "„$folder$“ wurde am Anfang der Lesezeichen-Symbolleiste erstellt.",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "Der Export enthält keine Darstellungsdaten der Symbole. Verknüpfungen zu internen Erweiterungsfunktionen werden nicht exportiert."
+  },
+  "bookmarks_export_view": {
+    "message": "Lesezeichen ansehen"
+  },
+  "bookmarks_export_download": {
+    "message": "Lesezeichendatei herunterladen"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "Drücken Sie $shortcut$, um die Lesezeichenverwaltung zu öffnen und den exportierten Ordner in der Lesezeichen-Symbolleiste zu finden.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "Nicht hinzugefügte Einträge"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "Alle Einträge wurden hinzugefügt"
+  },
+  "bookmarks_export_reason": {
+    "message": "Grund"
+  },
+  "bookmarks_export_internal": {
+    "message": "Interne Erweiterungsfunktion"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "Gruppenordner konnte nicht erstellt werden; Eintrag nicht hinzugefügt"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "Hinzufügen fehlgeschlagen"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "Der Gruppenordner „$group$“ konnte nicht erstellt werden.",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "Die Lesezeichenverwaltung konnte nicht geöffnet werden. Verwenden Sie das Browsermenü."
+  },
+  "bookmarks_export_done": {
+    "message": "Fertig"
+  },
+  "bookmarks_export_submit": {
+    "message": "Exportieren"
+  },
+  "wallpaper_blur": { "message": "Hintergrundbild weichzeichnen" },
+  "standby_page_blur": { "message": "Standby-Seite weichzeichnen" },
+  "manually_adjust_blur_amount": { "message": "Unschärfe manuell anpassen" },
+  "wallpaper_blur_percentage": { "message": "Unschärfegrad" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "Wenn deaktiviert, werden vorab weichgezeichnete Bilder für eine bessere Leistung verwendet. Wenn aktiviert, können Sie die Unschärfe in Echtzeit anpassen, um ein natürlicheres Ergebnis zu erzielen, was jedoch die Rechenlast erhöhen kann."
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "Wenn deaktiviert, wird der Standard-Unschärfegrad verwendet. Wenn aktiviert, lässt sich die Unschärfe in Echtzeit anpassen. Echtzeit-Unschärfe bei animierten Hintergrundbildern kann die Rechenlast erhöhen."
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "Ein Monat Mitgliedschaft kostet etwa eine Busfahrt,\nein Jahr etwa ein Mittagessen in der Arbeitspause.\nGenieße deine Lieblingslandschaft jeden Tag."
+  },
+  "feature_promotion_got_it": { "message": "Verstanden" },
+  "extension_name": {
+    "message": "MONKNOW Neuer Tab - Persönliches Dashboard"
+  },
+  "extension_desc": {
+    "message": "Der neue Tab, von dem Sie immer geträumt haben – mit gruppierten Website-Links, Cloud-Synchronisierung in Echtzeit und dunklem Design."
+  },
+  "wallpaper_tag_animated": { "message": "Animiert" },
+  "wallpaper_tag_random": { "message": "Zufällig generiert" },
+  "wallpaper_tag_daily_update": { "message": "Täglich aktualisiert" },
+  "wallpaper_tag_independent_source": { "message": "Separate Bildquelle" },
+  "creative_wallpaper": { "message": "Kreative Hintergrundbilder" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · Mitgliedervorteile zum Ausprobieren",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "Hinweis zu Mitgliedschaftsvorteilen schließen"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "Du probierst kreative Hintergrundbilder ohne Mitgliedschaft aus. Deshalb erscheint dieser Hinweis auf deiner Startseite.\nUm ihn auszublenden, gehe zu Einstellungen → Thema und Hintergrundbild → Hintergrundbild und wähle die offizielle Bibliothek, ein lokales Hintergrundbild oder eine einfarbige Fläche. Mit einer Mitgliedschaft wird der Hinweis ebenfalls ausgeblendet."
+  },
+  "explore_membership_benefits": {
+    "message": "Mitgliedervorteile entdecken"
+  },
+  "creative_wallpaper_trial_description": {
+    "message": "Du kannst kreative Hintergrundbilder auch ausprobieren, bevor du eine Mitgliedschaft abschließt. Während der Nutzung erscheint auf der Startseite ein Link zu den Mitgliedervorteilen."
+  },
+  "page_colors_follow_wallpaper": {
+    "message": "Seitenfarben an Hintergrundbild anpassen"
+  },
+  "icon_colors_follow_wallpaper": {
+    "message": "Symbolfarben an Hintergrundbild anpassen"
+  },
+  "wallpaper_koi_pond": { "message": "Koi-Teich" },
+  "wallpaper_tides": { "message": "Gezeiten" },
+  "wallpaper_tides_palette_blue": { "message": "Himmelblau" },
+  "wallpaper_tides_palette_lagoon": { "message": "Lagune" },
+  "wallpaper_tides_palette_dusk": { "message": "Abenddämmerung" },
+  "wallpaper_clouds": { "message": "Wolken" },
+  "wallpaper_paper_landscape": { "message": "Berge auf Papier" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "Tusche" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "Jadegrün" },
+  "wallpaper_paper_landscape_palette_smoky_purple": {
+    "message": "Rauchviolett"
+  },
+  "palette": { "message": "Farbpalette" },
+  "wallpaper_koi_pond_palette_jade": { "message": "Jade" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "Klarer Himmel" },
+  "wallpaper_clouds_palette_sunset": { "message": "Abendrot" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "Mondweiß" },
+  "wallpaper_koi_pond_palette_amber": { "message": "Bernstein" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "Rouge" },
+  "search": {
+    "message": "Suche"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "membership": { "message": "Mitgliedschaft" },
+  "monknow_web": { "message": "MONKNOW Web" },
+  "current_status": { "message": "Aktueller Status" },
+  "refresh": { "message": "Aktualisieren" },
+  "basic_features_ready": { "message": "Die Grundfunktionen sind verfügbar" },
+  "choose_membership_plan_description": {
+    "message": "Wählen Sie unten einen Mitgliedschaftstarif aus."
+  },
+  "choose_membership_plan": { "message": "Mitgliedschaftstarif auswählen" },
+  "membership_payment_plan_unavailable": {
+    "message": "Derzeit sind keine Mitgliedschaftstarife verfügbar."
+  },
+  "membership_plan_monthly": { "message": "Monatliche Mitgliedschaft" },
+  "membership_plan_yearly": { "message": "Jährliche Mitgliedschaft" },
+  "membership_billing_cycle_monthly": { "message": "monatlich" },
+  "membership_billing_cycle_yearly": { "message": "jährlich" },
+  "payment_method": { "message": "Zahlungsmethode" },
+  "membership_payment_provider_alipay": { "message": "Alipay" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": {
+    "message": "Internationale Zahlungen"
+  },
+  "payment_redirect_to_provider": {
+    "message": "Sie werden zur Zahlung an $provider$ weitergeleitet.",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "payment_auto_renewal_description": {
+    "message": "Ihre Mitgliedschaft verlängert sich $billing_cycle$ automatisch. Sie können dies jederzeit unter „Mitgliedschaft“ deaktivieren.",
+    "placeholders": {
+      "billing_cycle": {
+        "content": "$1"
+      }
+    }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "Ihre Mitgliedschaft wird nach Ablauf nicht automatisch verlängert."
+  },
+  "proceed_to_payment": { "message": "Zur Zahlung" },
+  "membership_payment_confirmation_title": { "message": "Zahlung bestätigen" },
+  "membership_payment_confirmation_description": {
+    "message": "Eine Zahlungsseite wurde geöffnet. Schließen Sie dort die Zahlung ab und kehren Sie anschließend hierher zurück, um sie zu bestätigen."
+  },
+  "membership_payment_completed": {
+    "message": "Ich habe die Zahlung abgeschlossen"
+  },
+  "membership_payment_not_now": { "message": "Nicht jetzt" },
+  "membership_payment_order_unavailable": {
+    "message": "Dieser Mitgliedschaftstarif ist nicht verfügbar."
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "Die automatische Verlängerung ist bereits aktiviert. Eine manuelle Verlängerung ist daher nicht erforderlich."
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "Die automatische Verlängerung kann während der aktuellen Mitgliedschaft nicht aktiviert werden."
+  },
+  "membership_active": { "message": "Mitgliedschaft aktiv" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "Automatische Verlängerung über $provider$.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "Verlängerungsintervall: $billing_cycle$.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "Verlängerungsbetrag: $renewal_amount$.",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "Nächste Verlängerung: $next_renewal_at$.",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "Ihre Mitgliedschaft ist bis $expires_at$ gültig. Wählen Sie einen Mitgliedschaftstarif zur Verlängerung aus.",
+    "placeholders": {
+      "expires_at": {
+        "content": "$1"
+      }
+    }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "Ihre Mitgliedschaft ist bis $expires_at$ gültig. Die automatische Verlängerung ist deaktiviert und wird nach Ablauf des aktuellen Zeitraums nicht fortgesetzt.",
+    "placeholders": {
+      "expires_at": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_auto_renewal_management": {
+    "message": "Automatische Verlängerung verwalten"
+  },
+  "membership_auto_renewal_management_description": {
+    "message": "Um künftige automatische Abbuchungen zu stoppen, können Sie hier die automatische Verlängerung kündigen."
+  },
+  "cancel_auto_renewal": { "message": "Automatische Verlängerung kündigen" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "Nach der Kündigung bleibt Ihre aktuelle Mitgliedschaft bis zum Ablauf aktiv. Sie wird nicht automatisch verlängert und kann nicht sofort wieder aktiviert werden. Wenn Sie die Mitgliedschaft weiter nutzen möchten, kaufen Sie nach Ablauf einen neuen Tarif."
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "Der Status Ihrer Mitgliedschaft hat sich geändert. Aktualisieren Sie die Seite und versuchen Sie es erneut."
+  },
+  "membership_benefits_register_description": {
+    "message": "Nach der Registrierung können Sie einen Tarif auswählen und Ihre Mitgliedschaft aktivieren."
+  },
+  "membership_benefits_join_description": {
+    "message": "Aktivieren Sie Ihre Mitgliedschaft, um die oben genannten Vorteile zu nutzen."
+  },
+  "membership_register_now": { "message": "Jetzt registrieren" },
+  "membership_register_title": {
+    "message": "Zum Schutz Ihrer Mitgliedschaftsvorteile müssen Sie vor der Aktivierung ein Konto erstellen"
+  },
+  "membership_register_sync_description": {
+    "message": "Registrieren Sie sich mit einer E-Mail-Adresse. Nach der Registrierung und Anmeldung werden Ihre aktuellen Websites und Einstellungen mit der Cloud synchronisiert, damit Sie sie auf einem anderen Gerät ohne erneute Einrichtung nutzen können."
+  },
+  "membership_join_now": { "message": "Jetzt Mitglied werden" },
+  "membership_status": { "message": "Mitgliedschaftsstatus" },
+  "membership_benefits": { "message": "Vorteile der Mitgliedschaft" },
+  "membership_duration_records": { "message": "Mitgliedschaftsverlauf" },
+  "membership_duration_record_created_at": { "message": "Erstellt am" },
+  "membership_duration_record_expires_at": { "message": "Gültig bis" },
+  "membership_duration_record_source": { "message": "Quelle" },
+  "membership_duration_record_order_id": { "message": "Bestellnummer" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$ Tage",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": {
+    "message": "Manueller Kauf"
+  },
+  "membership_duration_record_source_autoRenewal": {
+    "message": "Automatische Verlängerung"
+  },
+  "membership_duration_records_empty": {
+    "message": "Noch kein Mitgliedschaftsverlauf vorhanden."
+  },
+  "general": {
+    "message": "Allgemein"
+  },
+  "theme_and_wallpaper": {
+    "message": "Thema und Hintergrundbild"
+  },
+  "appearance": {
+    "message": "Aussehen"
+  },
+  "about_and_feedback": {
+    "message": "Über uns und Feedback"
+  },
+  "feedback_and_rating": {
+    "message": "Feedback und Bewertung"
+  },
+  "feedback": {
+    "message": "Feedback"
+  },
+  "rate_five_stars": {
+    "message": "5 Sterne bewerten"
+  },
+  "about": {
+    "message": "Über uns"
+  },
+  "about_us": {
+    "message": "Über uns"
+  },
+  "homepage": {
+    "message": "Startseite"
+  },
+  "changelog": {
+    "message": "Änderungsprotokoll"
+  },
+  "privacy_policy": {
+    "message": "Datenschutzerklärung"
+  },
+  "terms_of_use": {
+    "message": "Nutzungsbedingungen"
+  },
+  "contact": {
+    "message": "Kontakt"
+  },
+  "open_target": {
+    "message": "Öffnungsziel"
+  },
+  "current_tab": {
+    "message": "Aktueller Tab"
+  },
+  "new_tab": {
+    "message": "Neuer Tab"
+  },
+  "background_tab": {
+    "message": "Hintergrund-Tab"
+  },
+  "open": {
+    "message": "Öffnen"
+  },
+  "open_all": {
+    "message": "Alle öffnen"
+  },
+  "open_in_new_tab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "open_in_background_tab": {
+    "message": "In Hintergrund-Tab öffnen"
+  },
+  "open_in_incognito_window": {
+    "message": "Im Inkognito-Fenster öffnen"
+  },
+  "search_results": {
+    "message": "Suchergebnisse"
+  },
+  "search_engine": {
+    "message": "Suchmaschine"
+  },
+  "logo": { "message": "Logo" },
+  "search_box_appearance": { "message": "Erscheinungsbild des Suchfelds" },
+  "icon_appearance": { "message": "Erscheinungsbild des Symbols" },
+  "search_engine_order": { "message": "Reihenfolge der Suchmaschinen" },
+  "official_search_engine": { "message": "Offizielle Suchmaschinen" },
+  "custom_search_engine": { "message": "Benutzerdefinierte Suchmaschinen" },
+  "add_search_engine": { "message": "Suchmaschine hinzufügen" },
+  "edit_search_engine": { "message": "Suchmaschine bearbeiten" },
+  "format_invalid": { "message": "Ungültiges Format" },
+  "custom_search_engine_url_hint": {
+    "message": "Verwenden Sie %s als Suchbegriff, zum Beispiel: https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "Vollständige Anleitung anzeigen" },
+  "no_search_engine": { "message": "Keine Suchmaschinen" },
+  "no_custom_search_engine": {
+    "message": "Keine benutzerdefinierten Suchmaschinen"
+  },
+  "included_in_order": { "message": "In Sortierung" },
+  "action": { "message": "Aktion" },
+  "move_up": { "message": "Nach oben" },
+  "move_down": { "message": "Nach unten" },
+  "theme": {
+    "message": "Thema"
+  },
+  "sidebar": {
+    "message": "Seitenleiste"
+  },
+  "wallpaper": {
+    "message": "Hintergrundbild"
+  },
+  "light_theme": {
+    "message": "Helles Design"
+  },
+  "dark_theme": {
+    "message": "Dunkles Design"
+  },
+  "follow_the_system": {
+    "message": "Systemeinstellungen verwenden"
+  },
+  "left_side": {
+    "message": "Linke Seite"
+  },
+  "right_side": {
+    "message": "Rechte Seite"
+  },
+  "auto_hide": {
+    "message": "Automatisch ausblenden"
+  },
+  "narrow_menu": {
+    "message": "Schmales Menü"
+  },
+  "sidebar_extra_width": {
+    "message": "Zusätzliche Breite"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% behält die ursprüngliche Breite bei; 100% entspricht dem breiten Menü. Wenn das automatische Ausblenden deaktiviert ist, wird das Menü bei wenig Platz im Fenster automatisch schmaler."
+  },
+  "local": {
+    "message": "Lokal"
+  },
+  "solid_color": {
+    "message": "Einfarbig"
+  },
+  "standby_page": {
+    "message": "Standby-Seite"
+  },
+  "enable_standby_page": {
+    "message": "Standby-Seite aktivieren"
+  },
+  "show_on_new_tabs": {
+    "message": "Bei neuen Tabs anzeigen"
+  },
+  "show_after_inactivity": {
+    "message": "Bei Inaktivität anzeigen"
+  },
+  "standby_page_clock": {
+    "message": "Uhr der Standby-Seite"
+  },
+  "enable_clock": {
+    "message": "Uhr aktivieren"
+  },
+  "standby_page_weather": {
+    "message": "Wetter der Standby-Seite"
+  },
+  "enable_weather": {
+    "message": "Wetter aktivieren"
+  },
+  "main_view": {
+    "message": "Hauptansicht"
+  },
+  "display_width": {
+    "message": "Anzeigebreite"
+  },
+  "icon": {
+    "message": "Symbol"
+  },
+  "style": { "message": "Stil" },
+  "layout": { "message": "Layout" },
+  "arrangement": { "message": "Anordnung" },
+  "auto_fit_columns": { "message": "Automatische Spaltenanzahl" },
+  "fixed_columns": { "message": "Feste Spaltenanzahl" },
+  "column_count": { "message": "Spaltenanzahl" },
+  "show_notification_badge": {
+    "message": "Benachrichtigungsbadge anzeigen"
+  },
+  "show_add_button": {
+    "message": "Schaltfläche zum Hinzufügen anzeigen"
+  },
+  "row_gap": {
+    "message": "Zeilenabstand"
+  },
+  "column_gap": {
+    "message": "Spaltenabstand"
+  },
+  "width": {
+    "message": "Breite"
+  },
+  "height": {
+    "message": "Höhe"
+  },
+  "border_radius": {
+    "message": "Randradius"
+  },
+  "opacity": {
+    "message": "Deckkraft"
+  },
+  "shadow": {
+    "message": "Schatten"
+  },
+  "size": {
+    "message": "Größe"
+  },
+  "simple": {
+    "message": "Einfach"
+  },
+  "detailed": {
+    "message": "Detailliert"
+  },
+  "preset_layout_0": {
+    "message": "Klassisch"
+  },
+  "preset_layout_1": {
+    "message": "Klassisch (kompakt)"
+  },
+  "preset_layout_2": {
+    "message": "Einfach"
+  },
+  "preset_layout_3": {
+    "message": "Einfach (kompakt)"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "added_successfully": {
+    "message": "Erfolgreich hinzugefügt"
+  },
+  "all": {
+    "message": "Alle"
+  },
+  "important": {
+    "message": "Wichtig"
+  },
+  "incomplete": {
+    "message": "Unvollendet"
+  },
+  "completed": {
+    "message": "Abgeschlossen"
+  },
+  "icon_category_popular": {
+    "message": "Beliebt"
+  },
+  "icon_category_shopping": {
+    "message": "Einkaufen"
+  },
+  "icon_category_social": {
+    "message": "Soziales"
+  },
+  "icon_category_entertainment": {
+    "message": "Unterhaltung"
+  },
+  "icon_category_news_and_reading": {
+    "message": "Nachrichten & Lesen"
+  },
+  "icon_category_productivity": {
+    "message": "Produktivität"
+  },
+  "icon_category_internal_apps": {
+    "message": "Interne Apps"
+  },
+  "icon_category_graphics": {
+    "message": "Grafik"
+  },
+  "icon_category_lifestyle": {
+    "message": "Lebensstil"
+  },
+  "icon_category_travel": {
+    "message": "Reise"
+  },
+  "icon_category_technology_and_education": {
+    "message": "Technologie & Bildung"
+  },
+  "icon_category_finance": {
+    "message": "Finanzen"
+  },
+  "wallpaper_category_nature": {
+    "message": "Natur"
+  },
+  "wallpaper_category_people": {
+    "message": "Menschen"
+  },
+  "wallpaper_category_animals": {
+    "message": "Tiere"
+  },
+  "wallpaper_category_architecture": {
+    "message": "Architektur"
+  },
+  "wallpaper_category_anime": {
+    "message": "Anime"
+  },
+  "add_manually": {
+    "message": "Manuell hinzufügen"
+  },
+  "add_icon": {
+    "message": "Symbol hinzufügen"
+  },
+  "edit": {
+    "message": "Bearbeiten"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "multi_select_delete": { "message": "Mehrere zum Löschen auswählen" },
+  "selected_icon_count": {
+    "message": "$count$ Symbole ausgewählt",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "Möchten Sie die $count$ ausgewählten Symbole wirklich löschen?",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "Möchten Sie wirklich löschen?"
+  },
+  "hide": {
+    "message": "Verbergen"
+  },
+  "add_group": {
+    "message": "Gruppe hinzufügen"
+  },
+  "edit_group": {
+    "message": "Gruppe bearbeiten"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "modify": {
+    "message": "Ändern"
+  },
+  "modified_successfully": {
+    "message": "Erfolgreich geändert"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "confirm": {
+    "message": "Bestätigen"
+  },
+  "add_and_continue": {
+    "message": "Hinzufügen und fortfahren"
+  },
+  "upload_icon": {
+    "message": "Symbol hochladen"
+  },
+  "address": {
+    "message": "Adresse"
+  },
+  "website_name": {
+    "message": "Website-Name"
+  },
+  "desc": {
+    "message": "Beschreibung"
+  },
+  "website_desc_optional": {
+    "message": "Website-Beschreibung (optional)"
+  },
+  "background_color": {
+    "message": "Hintergrundfarbe"
+  },
+  "official": {
+    "message": "Offiziell"
+  },
+  "official_lib": {
+    "message": "Offizielle Bibliothek"
+  },
+  "exit_preview": {
+    "message": "Vorschau beenden"
+  },
+  "preview": {
+    "message": "Vorschau"
+  },
+  "searching": {
+    "message": "Wird gesucht"
+  },
+  "not_found": {
+    "message": "Nicht gefunden"
+  },
+  "request_inclusion": {
+    "message": "Aufnahme beantragen"
+  },
+  "request_submitted_successfully": {
+    "message": "Anfrage erfolgreich übermittelt"
+  },
+  "thats_all": {
+    "message": "Das ist alles"
+  },
+  "it_is_empty": {
+    "message": "Es ist leer"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "upload": {
+    "message": "Hochladen"
+  },
+  "icon_text": {
+    "message": "Symboltext"
+  },
+  "required": {
+    "message": "Erforderlich"
+  },
+  "edit_icon": {
+    "message": "Symbol bearbeiten"
+  },
+  "group": {
+    "message": "Gruppe"
+  },
+  "loading": {
+    "message": "Wird geladen"
+  },
+  "replace": {
+    "message": "Ersetzen"
+  },
+  "change_interval": {
+    "message": "Intervall ändern"
+  },
+  "second_unit": {
+    "message": "Sek."
+  },
+  "minute_unit": {
+    "message": "Min."
+  },
+  "hour_unit": {
+    "message": "Std."
+  },
+  "category": {
+    "message": "Kategorie"
+  },
+  "unknown": {
+    "message": "Unbekannt"
+  },
+  "never": {
+    "message": "Nie"
+  },
+  "24_hour_format": {
+    "message": "24-Stunden-Format"
+  },
+  "scroll_or_click": {
+    "message": "Scrollen oder klicken"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "Wählen Sie eine Stadt für das Wetter an diesem Ort aus"
+  },
+  "city": {
+    "message": "Stadt"
+  },
+  "not_selected": {
+    "message": "Nicht ausgewählt"
+  },
+  "choose_city": {
+    "message": "Stadt auswählen"
+  },
+  "temperature_unit": {
+    "message": "Temperatureinheit"
+  },
+  "celsius": {
+    "message": "Celsius"
+  },
+  "fahrenheit": {
+    "message": "Fahrenheit"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "Willkommen bei MONKNOW Neuer Tab"
+  },
+  "set_nickname_first": {
+    "message": "Legen Sie zuerst einen Spitznamen fest"
+  },
+  "skip": {
+    "message": "Überspringen"
+  },
+  "prev_step": {
+    "message": "Vorheriger Schritt"
+  },
+  "next_step": {
+    "message": "Nächster Schritt"
+  },
+  "allow_access": {
+    "message": "Zugriff erlauben"
+  },
+  "next_one": {
+    "message": "Nächste"
+  },
+  "next_wallpaper": {
+    "message": "Nächstes Hintergrundbild"
+  },
+  "download": {
+    "message": "Herunterladen"
+  },
+  "download_wallpaper": {
+    "message": "Hintergrundbild herunterladen"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "Sie haben bereits ein Konto? Jetzt anmelden"
+  },
+  "sign_in_now": {
+    "message": "Jetzt anmelden"
+  },
+  "skip_setup_and_enter": {
+    "message": "Einrichtung überspringen und direkt starten"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "Ohne Registrierung direkt fortfahren"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "Ohne Anmeldung direkt fortfahren"
+  },
+  "sign_up_again": {
+    "message": "Falsche E-Mail-Adresse? Erneut registrieren"
+  },
+  "stay_logged_out": {
+    "message": "Ohne Anmeldung fortfahren"
+  },
+  "please_complete_form": {
+    "message": "Füllen Sie alle Pflichtfelder aus."
+  },
+  "welcome_back": {
+    "message": "Willkommen zurück"
+  },
+  "sign_in": {
+    "message": "Anmelden"
+  },
+  "email": {
+    "message": "E-Mail"
+  },
+  "password": {
+    "message": "Passwort"
+  },
+  "forgot_password": {
+    "message": "Passwort vergessen?"
+  },
+  "no_account_sign_up_now": {
+    "message": "Sie haben noch kein Konto? Jetzt registrieren"
+  },
+  "email_not_found": {
+    "message": "Für diese E-Mail-Adresse wurde kein Konto gefunden."
+  },
+  "email_format_invalid": {
+    "message": "Geben Sie eine gültige E-Mail-Adresse ein."
+  },
+  "captcha_expired": {
+    "message": "Der Bestätigungscode ist abgelaufen."
+  },
+  "captcha_invalid": {
+    "message": "Der Bestätigungscode ist falsch."
+  },
+  "email_or_password_invalid": {
+    "message": "E-Mail-Adresse oder Passwort ist falsch."
+  },
+  "visitor_backup_first_login_description": {
+    "message": "Bei der ersten Anmeldung bei einem Konto werden Ihre aktuellen Gastdaten in diesem Konto gesichert."
+  },
+  "visitor_backup_required_for_login": {
+    "message": "Anmeldung abbrechen, wenn meine aktuellen Gastdaten nicht gesichert werden können"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "Um Ihre Website-Gruppen vorab zu sichern, exportieren Sie sie unter Einstellungen → Allgemein → Symbol als Lesezeichen und importieren Sie sie nach der Anmeldung wieder."
+  },
+  "visitor_backup_login_stopped": {
+    "message": "Bei diesem Konto wurde bereits eine Anmeldung durchgeführt. Ihre aktuellen Gastdaten können daher nicht gesichert werden. Die Anmeldung wurde abgebrochen."
+  },
+  "user_full_backup_in_progress": {
+    "message": "Für dieses Konto werden derzeit Daten gesichert."
+  },
+  "email_already_registered": {
+    "message": "Diese E-Mail-Adresse ist bereits registriert."
+  },
+  "reset_password": {
+    "message": "Passwort zurücksetzen"
+  },
+  "create_account_to_sync_data": {
+    "message": "Konto erstellen, um Ihre Daten zu synchronisieren"
+  },
+  "password_reset_email_sent": {
+    "message": "Wir haben eine E-Mail zum Zurücksetzen Ihres Passworts an $email$ gesendet. Öffnen Sie Ihren Posteingang, um Ihr Passwort zurückzusetzen.",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "Registrieren"
+  },
+  "captcha": {
+    "message": "Bild-Bestätigungscode"
+  },
+  "visitor_slogan_1": {
+    "message": "Melden Sie sich an, um geräteübergreifend zu synchronisieren, "
+  },
+  "visitor_slogan_2": {
+    "message": "und machen Sie auf einem anderen Gerät weiter."
+  },
+  "change_nickname": {
+    "message": "Spitznamen ändern"
+  },
+  "change_profile_picture": {
+    "message": "Profilbild ändern"
+  },
+  "change_password": {
+    "message": "Passwort ändern"
+  },
+  "sign_out": {
+    "message": "Abmelden"
+  },
+  "new_nickname": {
+    "message": "Neuer Spitzname"
+  },
+  "nickname": {
+    "message": "Spitzname"
+  },
+  "inconsistent": {
+    "message": "Stimmt nicht überein"
+  },
+  "old_password": {
+    "message": "Altes Passwort"
+  },
+  "new_password": {
+    "message": "Neues Passwort"
+  },
+  "confirm_new_password": {
+    "message": "Neues Passwort bestätigen"
+  },
+  "old_password_incorrect": {
+    "message": "Das alte Passwort ist falsch."
+  },
+  "network_error": {
+    "message": "Netzwerkfehler"
+  },
+  "server_error": {
+    "message": "Serverfehler"
+  },
+  "app_error": {
+    "message": "Anwendungsfehler"
+  },
+  "user_state_not_ready": {
+    "message": "Der Benutzerstatus ist noch nicht bereit"
+  },
+  "unknown_error": {
+    "message": "Unbekannter Fehler"
+  },
+  "user_changed": {
+    "message": "Benutzer gewechselt"
+  },
+  "success": {
+    "message": "Erfolg"
+  },
+  "failed": {
+    "message": "Fehlgeschlagen"
+  },
+  "info": {
+    "message": "Info"
+  },
+  "warning": {
+    "message": "Warnung"
+  },
+  "image_size_can_not_exceed": {
+    "message": "Die Bildgröße darf $size_limit$ nicht überschreiten.",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "Erfolgreich importiert"
+  },
+  "import_from_bookmarks": {
+    "message": "Aus Lesezeichen importieren"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "Zu viele Lesezeichen ausgewählt. Importieren Sie sie über „Einstellungen → Allgemein → Aus Lesezeichen importieren“ in mehreren Schritten."
+  },
+  "select_bookmarks_to_import": {
+    "message": "Wählen Sie die zu importierenden Lesezeichen aus"
+  },
+  "need_bookmarks_permission": {
+    "message": "Erlauben Sie den Zugriff auf Ihre Lesezeichen, um sie zu importieren."
+  },
+  "all_bookmarks": {
+    "message": "Alle Lesezeichen"
+  },
+  "target_group": {
+    "message": "Zielgruppe"
+  },
+  "not_recognized": {
+    "message": "Nicht erkannt"
+  },
+  "file_url_not_supported": {
+    "message": "Das Öffnen lokaler Dateien wird derzeit nicht unterstützt"
+  },
+  "not_supported_in_this_browser": {
+    "message": "Wird in diesem Browser nicht unterstützt"
+  },
+  "todo": {
+    "message": "Aufgaben"
+  },
+  "add_task": {
+    "message": "Aufgabe hinzufügen"
+  },
+  "delete_all_completed_tasks": {
+    "message": "Alle abgeschlossenen Aufgaben löschen"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "Möchten Sie wirklich alle erledigten Aufgaben löschen?"
+  },
+  "any_plans": {
+    "message": "Was steht an?"
+  },
+  "any_important_plans": {
+    "message": "Was ist dir wichtig?"
+  },
+  "scroll_to_switch_groups": {
+    "message": "Scrollen, um Gruppen zu wechseln"
+  },
+  "remember_last_opened_group": {
+    "message": "Letzte geöffnete Gruppe merken"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "Tornado"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "Tropensturm"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "Hurrikan"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "Schwere Gewitter"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "Gewitter"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "Mischregen und Schnee"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "Gemischter Regen und Graupel"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "Mischschnee und Schneeregen"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "Gefrierender Nieselregen"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "Nieseln"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "Gefrierender Regen"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "Regenschauer"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "Regen"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "Schneegestöber"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "Leichte Schneeschauer"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "Schneetreiben"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "Schnee"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "Hagel"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "Schneeregen"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "Staub"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "Nebelig"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "Dunst"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "Rauchig"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "Stürmisch"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "Windig"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "Kalt"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "Bewölkt"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "Meist bewölkt"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "Meist bewölkt"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "Teilweise bewölkt"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "Teilweise bewölkt"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "Klar"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "Sonnig"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "Heiter"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "Heiter"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "Regen und Hagel"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "Heiß"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "Vereinzelte Gewitter"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "Vereinzelte Gewitter"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "Vereinzelte Regenschauer"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "Starkregen"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "Vereinzelte Schneeschauer"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "Starker Schneefall"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "Schneesturm"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "Nicht verfügbar"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "Vereinzelte Regenschauer"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "Vereinzelte Schneeschauer"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "Vereinzelte Gewitterschauer"
+  },
+  "membership_benefit_remove_ad_rebate": { "message": "Ablenkungen entfernen" },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "Nicht sehen müssen und nicht umgehen müssen"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "Mit einer Mitgliedschaft werden Werbung und kommerzielle Werbeinhalte in Ihrem neuen Tab automatisch entfernt, sodass nur die Inhalte bleiben, die Sie selbst ausgewählt haben. Ihre Unterstützung hilft uns außerdem, unsere Abhängigkeit von Einnahmen aus kommerziellen Partnerschaften schrittweise zu verringern, damit das Produkt Ihren Bedürfnissen besser entspricht."
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "Ohne Erweiterung, nicht ohne Ihre Lieblingsseiten"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "Ob Smartphone, Tablet oder Computer: Melden Sie sich bei MONKNOW Web an, um Ihre synchronisierten Gruppen und Symbole anzusehen und Websites direkt zu öffnen."
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "MONKNOW Web öffnen"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "Mehr als nur ein Bild"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "Auch ein Hintergrund kann voller spielerischer Ideen stecken. Bewege die Maus, probiere eine andere Farbpalette oder öffne erneut einen Tab und entdecke neue Details in der Szenerie. Wir werden nach und nach weitere kreative Hintergründe hinzufügen. Schreib uns gerne per E-Mail, welche Szenerien du dir wünschst."
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "Ihre Lieblingshintergründe im Wechsel"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "Fügen Sie Ihre Lieblingsbilder der lokalen Hintergrundbibliothek hinzu. Als Mitglied können Sie bis zu $limit$ Hintergründe speichern, einen davon anzeigen oder ein Intervall für den automatischen Wechsel wählen.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "Hintergrundunschärfe manuell anpassen"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "Mehr Schärfe oder weichere Konturen – Sie entscheiden"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "Passen Sie die Unschärfe von Bildhintergründen und kreativen Hintergründen nach Ihrem Geschmack an, um Details zu bewahren oder den Hintergrund weicher wirken zu lassen. Die Einstellung gilt auch, wenn die Unschärfe auf der Standby-Seite aktiviert ist."
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "Breite des schmalen Menüs anpassen"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "Ein wenig breiter, genau richtig"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "Bei Gruppennamen fehlen immer die letzten Buchstaben? Machen Sie das schmale Menü etwas breiter, um dem Text mehr Platz zu geben."
+  },
+  "hide_icon_label": { "message": "Symbolnamen ausblenden" },
+  "membership_benefit_builtin_icon": {
+    "message": "Integrierte Symbole ohne Wasserzeichen"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "Mehr Auswahl für Gruppen und Symbole"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "Alle integrierten Symbole ohne Wasserzeichen anzeigen."
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "Symbolnamen im Modus „Einfach“ ausblenden"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "Vertraute Symbole auf einen Blick erkennen"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "Blenden Sie die Namen unter den Symbolen aus und gewinnen Sie den belegten Platz für eine kompaktere Symbolanordnung zurück."
+  },
+  "membership_benefit_hide_search": { "message": "Suchfeld ausblenden" },
+  "membership_benefit_hide_search_subtitle": {
+    "message": "Weniger kann auch gut sein"
+  },
+  "membership_benefit_hide_search_description": {
+    "message": "Behalten Sie nur Ihre häufig genutzten Websites und Ihr Hintergrundbild bei."
+  },
+  "membership_benefit_custom_search": {
+    "message": "Benutzerdefinierte Suchmaschinen"
+  },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "Oder suchen Sie so, wie es zu Ihnen passt"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "Fügen Sie häufig verwendete Suchmaschinen hinzu und wechseln Sie jederzeit."
+  },
+  "show_search_box": { "message": "Suchfeld anzeigen" },
+  "membership_benefit_philosophy": {
+    "message": "Werkzeuge sollten nicht noch mehr Aufwand schaffen. Wir wünschen uns, dass jeder neue Tab ruhig beginnt."
+  },
+  "hide_search_box": { "message": "Suchfeld ausblenden" },
+  "builtin_icon": {
+    "message": "Integrierte Symbole"
+  },
+  "builtin_icon_more": {
+    "message": "Mehr"
+  },
+  "builtin_icon_field": {
+    "message": "Symbol"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "Ohne Mitgliedschaft werden Premium-Symbole mit einem MK+-Wasserzeichen angezeigt."
+  },
+  "builtin_icon_free": {
+    "message": "Kostenlos"
+  },
+  "select_builtin_icon": {
+    "message": "Symbol auswählen"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "Arbeit und Lernen"
+  },
+  "builtin_icon_category_tools": {
+    "message": "Werkzeuge"
+  },
+  "builtin_icon_category_development": {
+    "message": "Entwicklung"
+  },
+  "builtin_icon_category_finance": {
+    "message": "Finanzen"
+  },
+  "builtin_icon_category_life": {
+    "message": "Alltag"
+  },
+  "builtin_icon_category_media": {
+    "message": "Unterhaltung und Kreativität"
+  },
+  "find_website_image": { "message": "Bilder auf der Website suchen" },
+  "find_website_image_hint": { "message": "Oder auf der Website suchen" },
+  "website_image": { "message": "Website-Bilder" },
+  "need_website_image_permission": {
+    "message": "Erlauben Sie den Zugriff auf alle Websites, um Bilder zu suchen."
+  },
+  "website_image_not_found": {
+    "message": "Keine verwendbaren Bilder auf der Website gefunden"
+  },
+  "local_wallpaper_library": {
+    "message": "Lokale Hintergrundbibliothek"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "Standardplatz"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "Der Standardplatz enthält das Bild, das angezeigt wird, wenn du keine aktive Mitgliedschaft hast oder das ausgewählte Hintergrundbild nicht verfügbar ist. Du kannst das Bild jederzeit ersetzen, aber der Platz bleibt an erster Stelle und kann weder verschoben noch gelöscht werden."
+  },
+  "local_wallpaper_move_forward": {
+    "message": "Nach vorne"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "Nach hinten"
+  },
+  "local_wallpaper_apply": {
+    "message": "Als aktuellen Hintergrund festlegen"
+  },
+  "local_wallpaper_usage": {
+    "message": "Belegt: $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "Upload-Hinweise"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "Hintergrundbilder werden in den Cloud-Speicher hochgeladen. Laden Sie keine pornografischen, sexuell expliziten, gewaltextremistischen, rechtsverletzenden oder sonstigen rechtswidrigen oder verbotenen Inhalte hoch. Bilder, die gegen geltendes Recht oder die Regeln des Speicherdienstes verstoßen, können im Zugriff eingeschränkt werden und nicht mehr laden. Bewahren Sie Ihre Originaldateien auf."
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "Dieser Hintergrund wird auf allen Geräten aus der Bibliothek entfernt. Fortfahren?"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "Das Intervall wird mit der offiziellen Bibliothek geteilt. Diashows lokaler Hintergründe erfordern Plus."
+  },
+  "local_wallpaper_plus_description": {
+    "message": "Mitglieder können bis zu $limit$ lokale Hintergrundbilder speichern und das Intervall für den automatischen Wechsel frei wählen.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "Bild ersetzen" },
+  "update_promotion_title": {
+    "message": "Das ist neu"
+  },
+  "update_promotion_changelog_link": {
+    "message": "Änderungsprotokoll für diese Version ansehen"
+  },
+  "wallpaper_flight": { "message": "Flug" },
+  "wallpaper_flight_variant_islands": { "message": "Inseln" },
+  "wallpaper_flight_variant_planets": { "message": "Planeten" },
+  "wallpaper_glide": {
+    "message": "Gleiten"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "Schneegleiten"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "Sandgleiten"
+  },
+  "search_suggestions": {
+    "message": "Suchvorschläge"
+  },
+  "search_suggestions_setting_description": {
+    "message": "Während Sie tippen, zeigt die Erweiterung Suchvorschläge des ausgewählten Dienstes an. Die Verfügbarkeit hängt von Ihrer Netzwerkverbindung und dem Dienst ab."
+  },
+  "not_used": {
+    "message": "Nicht verwenden"
+  },
+  "search_suggestions_guide_description": {
+    "message": "Sie können den Anbieter für Suchvorschläge auswählen. Wenn Sie einen Suchbegriff eingeben, sendet die Erweiterung ihn direkt an diesen Anbieter und zeigt die zurückgegebenen Vorschläge an."
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "Aktivieren und Einstellungen öffnen"
+  },
+  "search_suggestions_permission_description": {
+    "message": "Erlauben Sie der Erweiterung den Zugriff auf $domain$, um Suchvorschläge von diesem Dienst abzurufen.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "Vorerst nicht verwenden"
+  },
+  "search_history": {
+    "message": "Suchverlauf"
+  },
+  "search_history_setting_description": {
+    "message": "Die letzten 5 Suchanfragen nur lokal speichern."
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "Beim nächsten Mal nicht wieder an die Suchwörter denken müssen"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "Speichern Sie Ihre letzten 5 Suchanfragen und suchen Sie mit einem Klick erneut. Ihr Verlauf wird nur auf diesem Gerät gespeichert."
+  },
+  "changelog_version_info": {
+    "message": "Versionsinformationen"
+  },
+  "changelog_current_version": {
+    "message": "Aktuelle Version ($version$)",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "Ungelesene Updates"
+  },
+  "changelog_full_log": {
+    "message": "Vollständiges Änderungsprotokoll"
+  },
+  "changelog_unread": {
+    "message": "Ungelesen"
+  },
+  "changelog_no_unread": {
+    "message": "Keine ungelesenen Updates"
+  },
+  "changelog_view_all": {
+    "message": "Alle Updates anzeigen"
+  },
+  "changelog_add_icon": {
+    "message": "Änderungsprotokoll-Symbol hinzufügen"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "Das Symbol für das Änderungsprotokoll wird der Gruppe „$group_name$“ hinzugefügt, damit Sie jederzeit Updates ansehen können. Aktivieren Sie „$badge_setting$“ unter $settings_path$, um die Anzahl ungelesener Updates am Symbol anzuzeigen.",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "Alle als gelesen markieren"
+  },
+  "daily_picks": {
+    "message": "DailyPicks"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "Hintergrundbildinformationen"
+  },
+  "daily_picks_open_original_image": {
+    "message": "Originalbild öffnen"
+  },
+  "daily_picks_open_source": {
+    "message": "Mehr über dieses Hintergrundbild"
+  },
+  "daily_picks_preferred_region": {
+    "message": "Bevorzugte Region"
+  },
+  "daily_picks_source_with_region": {
+    "message": "Quelle: $source$ ($region$)",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "Veröffentlicht am $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "Quelle: $source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

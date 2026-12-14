@@ -1,0 +1,1659 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "Onde encontrar: $path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "Ícones integrados, mais opções para grupos e ícones"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "Escolha ícones mais adequados aos seus grupos e tenha outra opção quando não encontrar uma imagem apropriada para um ícone. Com uma subscrição, todos os ícones integrados são apresentados sem marca de água."
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "Sugestões de pesquisa do fornecedor que escolher"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "Escolha Google, Bing ou Baidu para as sugestões de pesquisa e mude de fornecedor nas definições. Se as sugestões o distraírem, pode desativá-las a qualquer momento."
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "Um pouco mais de espaço no menu estreito"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "Gosta do menu estreito, mas os nomes dos grupos ficam sempre cortados por poucas letras? A nova definição «Largura adicional» permite alargá-lo um pouco para dar mais espaço ao texto."
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "Uma caixa de pesquisa mais harmoniosa"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "Foram corrigidas as cores incorretas do texto das sugestões nos temas de papéis de parede criativos e uma margem preta inesperada ao focar a caixa de pesquisa com o tema predefinido."
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "DailyPicks, um novo papel de parede criativo"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "O DailyPicks tem uma fonte de imagens própria e é atualizado diariamente. Para o ativar, escolha DailyPicks em Definições → Tema e papel de parede → Papéis de parede criativos. No menu de contexto do novo separador, pode saber de onde vem a imagem ou escolher «Abrir a imagem original» para a ver em alta resolução num novo separador."
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "Transições mais suaves entre papéis de parede"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "A imagem atual permanece visível até a nova carregar. Depois, a nova imagem aparece gradualmente."
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "O botão de pagamento fica visível após escolher um método de pagamento na compra de uma subscrição"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "Se o botão «Avançar para o pagamento» não estiver visível após clicar num método de pagamento, a janela desloca-se automaticamente até ao botão."
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "O tamanho máximo dos ícones em colunas fixas está disponível para todos"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "Escolha quantos ícones cabem numa linha e o tamanho máximo que podem atingir para que a disposição fique como pretende em janelas de diferentes larguras."
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "Mudança de grupo mais fluida ao deslizar"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "Nos navegadores compatíveis, é mais fácil passar para o grupo seguinte ao deslizar várias vezes seguidas."
+  },
+  "update_promotion_changelog_title": {
+    "message": "Veja as novidades quando quiser"
+  },
+  "update_promotion_changelog_description": {
+    "message": "Os avisos sobre novas funcionalidades deixaram de aparecer automaticamente. Consulte-os em «Informações da versão» nas definições ou adicione o ícone do registo de alterações a um grupo que usa frequentemente e ative os indicadores para ver quantas novidades estão por ler."
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "Melhorias ao arrastar em disposições com um número fixo de colunas"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "Se apenas quiser manter uma sequência, os outros ícones preenchem automaticamente os espaços ao arrastar. Para uma disposição personalizada, pode deixar espaços e colocar os ícones nas linhas e colunas que preferir. Foram adicionadas indicações de onde largar os ícones e corrigidos os saltos da página ao arrastar. Experimente selecionar «Número fixo de colunas» nas definições de disposição dos ícones."
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "Pré-visualização e guias"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "Veja o resultado na sua página inicial enquanto a ajusta. As guias assinalam tamanhos e espaçamentos, e as explicações dos valores mostram como cada definição afeta a disposição."
+  },
+  "update_promotion_search_history_title": {
+    "message": "Histórico de pesquisas"
+  },
+  "update_promotion_search_history_description": {
+    "message": "Guarde as 5 pesquisas mais recentes e clique para pesquisar novamente. Armazenadas apenas no seu dispositivo. Ative esta opção em Configurações → Pesquisar."
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "Ocultar nomes dos ícones"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "Oculte os nomes dos ícones no modo simples para libertar o espaço ocupado pelo texto. Ative esta opção em Configurações → Aparência → Aparência do ícone → Estilo."
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "Tamanho máximo dos ícones"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "Defina um tamanho máximo para os ícones em disposições com um número fixo de colunas e mantenha o tamanho que prefere, mesmo em ecrãs largos."
+  },
+  "adjust_preview_size_limit": {
+    "message": "Tamanho máximo: $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "Limite atingido"
+  },
+  "icon_max_size": {
+    "message": "Tamanho máximo"
+  },
+  "adjust_preview_shared_width": {
+    "message": "Em relação à área disponível · Afeta a pesquisa e a disposição dos ícones"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "Em relação à área disponível para a pesquisa"
+  },
+  "adjust_preview_standard_size": {
+    "message": "Com base no tamanho padrão de $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "Baseado em 1/$columns$ da largura de apresentação, limitado pelo tamanho máximo",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "Com base na altura atual do ícone"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "«Tamanho» está atualmente em $size$%, restando $remaining$% do espaço horizontal",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "Baseado no espaço horizontal restante dividido igualmente entre as colunas"
+  },
+  "wallpaper_compression_title": {
+    "message": "A imagem excede o tamanho máximo"
+  },
+  "wallpaper_compression_description": {
+    "message": "Para que os fundos de ecrã continuem a carregar com fluidez, limitamos o tamanho das imagens a 2.5 MB. Pode comprimir a imagem e voltar a carregá-la ou deixar que a comprimamos automaticamente. A compressão automática pode reduzir a qualidade ou a resolução. As áreas transparentes ficarão brancas."
+  },
+  "wallpaper_compression_confirm": {
+    "message": "Comprimir automaticamente"
+  },
+  "export_to_bookmarks": {
+    "message": "Exportar para os favoritos"
+  },
+  "bookmarks_export_description": {
+    "message": "Exporte os ícones de sites de todos os grupos como marcadores, preservando grupos, nomes, URLs e ordem, sem os dados de aparência dos ícones."
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "Recomendamos criar uma conta e iniciar sessão para sincronizar os grupos de sites e as definições entre dispositivos. Depois de criar uma nova conta e iniciar sessão, será feita uma cópia de segurança completa na nuvem dos grupos de sites e das definições deste dispositivo."
+  },
+  "bookmarks_export_folder_name": {
+    "message": "Nome da pasta"
+  },
+  "bookmarks_export_name_required": {
+    "message": "Introduza um nome de pasta."
+  },
+  "bookmarks_export_permission_required": {
+    "message": "Permita o acesso aos marcadores do navegador para exportar."
+  },
+  "bookmarks_export_create_failed": {
+    "message": "Não foi possível criar a pasta de exportação. Verifique as permissões dos marcadores e tente novamente."
+  },
+  "bookmarks_export_completed": {
+    "message": "Exportação concluída"
+  },
+  "bookmarks_export_partial": {
+    "message": "Exportação parcialmente concluída"
+  },
+  "bookmarks_export_total": {
+    "message": "Encontrados"
+  },
+  "bookmarks_export_added": {
+    "message": "Adicionados"
+  },
+  "bookmarks_export_filtered": {
+    "message": "Ignorados"
+  },
+  "bookmarks_export_failed": {
+    "message": "Falhas"
+  },
+  "bookmarks_export_location": {
+    "message": "Foi criada a pasta «$folder$» no início da barra de marcadores.",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "A exportação não inclui os dados de aparência dos ícones. Os atalhos para funções internas da extensão não são exportados."
+  },
+  "bookmarks_export_view": {
+    "message": "Ver marcadores"
+  },
+  "bookmarks_export_download": {
+    "message": "Transferir ficheiro de marcadores"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "Prima $shortcut$ para abrir o gestor de marcadores e encontrar a pasta exportada na barra de marcadores.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "Itens não adicionados"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "Não há itens por adicionar"
+  },
+  "bookmarks_export_reason": {
+    "message": "Motivo"
+  },
+  "bookmarks_export_internal": {
+    "message": "Função interna da extensão"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "Falha ao criar a pasta do grupo; item não adicionado"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "Falha ao adicionar"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "Não foi possível criar a pasta do grupo «$group$».",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "Não foi possível abrir o gestor de marcadores. Utilize o menu do navegador."
+  },
+  "bookmarks_export_done": {
+    "message": "Concluído"
+  },
+  "bookmarks_export_submit": {
+    "message": "Exportar"
+  },
+  "wallpaper_blur": { "message": "Desfoque do fundo" },
+  "standby_page_blur": { "message": "Desfoque da página de espera" },
+  "manually_adjust_blur_amount": {
+    "message": "Ajustar o desfoque manualmente"
+  },
+  "wallpaper_blur_percentage": { "message": "Intensidade do desfoque" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "Quando desativado, são usadas imagens previamente desfocadas para melhorar o desempenho. Quando ativado, pode ajustar o desfoque em tempo real para obter um efeito mais natural, embora isso possa aumentar o consumo de recursos."
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "Quando desativado, é usada a intensidade de desfoque predefinida. Quando ativado, pode ajustá-la em tempo real. O desfoque em tempo real de fundos animados pode aumentar o consumo de recursos."
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "Um mês de adesão custa cerca de uma viagem de autocarro,\num ano, cerca de um almoço num dia de trabalho.\nDesfrute da sua paisagem favorita todos os dias."
+  },
+  "feature_promotion_got_it": { "message": "Percebi" },
+  "extension_name": {
+    "message": "MONKNOW Novo separador - Painel pessoal"
+  },
+  "extension_desc": {
+    "message": "O novo separador com que sempre sonhou, com agrupamento de ligações de sites, sincronização na cloud em tempo real e tema escuro."
+  },
+  "wallpaper_tag_animated": { "message": "Animado" },
+  "wallpaper_tag_random": { "message": "Gerado aleatoriamente" },
+  "wallpaper_tag_daily_update": { "message": "Atualizado diariamente" },
+  "wallpaper_tag_independent_source": { "message": "Fonte de imagens independente" },
+  "creative_wallpaper": { "message": "Papéis de parede criativos" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · Experimente as vantagens de membro",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "Fechar o aviso de benefícios da adesão"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "Está a experimentar papéis de parede criativos sem uma adesão, pelo que este aviso aparece na sua página inicial.\nPara o ocultar, aceda a Configurações → Tema e papel de parede → Papel de parede e escolha a biblioteca oficial, um papel de parede local ou uma cor sólida. O aviso também desaparece ao ativar uma adesão."
+  },
+  "explore_membership_benefits": {
+    "message": "Conhecer as vantagens de membro"
+  },
+  "creative_wallpaper_trial_description": {
+    "message": "Pode experimentar os fundos criativos antes de aderir à subscrição. Enquanto os utiliza, aparece na página inicial uma ligação para conhecer as vantagens de membro."
+  },
+  "page_colors_follow_wallpaper": {
+    "message": "Cores da página conforme o papel de parede"
+  },
+  "icon_colors_follow_wallpaper": {
+    "message": "Cores dos ícones conforme o papel de parede"
+  },
+  "wallpaper_koi_pond": { "message": "Lago de carpas koi" },
+  "wallpaper_tides": { "message": "Marés" },
+  "wallpaper_tides_palette_blue": { "message": "Azul-celeste" },
+  "wallpaper_tides_palette_lagoon": { "message": "Lagoa" },
+  "wallpaper_tides_palette_dusk": { "message": "Crepúsculo" },
+  "wallpaper_clouds": { "message": "Nuvens" },
+  "wallpaper_paper_landscape": { "message": "Montanhas em papel" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "Tinta aguada" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "Verde jade" },
+  "wallpaper_paper_landscape_palette_smoky_purple": {
+    "message": "Roxo enevoado"
+  },
+  "palette": { "message": "Paleta" },
+  "wallpaper_koi_pond_palette_jade": { "message": "Jade" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "Céu limpo" },
+  "wallpaper_clouds_palette_sunset": { "message": "Pôr do sol" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "Branco lunar" },
+  "wallpaper_koi_pond_palette_amber": { "message": "Âmbar" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "Rouge" },
+  "search": {
+    "message": "Pesquisar"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "membership": { "message": "Subscrição" },
+  "monknow_web": { "message": "MONKNOW Web" },
+  "current_status": { "message": "Estado atual" },
+  "refresh": { "message": "Atualizar" },
+  "basic_features_ready": {
+    "message": "As funcionalidades básicas estão disponíveis"
+  },
+  "choose_membership_plan_description": {
+    "message": "Escolha um plano de subscrição abaixo."
+  },
+  "choose_membership_plan": { "message": "Escolher um plano de subscrição" },
+  "membership_payment_plan_unavailable": {
+    "message": "Não existem planos de subscrição disponíveis neste momento."
+  },
+  "membership_plan_monthly": { "message": "Subscrição mensal" },
+  "membership_plan_yearly": { "message": "Subscrição anual" },
+  "membership_billing_cycle_monthly": { "message": "mensal" },
+  "membership_billing_cycle_yearly": { "message": "anual" },
+  "payment_method": { "message": "Método de pagamento" },
+  "membership_payment_provider_alipay": { "message": "Alipay" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": {
+    "message": "Pagamentos internacionais"
+  },
+  "payment_redirect_to_provider": {
+    "message": "Será redirecionado para $provider$ para concluir o pagamento.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "payment_auto_renewal_description": {
+    "message": "A sua subscrição renova-se automaticamente $billing_cycle$. Pode desativar esta opção a qualquer momento em Subscrição.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "A sua subscrição não será renovada automaticamente quando expirar."
+  },
+  "proceed_to_payment": { "message": "Avançar para o pagamento" },
+  "membership_payment_confirmation_title": { "message": "Confirmar pagamento" },
+  "membership_payment_confirmation_description": {
+    "message": "Foi aberta uma página de pagamento. Conclua o pagamento nessa página e volte aqui para confirmar."
+  },
+  "membership_payment_completed": { "message": "Concluí o pagamento" },
+  "membership_payment_not_now": { "message": "Agora não" },
+  "membership_payment_order_unavailable": {
+    "message": "Este plano de subscrição não está disponível."
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "A renovação automática já está ativada, por isso não é necessária uma renovação manual."
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "Não é possível ativar a renovação automática enquanto a sua subscrição atual estiver ativa."
+  },
+  "membership_active": { "message": "Subscrição ativa" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "Renovação automática através de $provider$.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "Ciclo de renovação: $billing_cycle$.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "Valor da renovação: $renewal_amount$.",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "Próxima renovação: $next_renewal_at$.",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "A sua subscrição está ativa até $expires_at$. Escolha um plano de subscrição para a renovar.",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "A sua subscrição está ativa até $expires_at$. A renovação automática está desativada e não será retomada após o fim do período atual.",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "membership_auto_renewal_management": {
+    "message": "Gerir a renovação automática"
+  },
+  "membership_auto_renewal_management_description": {
+    "message": "Para impedir cobranças automáticas futuras, cancele aqui a renovação automática."
+  },
+  "cancel_auto_renewal": { "message": "Cancelar a renovação automática" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "Após o cancelamento, a sua subscrição atual continuará ativa até expirar. Não será renovada automaticamente e a renovação automática não poderá ser restaurada imediatamente. Para continuar a utilizar a subscrição, compre um novo plano depois de esta expirar."
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "O estado da sua subscrição foi alterado. Atualize a página e tente novamente."
+  },
+  "membership_benefits_register_description": {
+    "message": "Depois de criar uma conta, pode escolher um plano para ativar a sua adesão."
+  },
+  "membership_benefits_join_description": {
+    "message": "Ative a sua adesão para usufruir dos benefícios acima."
+  },
+  "membership_register_now": { "message": "Registar agora" },
+  "membership_register_title": {
+    "message": "Para proteger os seus benefícios de membro, crie uma conta antes de ativar a adesão"
+  },
+  "membership_register_sync_description": {
+    "message": "Basta um endereço de e-mail para se registar. Após o registo e o início de sessão, os seus sites e definições atuais são sincronizados com a nuvem, permitindo usá-los noutro dispositivo sem voltar a configurar tudo."
+  },
+  "membership_join_now": { "message": "Aderir agora" },
+  "membership_status": { "message": "Estado da subscrição" },
+  "membership_benefits": { "message": "Benefícios da subscrição" },
+  "membership_duration_records": { "message": "Histórico de subscrição" },
+  "membership_duration_record_created_at": { "message": "Criada em" },
+  "membership_duration_record_expires_at": { "message": "Expira em" },
+  "membership_duration_record_source": { "message": "Origem" },
+  "membership_duration_record_order_id": { "message": "ID da encomenda" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$ dias",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": {
+    "message": "Compra manual"
+  },
+  "membership_duration_record_source_autoRenewal": {
+    "message": "Renovação automática"
+  },
+  "membership_duration_records_empty": {
+    "message": "Ainda não existe histórico de subscrição."
+  },
+  "general": {
+    "message": "Geral"
+  },
+  "theme_and_wallpaper": {
+    "message": "Tema e papel de parede"
+  },
+  "appearance": {
+    "message": "Aparência"
+  },
+  "about_and_feedback": {
+    "message": "Acerca e comentários"
+  },
+  "feedback_and_rating": {
+    "message": "Comentários e avaliação"
+  },
+  "feedback": {
+    "message": "Comentários"
+  },
+  "rate_five_stars": {
+    "message": "Avaliar com 5 estrelas"
+  },
+  "about": {
+    "message": "Sobre"
+  },
+  "about_us": {
+    "message": "Sobre nós"
+  },
+  "homepage": {
+    "message": "Página inicial"
+  },
+  "changelog": {
+    "message": "Registo de alterações"
+  },
+  "privacy_policy": {
+    "message": "Política de Privacidade"
+  },
+  "terms_of_use": {
+    "message": "Termos de utilização"
+  },
+  "contact": {
+    "message": "Contacto"
+  },
+  "open_target": {
+    "message": "Destino de abertura"
+  },
+  "current_tab": {
+    "message": "Separador atual"
+  },
+  "new_tab": {
+    "message": "Novo separador"
+  },
+  "background_tab": {
+    "message": "Separador em segundo plano"
+  },
+  "open": {
+    "message": "Abrir"
+  },
+  "open_all": {
+    "message": "Abrir tudo"
+  },
+  "open_in_new_tab": {
+    "message": "Abrir num novo separador"
+  },
+  "open_in_background_tab": {
+    "message": "Abrir num separador em segundo plano"
+  },
+  "open_in_incognito_window": {
+    "message": "Abrir na janela anônima"
+  },
+  "search_results": {
+    "message": "Resultados da pesquisa"
+  },
+  "search_engine": {
+    "message": "Motor de pesquisa"
+  },
+  "logo": { "message": "Logótipo" },
+  "search_box_appearance": { "message": "Aparência da caixa de pesquisa" },
+  "icon_appearance": { "message": "Aparência do ícone" },
+  "search_engine_order": { "message": "Ordem dos motores de pesquisa" },
+  "official_search_engine": { "message": "Motores de pesquisa oficiais" },
+  "custom_search_engine": { "message": "Motores de pesquisa personalizados" },
+  "add_search_engine": { "message": "Adicionar motor de pesquisa" },
+  "edit_search_engine": { "message": "Editar motor de pesquisa" },
+  "format_invalid": { "message": "Formato inválido" },
+  "custom_search_engine_url_hint": {
+    "message": "Use %s como termo de pesquisa, por exemplo: https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "Ver instruções completas" },
+  "no_search_engine": { "message": "Sem motores de pesquisa" },
+  "no_custom_search_engine": {
+    "message": "Sem motores de pesquisa personalizados"
+  },
+  "included_in_order": { "message": "Na ordenação" },
+  "action": { "message": "Ação" },
+  "move_up": { "message": "Mover para cima" },
+  "move_down": { "message": "Mover para baixo" },
+  "theme": {
+    "message": "Tema"
+  },
+  "sidebar": {
+    "message": "Barra lateral"
+  },
+  "wallpaper": {
+    "message": "Papel de parede"
+  },
+  "light_theme": {
+    "message": "Tema claro"
+  },
+  "dark_theme": {
+    "message": "Tema escuro"
+  },
+  "follow_the_system": {
+    "message": "Seguir as definições do sistema"
+  },
+  "left_side": {
+    "message": "Lado esquerdo"
+  },
+  "right_side": {
+    "message": "Lado direito"
+  },
+  "auto_hide": {
+    "message": "Ocultar automaticamente"
+  },
+  "narrow_menu": {
+    "message": "Menu estreito"
+  },
+  "sidebar_extra_width": {
+    "message": "Largura adicional"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% mantém a largura original; 100% corresponde à largura do menu largo. Quando a opção de ocultar automaticamente está desativada, o menu estreita automaticamente quando há pouco espaço na janela."
+  },
+  "local": {
+    "message": "Local"
+  },
+  "solid_color": {
+    "message": "Cor sólida"
+  },
+  "standby_page": {
+    "message": "Ecrã de bloqueio"
+  },
+  "enable_standby_page": {
+    "message": "Ativar a página de espera"
+  },
+  "show_on_new_tabs": {
+    "message": "Mostrar em novos separadores"
+  },
+  "show_after_inactivity": {
+    "message": "Mostrar após um período de inatividade"
+  },
+  "standby_page_clock": {
+    "message": "Relógio da página de espera"
+  },
+  "enable_clock": {
+    "message": "Ativar o relógio"
+  },
+  "standby_page_weather": {
+    "message": "Meteorologia da página de espera"
+  },
+  "enable_weather": {
+    "message": "Ativar a meteorologia"
+  },
+  "main_view": {
+    "message": "Vista principal"
+  },
+  "display_width": {
+    "message": "Largura de exibição"
+  },
+  "icon": {
+    "message": "Ícone"
+  },
+  "style": { "message": "Estilo" },
+  "layout": { "message": "Layout" },
+  "arrangement": { "message": "Disposição" },
+  "auto_fit_columns": { "message": "Número automático de colunas" },
+  "fixed_columns": { "message": "Número fixo de colunas" },
+  "column_count": { "message": "Número de colunas" },
+  "show_notification_badge": {
+    "message": "Exibir selo de notificação"
+  },
+  "show_add_button": {
+    "message": "Mostrar botão adicionar"
+  },
+  "row_gap": {
+    "message": "Espaçamento entre linhas"
+  },
+  "column_gap": {
+    "message": "Espaçamento entre colunas"
+  },
+  "width": {
+    "message": "Largura"
+  },
+  "height": {
+    "message": "Altura"
+  },
+  "border_radius": {
+    "message": "Raio da borda"
+  },
+  "opacity": {
+    "message": "Opacidade"
+  },
+  "shadow": {
+    "message": "Sombra"
+  },
+  "size": {
+    "message": "Tamanho"
+  },
+  "simple": {
+    "message": "Simples"
+  },
+  "detailed": {
+    "message": "Detalhada"
+  },
+  "preset_layout_0": {
+    "message": "Clássico"
+  },
+  "preset_layout_1": {
+    "message": "Clássico (compacto)"
+  },
+  "preset_layout_2": {
+    "message": "Simples"
+  },
+  "preset_layout_3": {
+    "message": "Simples (compacto)"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "added_successfully": {
+    "message": "Adicionado com sucesso"
+  },
+  "all": {
+    "message": "Todos"
+  },
+  "important": {
+    "message": "Importante"
+  },
+  "incomplete": {
+    "message": "Incompletas"
+  },
+  "completed": {
+    "message": "Concluídas"
+  },
+  "icon_category_popular": {
+    "message": "Popular"
+  },
+  "icon_category_shopping": {
+    "message": "Compras"
+  },
+  "icon_category_social": {
+    "message": "Social"
+  },
+  "icon_category_entertainment": {
+    "message": "Entretenimento"
+  },
+  "icon_category_news_and_reading": {
+    "message": "Notícias e leitura"
+  },
+  "icon_category_productivity": {
+    "message": "Produtividade"
+  },
+  "icon_category_internal_apps": {
+    "message": "Aplicativos internos"
+  },
+  "icon_category_graphics": {
+    "message": "Gráfico"
+  },
+  "icon_category_lifestyle": {
+    "message": "Estilo de vida"
+  },
+  "icon_category_travel": {
+    "message": "Viagem"
+  },
+  "icon_category_technology_and_education": {
+    "message": "Tecnologia e Educação"
+  },
+  "icon_category_finance": {
+    "message": "Finanças"
+  },
+  "wallpaper_category_nature": {
+    "message": "Natureza"
+  },
+  "wallpaper_category_people": {
+    "message": "Pessoas"
+  },
+  "wallpaper_category_animals": {
+    "message": "Animais"
+  },
+  "wallpaper_category_architecture": {
+    "message": "Arquitetura"
+  },
+  "wallpaper_category_anime": {
+    "message": "Animes"
+  },
+  "add_manually": {
+    "message": "Adicionar manualmente"
+  },
+  "add_icon": {
+    "message": "Adicionar ícone"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "delete": {
+    "message": "Excluir"
+  },
+  "multi_select_delete": { "message": "Selecionar vários para eliminar" },
+  "selected_icon_count": {
+    "message": "$count$ ícones selecionados",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "Tem a certeza de que pretende eliminar os $count$ ícones selecionados?",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "Tem a certeza de que pretende eliminar este item?"
+  },
+  "hide": {
+    "message": "Ocultar"
+  },
+  "add_group": {
+    "message": "Adicionar grupo"
+  },
+  "edit_group": {
+    "message": "Editar grupo"
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "modify": {
+    "message": "Modificar"
+  },
+  "modified_successfully": {
+    "message": "Modificado com sucesso"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "confirm": {
+    "message": "Confirmar"
+  },
+  "add_and_continue": {
+    "message": "Adicionar e continuar"
+  },
+  "upload_icon": {
+    "message": "Carregar ícone"
+  },
+  "address": {
+    "message": "Endereço"
+  },
+  "website_name": {
+    "message": "Nome do site"
+  },
+  "desc": {
+    "message": "Descrição"
+  },
+  "website_desc_optional": {
+    "message": "Descrição do site (opcional)"
+  },
+  "background_color": {
+    "message": "Cor de fundo"
+  },
+  "official": {
+    "message": "Oficial"
+  },
+  "official_lib": {
+    "message": "Biblioteca oficial"
+  },
+  "exit_preview": {
+    "message": "Sair da pré-visualização"
+  },
+  "preview": {
+    "message": "Pré-visualização"
+  },
+  "searching": {
+    "message": "Procurando"
+  },
+  "not_found": {
+    "message": "Não encontrado"
+  },
+  "request_inclusion": {
+    "message": "Pedido de inclusão"
+  },
+  "request_submitted_successfully": {
+    "message": "Pedido enviado com sucesso"
+  },
+  "thats_all": {
+    "message": "É tudo"
+  },
+  "it_is_empty": {
+    "message": "Está vazio"
+  },
+  "text": {
+    "message": "Texto"
+  },
+  "upload": {
+    "message": "Carregar"
+  },
+  "icon_text": {
+    "message": "Texto do ícone"
+  },
+  "required": {
+    "message": "Obrigatório"
+  },
+  "edit_icon": {
+    "message": "Editar ícone"
+  },
+  "group": {
+    "message": "Grupo"
+  },
+  "loading": {
+    "message": "Carregando"
+  },
+  "replace": {
+    "message": "Substituir"
+  },
+  "change_interval": {
+    "message": "Alterar intervalo"
+  },
+  "second_unit": {
+    "message": "seg"
+  },
+  "minute_unit": {
+    "message": "minutos"
+  },
+  "hour_unit": {
+    "message": "hora"
+  },
+  "category": {
+    "message": "Categoria"
+  },
+  "unknown": {
+    "message": "Desconhecido"
+  },
+  "never": {
+    "message": "Nunca"
+  },
+  "24_hour_format": {
+    "message": "Formato de 24 horas"
+  },
+  "scroll_or_click": {
+    "message": "Role ou clique"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "Escolha uma cidade para mostrar a meteorologia aqui"
+  },
+  "city": {
+    "message": "Cidade"
+  },
+  "not_selected": {
+    "message": "Não selecionado"
+  },
+  "choose_city": {
+    "message": "Escolher cidade"
+  },
+  "temperature_unit": {
+    "message": "Unidade de temperatura"
+  },
+  "celsius": {
+    "message": "Celsius"
+  },
+  "fahrenheit": {
+    "message": "Fahrenheit"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "Bem-vindo ao novo separador MONKNOW"
+  },
+  "set_nickname_first": {
+    "message": "Defina primeiro o seu nome de utilizador"
+  },
+  "skip": {
+    "message": "Pular"
+  },
+  "prev_step": {
+    "message": "Anterior"
+  },
+  "next_step": {
+    "message": "Seguinte"
+  },
+  "allow_access": {
+    "message": "Permitir acesso"
+  },
+  "next_one": {
+    "message": "Seguinte"
+  },
+  "next_wallpaper": {
+    "message": "Papel de parede seguinte"
+  },
+  "download": {
+    "message": "Baixar"
+  },
+  "download_wallpaper": {
+    "message": "Transferir papel de parede"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "Já tem uma conta? Inicie sessão agora"
+  },
+  "sign_in_now": {
+    "message": "Iniciar sessão agora"
+  },
+  "skip_setup_and_enter": {
+    "message": "Ignorar a configuração e entrar diretamente"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "Entrar diretamente sem criar uma conta"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "Entrar diretamente sem iniciar sessão"
+  },
+  "sign_up_again": {
+    "message": "Endereço de e-mail incorreto? Registe-se novamente"
+  },
+  "stay_logged_out": {
+    "message": "Continuar sem iniciar sessão"
+  },
+  "please_complete_form": {
+    "message": "Preencha todos os campos obrigatórios."
+  },
+  "welcome_back": {
+    "message": "Bem-vindo de volta"
+  },
+  "sign_in": {
+    "message": "Iniciar sessão"
+  },
+  "email": {
+    "message": "E-mail"
+  },
+  "password": {
+    "message": "Senha"
+  },
+  "forgot_password": {
+    "message": "Esqueceu sua senha?"
+  },
+  "no_account_sign_up_now": {
+    "message": "Não tem uma conta? Registe-se agora"
+  },
+  "email_not_found": {
+    "message": "Não existe uma conta associada a este endereço de e-mail."
+  },
+  "email_format_invalid": {
+    "message": "Introduza um endereço de e-mail válido."
+  },
+  "captcha_expired": {
+    "message": "O código de verificação expirou."
+  },
+  "captcha_invalid": {
+    "message": "Código de verificação inválido."
+  },
+  "email_or_password_invalid": {
+    "message": "E-mail ou senha inválidos."
+  },
+  "visitor_backup_first_login_description": {
+    "message": "Ao iniciar sessão numa conta pela primeira vez, os seus dados atuais de visitante serão guardados nessa conta."
+  },
+  "visitor_backup_required_for_login": {
+    "message": "Parar o início de sessão se não for possível guardar os meus dados atuais de visitante"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "Para guardar previamente os seus grupos de sites, exporte-os para marcadores em Configurações → Geral → Ícone e importe-os depois de iniciar sessão."
+  },
+  "visitor_backup_login_stopped": {
+    "message": "Já foi iniciada sessão nesta conta, pelo que não é possível guardar os seus dados atuais de visitante. O início de sessão foi interrompido."
+  },
+  "user_full_backup_in_progress": {
+    "message": "Esta conta está a efetuar uma cópia de segurança dos dados."
+  },
+  "email_already_registered": {
+    "message": "Este endereço de e-mail já está registado."
+  },
+  "reset_password": {
+    "message": "Repor palavra-passe"
+  },
+  "create_account_to_sync_data": {
+    "message": "Crie uma conta para sincronizar os seus dados"
+  },
+  "password_reset_email_sent": {
+    "message": "Enviámos um e-mail de reposição da palavra-passe para $email$. Consulte a sua caixa de entrada para repor a palavra-passe.",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "Registar"
+  },
+  "captcha": {
+    "message": "Código de verificação por imagem"
+  },
+  "visitor_slogan_1": {
+    "message": "Inicie sessão para sincronizar os seus dispositivos, "
+  },
+  "visitor_slogan_2": {
+    "message": "e continuar noutro dispositivo a partir do ponto onde ficou."
+  },
+  "change_nickname": {
+    "message": "Alterar nome de utilizador"
+  },
+  "change_profile_picture": {
+    "message": "Alterar fotografia de perfil"
+  },
+  "change_password": {
+    "message": "Alterar palavra-passe"
+  },
+  "sign_out": {
+    "message": "Terminar sessão"
+  },
+  "new_nickname": {
+    "message": "Novo nome de utilizador"
+  },
+  "nickname": {
+    "message": "Nome de utilizador"
+  },
+  "inconsistent": {
+    "message": "Inconsistente"
+  },
+  "old_password": {
+    "message": "Palavra-passe atual"
+  },
+  "new_password": {
+    "message": "Nova palavra-passe"
+  },
+  "confirm_new_password": {
+    "message": "Confirmar a nova palavra-passe"
+  },
+  "old_password_incorrect": {
+    "message": "A palavra-passe atual está incorreta."
+  },
+  "network_error": {
+    "message": "Erro de rede"
+  },
+  "server_error": {
+    "message": "Erro de servidor"
+  },
+  "app_error": {
+    "message": "Erro da aplicação"
+  },
+  "user_state_not_ready": {
+    "message": "O estado do utilizador ainda não está pronto"
+  },
+  "unknown_error": {
+    "message": "Erro desconhecido"
+  },
+  "user_changed": {
+    "message": "Utilizador alterado"
+  },
+  "success": {
+    "message": "Sucesso"
+  },
+  "failed": {
+    "message": "Falha"
+  },
+  "info": {
+    "message": "Informações"
+  },
+  "warning": {
+    "message": "Aviso"
+  },
+  "image_size_can_not_exceed": {
+    "message": "O tamanho da imagem não pode exceder $size_limit$.",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "Importado com sucesso"
+  },
+  "import_from_bookmarks": {
+    "message": "Importar a partir dos favoritos"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "Foram selecionados demasiados favoritos. Importe-os em lotes através de Definições → Geral → Importar a partir dos favoritos."
+  },
+  "select_bookmarks_to_import": {
+    "message": "Selecione os favoritos que pretende importar"
+  },
+  "need_bookmarks_permission": {
+    "message": "Permita o acesso aos favoritos para os importar."
+  },
+  "all_bookmarks": {
+    "message": "Todos os Favoritos"
+  },
+  "target_group": {
+    "message": "Grupo de destino"
+  },
+  "not_recognized": {
+    "message": "Não reconhecido"
+  },
+  "file_url_not_supported": {
+    "message": "Ainda não é possível abrir ficheiros locais"
+  },
+  "not_supported_in_this_browser": {
+    "message": "Não suportado neste navegador"
+  },
+  "todo": {
+    "message": "Tarefas"
+  },
+  "add_task": {
+    "message": "Adicionar tarefa"
+  },
+  "delete_all_completed_tasks": {
+    "message": "Excluir todas as tarefas concluídas"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "Tem certeza de que deseja excluir todas as tarefas concluídas?"
+  },
+  "any_plans": {
+    "message": "Tem algum plano?"
+  },
+  "any_important_plans": {
+    "message": "Tem algum plano importante?"
+  },
+  "scroll_to_switch_groups": {
+    "message": "Role para mudar o grupo"
+  },
+  "remember_last_opened_group": {
+    "message": "Memorizar o último grupo aberto"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "Tornado"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "Tempestade tropical"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "Furacão"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "Tempestades severas"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "Tempestades"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "Chuva e neve misturadas"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "Chuva e granizo misturados"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "Neve e granizo misturados"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "Chuviscos congelantes"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "Chuvisco"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "Chuva congelante"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "Aguaceiros"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "Chuva"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "Aguaceiros de neve"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "Nevascas leves"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "Neve soprada pelo vento"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "Neve"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "Granizo"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "Chuva e granizo"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "Poeira"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "Nebuloso"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "Neblina"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "Fumo"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "Ventoso"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "Ventoso"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "Frio"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "Nublado"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "Predominantemente nublado"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "Predominantemente nublado"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "Parcialmente nublado"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "Parcialmente nublado"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "Céu claro"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "Ensolarado"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "Céu claro"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "Céu claro"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "Chuva e granizo misturados"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "Quente"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "Tempestades isoladas"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "Tempestades dispersas"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "Aguaceiros dispersos"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "Chuva intensa"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "Aguaceiros de neve dispersos"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "Neve pesada"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "Nevasca"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "Não disponível"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "Aguaceiros dispersos"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "Aguaceiros de neve dispersos"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "Trovoadas dispersas"
+  },
+  "membership_benefit_remove_ad_rebate": { "message": "Remover distrações" },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "Sem ter de os ver nem de os contornar"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "Com uma subscrição, os anúncios e os conteúdos promocionais comerciais no seu novo separador serão removidos automaticamente, ficando apenas o conteúdo que escolhe. O seu apoio também nos ajuda a reduzir gradualmente a nossa dependência de receitas de parcerias comerciais, para que o produto responda melhor às suas necessidades."
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "Longe da extensão, perto dos seus sites favoritos"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "No telemóvel, tablet ou computador, inicie sessão no MONKNOW Web para consultar os seus grupos e ícones sincronizados e abrir sites diretamente."
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "Abrir MONKNOW Web"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "Mais do que uma imagem"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "O fundo também pode esconder ideias divertidas. Mexa o rato, experimente outra paleta ou volte a abrir um separador para descobrir novos detalhes na paisagem. Vamos continuar a acrescentar mais fundos criativos. Partilhe connosco por e-mail as paisagens que gostaria de ver."
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "Os seus papéis de parede favoritos, à vez"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "Adicione as suas imagens favoritas à biblioteca de papéis de parede locais. Os membros podem guardar até $limit$ papéis de parede, mostrar um à escolha ou definir um intervalo para a alternância automática.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "Ajustar manualmente o desfoque do papel de parede"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "Mais nítido ou mais suave, a escolha é sua"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "Ajuste ao seu gosto o desfoque dos papéis de parede de imagem e criativos para preservar os detalhes da paisagem ou suavizar o fundo. A definição também se aplica quando o desfoque está ativado na página de espera."
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "Ajustar a largura do menu estreito"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "Um pouco mais largo, mesmo à medida"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "Faltam sempre algumas letras para ver os nomes dos grupos por inteiro? Alargue um pouco o menu estreito para dar mais espaço ao texto."
+  },
+  "hide_icon_label": { "message": "Ocultar nomes dos ícones" },
+  "membership_benefit_builtin_icon": {
+    "message": "Ícones integrados sem marca de água"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "Mais opções para grupos e ícones"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "Todos os ícones integrados podem ser apresentados sem marca de água."
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "Ocultar nomes dos ícones no modo Simples"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "Ícones familiares, reconhecidos num relance"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "Oculte os nomes por baixo dos ícones e recupere o espaço que ocupam para uma disposição dos ícones mais compacta."
+  },
+  "membership_benefit_hide_search": {
+    "message": "Ocultar a barra de pesquisa"
+  },
+  "membership_benefit_hide_search_subtitle": {
+    "message": "Menos também é bom"
+  },
+  "membership_benefit_hide_search_description": {
+    "message": "Deixe apenas os seus sites favoritos e o papel de parede."
+  },
+  "membership_benefit_custom_search": {
+    "message": "Motores de pesquisa personalizados"
+  },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "Ou então, pesquise à sua maneira"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "Adicione os motores de pesquisa que mais utiliza e alterne entre eles quando quiser."
+  },
+  "show_search_box": {
+    "message": "Mostrar a barra de pesquisa"
+  },
+  "membership_benefit_philosophy": {
+    "message": "As ferramentas não devem criar mais encargos. Queremos que cada novo separador comece em tranquilidade."
+  },
+  "hide_search_box": { "message": "Ocultar a barra de pesquisa" },
+  "builtin_icon": {
+    "message": "Ícones incorporados"
+  },
+  "builtin_icon_more": {
+    "message": "Mais"
+  },
+  "builtin_icon_field": {
+    "message": "Ícone"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "Sem uma subscrição, os ícones premium são apresentados com uma marca de água MK+."
+  },
+  "builtin_icon_free": {
+    "message": "Grátis"
+  },
+  "select_builtin_icon": {
+    "message": "Escolher um ícone"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "Trabalho e aprendizagem"
+  },
+  "builtin_icon_category_tools": {
+    "message": "Ferramentas"
+  },
+  "builtin_icon_category_development": {
+    "message": "Desenvolvimento"
+  },
+  "builtin_icon_category_finance": {
+    "message": "Finanças"
+  },
+  "builtin_icon_category_life": {
+    "message": "Vida quotidiana"
+  },
+  "builtin_icon_category_media": {
+    "message": "Entretenimento e criação"
+  },
+  "find_website_image": { "message": "Encontrar imagens no site" },
+  "find_website_image_hint": { "message": "Ou procurar no site" },
+  "website_image": { "message": "Imagens do site" },
+  "need_website_image_permission": {
+    "message": "Permita o acesso a todos os sites para procurar imagens."
+  },
+  "website_image_not_found": {
+    "message": "Não foram encontradas imagens utilizáveis no site"
+  },
+  "local_wallpaper_library": {
+    "message": "Biblioteca de fundos locais"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "Posição predefinida"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "O espaço predefinido contém a imagem apresentada quando não tens uma subscrição ativa ou o papel de parede selecionado não está disponível. Podes substituir a imagem a qualquer momento, mas o espaço mantém-se em primeiro lugar e não pode ser movido nem eliminado."
+  },
+  "local_wallpaper_move_forward": {
+    "message": "Mover para a frente"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "Mover para trás"
+  },
+  "local_wallpaper_apply": {
+    "message": "Definir como fundo atual"
+  },
+  "local_wallpaper_usage": {
+    "message": "Utilizados: $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "Regras de carregamento"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "As imagens são carregadas para armazenamento na nuvem. Não carregue conteúdo pornográfico, sexualmente explícito, extremista violento, que viole direitos de terceiros ou outro conteúdo ilegal ou proibido. As imagens que violem a legislação aplicável ou as regras do serviço de armazenamento podem ter o acesso restringido e deixar de carregar. Guarde os ficheiros originais."
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "Este fundo será removido da biblioteca em todos os dispositivos. Continuar?"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "O intervalo é partilhado com a biblioteca oficial. A apresentação de fundos locais requer Plus."
+  },
+  "local_wallpaper_plus_description": {
+    "message": "Os membros podem guardar até $limit$ fundos locais e escolher o intervalo de mudança automática.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "Substituir imagem" },
+  "update_promotion_title": {
+    "message": "Novidades"
+  },
+  "update_promotion_changelog_link": {
+    "message": "Ver o registo de alterações desta versão"
+  },
+  "wallpaper_flight": { "message": "Voo" },
+  "wallpaper_flight_variant_islands": { "message": "Ilhas" },
+  "wallpaper_flight_variant_planets": { "message": "Planetas" },
+  "wallpaper_glide": {
+    "message": "Deslize"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "Na neve"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "Na areia"
+  },
+  "search_suggestions": {
+    "message": "Sugestões de pesquisa"
+  },
+  "search_suggestions_setting_description": {
+    "message": "À medida que escreve, a extensão apresenta sugestões de pesquisa do serviço selecionado. A disponibilidade depende da sua ligação de rede e do serviço."
+  },
+  "not_used": {
+    "message": "Não usar"
+  },
+  "search_suggestions_guide_description": {
+    "message": "Pode escolher o fornecedor de sugestões de pesquisa. Ao introduzir um termo, a extensão envia-o diretamente para esse fornecedor e apresenta as sugestões devolvidas."
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "Ativar e abrir definições"
+  },
+  "search_suggestions_permission_description": {
+    "message": "Permita que a extensão aceda a $domain$ para obter sugestões de pesquisa deste serviço.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "Não utilizar por agora"
+  },
+  "search_history": {
+    "message": "Histórico de pesquisa"
+  },
+  "search_history_setting_description": {
+    "message": "Guarde as 5 pesquisas mais recentes apenas neste dispositivo."
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "O que pesquisou antes, à mão para a próxima vez"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "Guarde as suas 5 pesquisas mais recentes e clique para pesquisar novamente. O histórico é guardado apenas neste dispositivo."
+  },
+  "changelog_version_info": {
+    "message": "Informações da versão"
+  },
+  "changelog_current_version": {
+    "message": "Versão atual ($version$)",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "Atualizações por ler"
+  },
+  "changelog_full_log": {
+    "message": "Registo completo de alterações"
+  },
+  "changelog_unread": {
+    "message": "Por ler"
+  },
+  "changelog_no_unread": {
+    "message": "Sem atualizações por ler"
+  },
+  "changelog_view_all": {
+    "message": "Ver todas as atualizações"
+  },
+  "changelog_add_icon": {
+    "message": "Adicionar ícone do registo de alterações"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "O ícone do registo de alterações será adicionado ao grupo «$group_name$» para poder consultar as atualizações a qualquer momento. Ative «$badge_setting$» em $settings_path$ para mostrar o número de atualizações por ler no ícone.",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "Marcar tudo como lido"
+  },
+  "daily_picks": {
+    "message": "DailyPicks"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "Informações do papel de parede"
+  },
+  "daily_picks_open_original_image": {
+    "message": "Abrir a imagem original"
+  },
+  "daily_picks_open_source": {
+    "message": "Saber mais sobre este papel de parede"
+  },
+  "daily_picks_preferred_region": {
+    "message": "Região preferida"
+  },
+  "daily_picks_source_with_region": {
+    "message": "Origem: $source$ ($region$)",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "Publicado em $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "Origem: $source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

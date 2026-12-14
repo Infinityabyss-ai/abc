@@ -1,0 +1,1671 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "使用位置：$path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "内置图形，分组与图标都有更多选择"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "为分组挑选更贴切的图形，也为找不到合适图片的图标多添一种选择。会员可享所有内置图形无水印展示。"
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "搜索建议，来源由你选"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "支持选择 Google、Bing 或 Baidu 提供搜索建议，可在设置中切换；如果觉得打扰，也可以随时关闭。"
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "窄距菜单，再宽一点就刚好"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "喜欢窄距菜单的紧凑，分组名称却总差几个字才显示完整？新增「额外宽度」设置，按需调宽一点，给文字多留些空间。"
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "搜索框显示更协调"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "修复创意壁纸主题下搜索建议文字颜色异常，以及默认主题下搜索框聚焦时出现异常黑色边框的问题。"
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "新增「每日精选」创意壁纸"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "「每日精选」有独立的图源，每天更新。在「设置 → 主题&壁纸 → 创意壁纸」中选择「每日精选」即可开启。遇到喜欢的壁纸，可以在新标签页的右键菜单中选择「壁纸信息」了解它的来历，或选择「打开原图」在新标签页中查看高清原图。"
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "图片壁纸切换更连贯"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "换壁纸时，原来的画面会留到新图加载完成，再自然过渡到新画面。"
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "购买会员时，选完付款方式就能看到支付按钮"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "点击付款方式后，如果看不到「前往支付」按钮，弹窗会自动滚动到按钮所在的位置。"
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "固定列数布局的最大图标尺寸设置向所有用户开放"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "你可以同时设定一行放几个图标、图标最多放多大，让布局在不同窗口宽度下都符合你的预期。"
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "滑动切换分组更跟手"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "在支持的浏览器中，连续滑动时，更容易顺畅地切到下一个分组。"
+  },
+  "update_promotion_changelog_title": {
+    "message": "更新消息，想看时再看"
+  },
+  "update_promotion_changelog_description": {
+    "message": "有新功能介绍时，更新提示不再自动弹出打断你。你可以随时在设置的「版本信息」里查看，也可以把「更新日志」图标加到常用分组，开启角标后一眼看到有几条未读更新。"
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "固定列数布局拖拽改进"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "只想按顺序排列，拖动时其他图标会自动补位；想自己安排位置，也能留出空位，按行列摆放。新增拖拽放置提示，并修复拖拽时的页面抖动。可在图标布局设置中切换为「固定列数」试试。"
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "外观预览与辅助线"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "边调边看主页效果，辅助线标出尺寸与间距，配合数值说明，让每个设置如何影响布局一目了然。"
+  },
+  "update_promotion_search_history_title": {
+    "message": "搜索历史记录"
+  },
+  "update_promotion_search_history_description": {
+    "message": "保留最近 5 条搜索记录，点击再次搜索，仅存储在本地。可在「设置 → 搜索」中开启。"
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "隐藏图标名称"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "支持隐藏简单模式下的图标名称，减少文字占用的空间。可在「设置 → 外观 → 图标外观 → 样式」中开启。"
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "图标尺寸上限"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "为固定列数布局设置图标尺寸上限，让宽屏主页也能保持你喜欢的图标大小。"
+  },
+  "adjust_preview_size_limit": {
+    "message": "最大尺寸：$size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "已达上限"
+  },
+  "icon_max_size": {
+    "message": "最大尺寸"
+  },
+  "adjust_preview_shared_width": {
+    "message": "相对于可用区域 · 同时影响搜索框和图标布局"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "相对于搜索框可用区域"
+  },
+  "adjust_preview_standard_size": {
+    "message": "以标准尺寸 $size$ 为基准",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "以显示宽度的 1/$columns$ 为基准，受最大尺寸限制",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "以当前图标高度为基准"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "当前“尺寸”为 $size$%，剩余横向空间占 $remaining$%",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "以剩余横向空间均分到列间后的宽度为基准"
+  },
+  "wallpaper_compression_title": {
+    "message": "图片大小超限"
+  },
+  "wallpaper_compression_description": {
+    "message": "为了让壁纸加载保持流畅，我们将图片大小限制为 2.5 MB。您可以自行压缩后重新上传，也可以交给我们自动压缩。自动压缩可能降低画质或分辨率，透明区域将变为白色。"
+  },
+  "wallpaper_compression_confirm": {
+    "message": "自动压缩"
+  },
+  "export_to_bookmarks": {
+    "message": "导出到书签"
+  },
+  "bookmarks_export_description": {
+    "message": "将全部分组中的网址图标导出为浏览器书签，保留分组、名称、网址及顺序，不包含图标的外观数据。"
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "推荐注册并登录账号，通过云同步在多台设备间同步网址分组和设置。注册新账号并登录后，当前设备的网址分组和设置会完整备份到云端。"
+  },
+  "bookmarks_export_folder_name": {
+    "message": "文件夹名称"
+  },
+  "bookmarks_export_name_required": {
+    "message": "请输入文件夹名称。"
+  },
+  "bookmarks_export_permission_required": {
+    "message": "请允许访问浏览器书签后再导出。"
+  },
+  "bookmarks_export_create_failed": {
+    "message": "无法创建导出文件夹，请检查书签权限后重试。"
+  },
+  "bookmarks_export_completed": {
+    "message": "导出完成"
+  },
+  "bookmarks_export_partial": {
+    "message": "部分导出完成"
+  },
+  "bookmarks_export_total": {
+    "message": "发现"
+  },
+  "bookmarks_export_added": {
+    "message": "已添加"
+  },
+  "bookmarks_export_filtered": {
+    "message": "已跳过"
+  },
+  "bookmarks_export_failed": {
+    "message": "失败"
+  },
+  "bookmarks_export_location": {
+    "message": "已在书签栏第一位创建文件夹「$folder$」。",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "导出内容不包含图标的外观数据，扩展内部功能入口不会导出。"
+  },
+  "bookmarks_export_view": {
+    "message": "查看书签"
+  },
+  "bookmarks_export_download": {
+    "message": "下载书签文件"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "按 $shortcut$ 打开书签管理器，在书签栏中查看导出的文件夹。",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "未添加的项目"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "没有未添加的项目"
+  },
+  "bookmarks_export_reason": {
+    "message": "原因"
+  },
+  "bookmarks_export_internal": {
+    "message": "扩展内部功能入口"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "分组文件夹创建失败，未添加"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "添加失败"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "无法创建分组文件夹「$group$」。",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "无法打开书签管理器，请通过浏览器菜单查看。"
+  },
+  "bookmarks_export_done": {
+    "message": "完成"
+  },
+  "bookmarks_export_submit": {
+    "message": "导出"
+  },
+  "wallpaper_blur": { "message": "壁纸模糊" },
+  "standby_page_blur": { "message": "待机页模糊" },
+  "manually_adjust_blur_amount": { "message": "手动调整模糊程度" },
+  "wallpaper_blur_percentage": { "message": "模糊程度" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "关闭时使用预生成的模糊图片，性能更好；开启后可实时调整模糊程度，柔化效果更自然，但可能增加性能开销。"
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "关闭时使用默认模糊程度；开启后可实时调整模糊程度。动态壁纸的实时模糊可能增加性能开销。"
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "月会员约一趟公交的花费，\n年会员约一份工作餐的花费。\n让喜欢的风景，每天陪您。"
+  },
+  "feature_promotion_got_it": { "message": "我知道了" },
+  "extension_name": {
+    "message": "MONKNOW 新标签页 - 个性化面板"
+  },
+  "extension_desc": {
+    "message": "这是您梦寐以求的新标签页，支持网站链接分组管理、数据实时云同步和深色主题。"
+  },
+  "wallpaper_tag_animated": { "message": "动态" },
+  "wallpaper_tag_random": { "message": "随机" },
+  "wallpaper_tag_daily_update": { "message": "每日更新" },
+  "wallpaper_tag_independent_source": { "message": "独立图源" },
+  "creative_wallpaper": { "message": "创意壁纸" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · 会员权益抢先体验",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "关闭会员权益提示"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "您正在未开通会员的情况下体验创意壁纸，因此主页会显示会员权益提示。\n如需关闭，请前往“设置 → 主题&壁纸 → 壁纸”，切换为官方壁纸、本地壁纸或纯色背景；开通会员后，此提示也会自动隐藏。"
+  },
+  "explore_membership_benefits": { "message": "了解更多会员权益" },
+  "creative_wallpaper_trial_description": {
+    "message": "未开通会员的用户也可体验创意壁纸，使用时主页会显示会员权益入口。"
+  },
+  "page_colors_follow_wallpaper": { "message": "页面配色跟随壁纸" },
+  "icon_colors_follow_wallpaper": { "message": "图标配色跟随壁纸" },
+  "wallpaper_koi_pond": { "message": "鲤池" },
+  "wallpaper_tides": { "message": "潮汐" },
+  "wallpaper_tides_palette_blue": { "message": "晴蓝" },
+  "wallpaper_tides_palette_lagoon": { "message": "碧海" },
+  "wallpaper_tides_palette_dusk": { "message": "暮霞" },
+  "wallpaper_clouds": { "message": "云彩" },
+  "wallpaper_paper_landscape": { "message": "一纸远山" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "水墨" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "青绿" },
+  "wallpaper_paper_landscape_palette_smoky_purple": { "message": "烟紫" },
+  "palette": { "message": "配色" },
+  "wallpaper_koi_pond_palette_jade": { "message": "翡翠" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "晴空" },
+  "wallpaper_clouds_palette_sunset": { "message": "晚霞" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "月白" },
+  "wallpaper_koi_pond_palette_amber": { "message": "琥珀" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "胭脂" },
+  "search": {
+    "message": "搜索"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "membership": { "message": "会员服务" },
+  "monknow_web": { "message": "MONKNOW 网页版" },
+  "current_status": { "message": "当前状态" },
+  "refresh": { "message": "刷新" },
+  "basic_features_ready": { "message": "基础功能已就绪" },
+  "choose_membership_plan_description": {
+    "message": "可在下方选择会员方案。"
+  },
+  "choose_membership_plan": { "message": "选择会员方案" },
+  "membership_payment_plan_unavailable": { "message": "暂无可用付款方案。" },
+  "membership_plan_monthly": { "message": "月度会员" },
+  "membership_plan_yearly": { "message": "年度会员" },
+  "membership_billing_cycle_monthly": { "message": "每月" },
+  "membership_billing_cycle_yearly": { "message": "每年" },
+  "payment_method": { "message": "付款方式" },
+  "membership_payment_provider_alipay": { "message": "支付宝" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": { "message": "国际支付" },
+  "payment_redirect_to_provider": {
+    "message": "将跳转至 $provider$ 完成支付。",
+    "placeholders": {
+      "provider": { "content": "$1" }
+    }
+  },
+  "payment_auto_renewal_description": {
+    "message": "您的会员资格将$billing_cycle$自动续费。您可以随时在会员服务中关闭。",
+    "placeholders": {
+      "billing_cycle": { "content": "$1" }
+    }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "到期后不会自动续费。"
+  },
+  "proceed_to_payment": { "message": "前往支付" },
+  "membership_payment_confirmation_title": { "message": "确认支付" },
+  "membership_payment_confirmation_description": {
+    "message": "已打开支付页面，请完成支付后返回此处确认。"
+  },
+  "membership_payment_completed": { "message": "我已完成支付" },
+  "membership_payment_not_now": { "message": "暂不支付" },
+  "membership_payment_order_unavailable": {
+    "message": "套餐不存在或当前不可用。"
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "已开启自动续费，无需手动续费。"
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "当前会员有效期内，暂不能开通自动续费。"
+  },
+  "membership_active": { "message": "会员已开通" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "将通过 $provider$ 自动续费。",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "续费周期：$billing_cycle$。",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "续费金额：$renewal_amount$。",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "下次续费：$next_renewal_at$。",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "会员有效至 $expires_at$。可选择会员方案续费。",
+    "placeholders": {
+      "expires_at": { "content": "$1" }
+    }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "会员有效至 $expires_at$。自动续费已关闭，本期结束后不再续费。",
+    "placeholders": {
+      "expires_at": { "content": "$1" }
+    }
+  },
+  "membership_auto_renewal_management": { "message": "自动续费管理" },
+  "membership_auto_renewal_management_description": {
+    "message": "如需停止后续自动扣款，可在此取消自动续费。"
+  },
+  "cancel_auto_renewal": { "message": "取消自动续费" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "取消后当前会员仍可使用至到期时间，之后将不再自动续费，且无法立即恢复自动续费。如需继续使用，请在会员到期后重新购买。"
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "当前会员状态已发生变化，因此暂时无法取消自动续费。请刷新后重试。"
+  },
+  "membership_benefits_register_description": {
+    "message": "注册账户后，您可以选择套餐开通会员。"
+  },
+  "membership_benefits_join_description": {
+    "message": "开通会员，即可享受以上权益。"
+  },
+  "membership_register_now": { "message": "即刻注册" },
+  "membership_register_title": {
+    "message": "为保障您的会员权益，开通会员前需先注册账户"
+  },
+  "membership_register_sync_description": {
+    "message": "只需一个邮箱即可注册。注册并登录后，当前的网址和设置会同步到云端，换设备也能继续使用，无需重新整理。"
+  },
+  "membership_join_now": { "message": "即刻开通" },
+  "membership_status": { "message": "会员状态" },
+  "membership_benefits": { "message": "会员权益" },
+  "membership_duration_records": { "message": "开通记录" },
+  "membership_duration_record_created_at": { "message": "开通时间" },
+  "membership_duration_record_expires_at": { "message": "有效至" },
+  "membership_duration_record_source": { "message": "来源" },
+  "membership_duration_record_order_id": { "message": "订单号" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$ 天",
+    "placeholders": {
+      "days": { "content": "$1" }
+    }
+  },
+  "membership_duration_record_source_manualPurchase": { "message": "主动购买" },
+  "membership_duration_record_source_autoRenewal": { "message": "自动续费" },
+  "membership_duration_records_empty": { "message": "暂无开通记录。" },
+  "general": {
+    "message": "常规"
+  },
+  "theme_and_wallpaper": {
+    "message": "主题&壁纸"
+  },
+  "appearance": {
+    "message": "外观"
+  },
+  "about_and_feedback": {
+    "message": "关于与反馈"
+  },
+  "feedback_and_rating": {
+    "message": "反馈与评分"
+  },
+  "feedback": {
+    "message": "反馈"
+  },
+  "feedback_url": {
+    "message": "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASCXo9JUM1I3NjFXQkRCSEhSR0dVSzhZR1o2TVZKVi4u"
+  },
+  "uninstall_reason_feedback_url": {
+    "message": "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASCXo9JUMzFHTTY1T1A4RUpXRkxXSDg1VTMxVzhYOS4u"
+  },
+  "rate_five_stars": {
+    "message": "五星好评"
+  },
+  "about": {
+    "message": "关于"
+  },
+  "about_us": {
+    "message": "关于我们"
+  },
+  "homepage": {
+    "message": "主页"
+  },
+  "changelog": {
+    "message": "更新日志"
+  },
+  "privacy_policy": {
+    "message": "隐私政策"
+  },
+  "terms_of_use": {
+    "message": "使用条款"
+  },
+  "contact": {
+    "message": "联系"
+  },
+  "open_target": {
+    "message": "打开方式"
+  },
+  "current_tab": {
+    "message": "当前标签页"
+  },
+  "new_tab": {
+    "message": "新标签页"
+  },
+  "background_tab": {
+    "message": "后台页"
+  },
+  "open": {
+    "message": "打开"
+  },
+  "open_all": {
+    "message": "打开所有"
+  },
+  "open_in_new_tab": {
+    "message": "在新标签页中打开"
+  },
+  "open_in_background_tab": {
+    "message": "在后台页中打开"
+  },
+  "open_in_incognito_window": {
+    "message": "在隐身窗口中打开"
+  },
+  "search_results": {
+    "message": "搜索结果"
+  },
+  "search_engine": {
+    "message": "搜索引擎"
+  },
+  "logo": { "message": "徽标" },
+  "search_box_appearance": {
+    "message": "搜索框外观"
+  },
+  "icon_appearance": { "message": "图标外观" },
+  "search_engine_order": {
+    "message": "搜索引擎排序"
+  },
+  "official_search_engine": {
+    "message": "官方搜索引擎"
+  },
+  "custom_search_engine": {
+    "message": "自定义搜索引擎"
+  },
+  "add_search_engine": {
+    "message": "添加搜索引擎"
+  },
+  "edit_search_engine": {
+    "message": "编辑搜索引擎"
+  },
+  "format_invalid": { "message": "格式不正确" },
+  "custom_search_engine_url_hint": {
+    "message": "使用 %s 表示搜索关键词，例如：https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "查看完整说明" },
+  "no_search_engine": {
+    "message": "暂无搜索引擎"
+  },
+  "no_custom_search_engine": {
+    "message": "暂无自定义搜索引擎"
+  },
+  "included_in_order": { "message": "参与排序" },
+  "action": {
+    "message": "操作"
+  },
+  "move_up": {
+    "message": "上移"
+  },
+  "move_down": {
+    "message": "下移"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "sidebar": {
+    "message": "侧边栏"
+  },
+  "wallpaper": {
+    "message": "壁纸"
+  },
+  "light_theme": {
+    "message": "浅色"
+  },
+  "dark_theme": {
+    "message": "深色"
+  },
+  "follow_the_system": {
+    "message": "跟随系统"
+  },
+  "left_side": {
+    "message": "左侧"
+  },
+  "right_side": {
+    "message": "右侧"
+  },
+  "auto_hide": {
+    "message": "自动隐藏"
+  },
+  "narrow_menu": {
+    "message": "窄距菜单"
+  },
+  "sidebar_extra_width": {
+    "message": "额外宽度"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% 保持原有宽度，100% 与宽距菜单等宽。未开启自动隐藏时，会随窗口空间不足自动收窄。"
+  },
+  "local": {
+    "message": "本地"
+  },
+  "solid_color": {
+    "message": "纯色"
+  },
+  "standby_page": {
+    "message": "待机页"
+  },
+  "enable_standby_page": {
+    "message": "开启待机页"
+  },
+  "show_on_new_tabs": {
+    "message": "打开新标签页时显示"
+  },
+  "show_after_inactivity": {
+    "message": "闲置后显示"
+  },
+  "standby_page_clock": {
+    "message": "待机页时钟"
+  },
+  "enable_clock": {
+    "message": "开启时钟"
+  },
+  "standby_page_weather": {
+    "message": "待机页天气"
+  },
+  "enable_weather": {
+    "message": "开启天气"
+  },
+  "main_view": {
+    "message": "主视图"
+  },
+  "display_width": {
+    "message": "显示宽度"
+  },
+  "icon": {
+    "message": "图标"
+  },
+  "style": { "message": "样式" },
+  "layout": { "message": "布局" },
+  "arrangement": { "message": "排列方式" },
+  "auto_fit_columns": { "message": "自动列数" },
+  "fixed_columns": { "message": "固定列数" },
+  "column_count": { "message": "列数" },
+  "show_notification_badge": {
+    "message": "显示红点提示"
+  },
+  "show_add_button": {
+    "message": "显示添加按钮"
+  },
+  "row_gap": {
+    "message": "行间距"
+  },
+  "column_gap": {
+    "message": "列间距"
+  },
+  "width": {
+    "message": "宽度"
+  },
+  "height": {
+    "message": "高度"
+  },
+  "border_radius": {
+    "message": "圆角"
+  },
+  "opacity": {
+    "message": "不透明度"
+  },
+  "shadow": {
+    "message": "阴影"
+  },
+  "size": {
+    "message": "尺寸"
+  },
+  "simple": {
+    "message": "简单"
+  },
+  "detailed": {
+    "message": "详细"
+  },
+  "preset_layout_0": {
+    "message": "经典"
+  },
+  "preset_layout_1": {
+    "message": "经典（紧凑）"
+  },
+  "preset_layout_2": {
+    "message": "简洁"
+  },
+  "preset_layout_3": {
+    "message": "简洁（紧凑）"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "added_successfully": {
+    "message": "添加成功"
+  },
+  "all": {
+    "message": "全部"
+  },
+  "important": {
+    "message": "重要"
+  },
+  "incomplete": {
+    "message": "未完成"
+  },
+  "completed": {
+    "message": "已完成"
+  },
+  "icon_category_popular": {
+    "message": "热门"
+  },
+  "icon_category_shopping": {
+    "message": "购物"
+  },
+  "icon_category_social": {
+    "message": "社交"
+  },
+  "icon_category_entertainment": {
+    "message": "娱乐"
+  },
+  "icon_category_news_and_reading": {
+    "message": "新闻与阅读"
+  },
+  "icon_category_productivity": {
+    "message": "效率"
+  },
+  "icon_category_internal_apps": {
+    "message": "内置 App"
+  },
+  "icon_category_graphics": {
+    "message": "图片"
+  },
+  "icon_category_lifestyle": {
+    "message": "生活方式"
+  },
+  "icon_category_travel": {
+    "message": "旅行"
+  },
+  "icon_category_technology_and_education": {
+    "message": "科技与教育"
+  },
+  "icon_category_finance": {
+    "message": "金融"
+  },
+  "wallpaper_category_nature": {
+    "message": "自然"
+  },
+  "wallpaper_category_people": {
+    "message": "人物"
+  },
+  "wallpaper_category_animals": {
+    "message": "动物"
+  },
+  "wallpaper_category_architecture": {
+    "message": "建筑"
+  },
+  "wallpaper_category_anime": {
+    "message": "动漫"
+  },
+  "add_manually": {
+    "message": "手动添加"
+  },
+  "add_icon": {
+    "message": "添加图标"
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "multi_select_delete": {
+    "message": "多选删除"
+  },
+  "selected_icon_count": {
+    "message": "已选择 $count$ 个图标",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "确定要删除选中的 $count$ 个图标吗？",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "delete_confirmation": {
+    "message": "您确定要删除吗？"
+  },
+  "hide": {
+    "message": "隐藏"
+  },
+  "add_group": {
+    "message": "添加分组"
+  },
+  "edit_group": {
+    "message": "编辑分组"
+  },
+  "name": {
+    "message": "名称"
+  },
+  "modify": {
+    "message": "修改"
+  },
+  "modified_successfully": {
+    "message": "修改成功"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "confirm": {
+    "message": "确定"
+  },
+  "add_and_continue": {
+    "message": "添加并继续"
+  },
+  "upload_icon": {
+    "message": "上传图标"
+  },
+  "address": {
+    "message": "地址"
+  },
+  "website_name": {
+    "message": "网站名称"
+  },
+  "desc": {
+    "message": "描述"
+  },
+  "website_desc_optional": {
+    "message": "网站描述（选填）"
+  },
+  "background_color": {
+    "message": "背景颜色"
+  },
+  "official": {
+    "message": "官方"
+  },
+  "official_lib": {
+    "message": "官方库"
+  },
+  "exit_preview": {
+    "message": "退出预览"
+  },
+  "preview": {
+    "message": "预览"
+  },
+  "searching": {
+    "message": "搜索中"
+  },
+  "not_found": {
+    "message": "未找到"
+  },
+  "request_inclusion": {
+    "message": "申请收录"
+  },
+  "request_submitted_successfully": {
+    "message": "请求已提交成功"
+  },
+  "thats_all": {
+    "message": "就这些"
+  },
+  "it_is_empty": {
+    "message": "这是空的"
+  },
+  "text": {
+    "message": "文字"
+  },
+  "upload": {
+    "message": "上传"
+  },
+  "icon_text": {
+    "message": "图标文字"
+  },
+  "required": {
+    "message": "必填项"
+  },
+  "edit_icon": {
+    "message": "编辑图标"
+  },
+  "group": {
+    "message": "分组"
+  },
+  "loading": {
+    "message": "加载中"
+  },
+  "replace": {
+    "message": "更换"
+  },
+  "change_interval": {
+    "message": "更换频率"
+  },
+  "second_unit": {
+    "message": "秒"
+  },
+  "minute_unit": {
+    "message": "分钟"
+  },
+  "hour_unit": {
+    "message": "小时"
+  },
+  "category": {
+    "message": "类别"
+  },
+  "unknown": {
+    "message": "未知"
+  },
+  "never": {
+    "message": "从不"
+  },
+  "24_hour_format": {
+    "message": "24小时制"
+  },
+  "scroll_or_click": {
+    "message": "滚动或单击"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "为这里的天气选一座城市"
+  },
+  "city": {
+    "message": "城市"
+  },
+  "not_selected": {
+    "message": "尚未选择"
+  },
+  "choose_city": {
+    "message": "选择城市"
+  },
+  "temperature_unit": {
+    "message": "温度单位"
+  },
+  "celsius": {
+    "message": "摄氏度"
+  },
+  "fahrenheit": {
+    "message": "华氏度"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "欢迎您加入 MONKNOW 新标签页的大家庭"
+  },
+  "set_nickname_first": {
+    "message": "先设置一个昵称"
+  },
+  "skip": {
+    "message": "跳过"
+  },
+  "prev_step": {
+    "message": "上一步"
+  },
+  "next_step": {
+    "message": "下一步"
+  },
+  "allow_access": {
+    "message": "授权"
+  },
+  "next_one": {
+    "message": "下一个"
+  },
+  "next_wallpaper": {
+    "message": "下一张壁纸"
+  },
+  "download": {
+    "message": "下载"
+  },
+  "download_wallpaper": {
+    "message": "下载壁纸"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "已有账户，即刻登录"
+  },
+  "sign_in_now": {
+    "message": "即刻登录"
+  },
+  "skip_setup_and_enter": {
+    "message": "跳过引导，直接进入"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "暂不注册，直接进入"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "暂不登录，直接进入"
+  },
+  "sign_up_again": {
+    "message": "邮箱错误？重新注册"
+  },
+  "stay_logged_out": {
+    "message": "保持登出"
+  },
+  "please_complete_form": {
+    "message": "请完整填写表单。"
+  },
+  "welcome_back": {
+    "message": "欢迎回来"
+  },
+  "sign_in": {
+    "message": "登录"
+  },
+  "email": {
+    "message": "电子邮箱"
+  },
+  "password": {
+    "message": "密码"
+  },
+  "forgot_password": {
+    "message": "忘记密码？"
+  },
+  "no_account_sign_up_now": {
+    "message": "没有账户，即刻注册"
+  },
+  "email_not_found": {
+    "message": "邮箱不存在。"
+  },
+  "email_format_invalid": {
+    "message": "邮箱格式不正确。"
+  },
+  "captcha_expired": {
+    "message": "验证码已过期。"
+  },
+  "captcha_invalid": {
+    "message": "验证码不正确。"
+  },
+  "email_or_password_invalid": {
+    "message": "邮箱或密码不正确。"
+  },
+  "visitor_backup_first_login_description": {
+    "message": "账号首次登录时，会将当前访客数据备份到该账号。"
+  },
+  "visitor_backup_required_for_login": {
+    "message": "如果无法备份当前访客数据，我希望停止登录"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "如需提前备份网址分组，可在「设置 → 常规 → 图标」中导出到书签，登录后再导入。"
+  },
+  "visitor_backup_login_stopped": {
+    "message": "此账号已登录过，无法备份当前访客数据，已停止登录。"
+  },
+  "user_full_backup_in_progress": {
+    "message": "当前账号正在进行数据备份。"
+  },
+  "email_already_registered": {
+    "message": "邮箱已被注册。"
+  },
+  "reset_password": {
+    "message": "找回密码"
+  },
+  "create_account_to_sync_data": {
+    "message": "注册一个账号以同步您的数据"
+  },
+  "password_reset_email_sent": {
+    "message": "已向 $email$ 发送重置密码邮件，请前往邮箱重置密码。",
+    "placeholders": {
+      "email": { "content": "$1" }
+    }
+  },
+  "sign_up": {
+    "message": "注册"
+  },
+  "captcha": {
+    "message": "验证码"
+  },
+  "visitor_slogan_1": {
+    "message": "登录即享多端同步，"
+  },
+  "visitor_slogan_2": {
+    "message": "换设备也能接着用。"
+  },
+  "change_nickname": {
+    "message": "修改昵称"
+  },
+  "change_profile_picture": {
+    "message": "修改头像"
+  },
+  "change_password": {
+    "message": "修改密码"
+  },
+  "sign_out": {
+    "message": "退出登录"
+  },
+  "new_nickname": {
+    "message": "新昵称"
+  },
+  "nickname": {
+    "message": "昵称"
+  },
+  "inconsistent": {
+    "message": "不一致"
+  },
+  "old_password": {
+    "message": "旧密码"
+  },
+  "new_password": {
+    "message": "新密码"
+  },
+  "confirm_new_password": {
+    "message": "确认新密码"
+  },
+  "old_password_incorrect": {
+    "message": "旧密码不正确。"
+  },
+  "network_error": {
+    "message": "网络错误"
+  },
+  "server_error": {
+    "message": "服务器错误"
+  },
+  "app_error": {
+    "message": "应用错误"
+  },
+  "user_state_not_ready": {
+    "message": "用户状态尚未就绪"
+  },
+  "unknown_error": {
+    "message": "未知错误"
+  },
+  "user_changed": {
+    "message": "用户发生变化"
+  },
+  "success": {
+    "message": "成功"
+  },
+  "failed": {
+    "message": "失败"
+  },
+  "info": {
+    "message": "信息"
+  },
+  "warning": {
+    "message": "警告"
+  },
+  "image_size_can_not_exceed": {
+    "message": "图片大小不能超过$size_limit$。",
+    "placeholders": {
+      "size_limit": { "content": "$1" }
+    }
+  },
+  "imported_successfully": {
+    "message": "导入成功"
+  },
+  "import_from_bookmarks": {
+    "message": "从书签导入"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "所选书签超出单批导入上限，请通过「设置 → 常规 → 从书签导入」分批导入。"
+  },
+  "select_bookmarks_to_import": {
+    "message": "选择您想要导入的书签"
+  },
+  "need_bookmarks_permission": {
+    "message": "请允许访问书签，以导入书签。"
+  },
+  "all_bookmarks": {
+    "message": "所有书签"
+  },
+  "target_group": {
+    "message": "目标分组"
+  },
+  "not_recognized": {
+    "message": "不能识别"
+  },
+  "file_url_not_supported": {
+    "message": "暂不支持打开本地文件"
+  },
+  "not_supported_in_this_browser": {
+    "message": "此浏览器暂不支持"
+  },
+  "todo": {
+    "message": "待办事项"
+  },
+  "add_task": {
+    "message": "添加任务"
+  },
+  "delete_all_completed_tasks": {
+    "message": "删除全部已完成的任务"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "您确定要删除全部已完成的任务吗？"
+  },
+  "any_plans": {
+    "message": "有什么计划吗？"
+  },
+  "any_important_plans": {
+    "message": "有什么重要的计划吗？"
+  },
+  "scroll_to_switch_groups": {
+    "message": "滚动以切换分组"
+  },
+  "remember_last_opened_group": {
+    "message": "记住最后访问的分组"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "龙卷风"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "热带风暴"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "台风"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "大雷雨"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "雷雨"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "雨夹雪"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "雨夹雪"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "雨夹雪"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "冻毛毛雨"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "毛毛雨"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "冻雨"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "阵雨"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "雨"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "小阵雪"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "小阵雪"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "高吹雪"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "雪"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "冰雹"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "雨夹雪"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "沙尘"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "雾"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "霾"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "烟雾"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "大风"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "大风"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "寒冷"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "多云"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "大部分多云"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "大部分多云"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "少部分多云"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "少部分多云"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "雨夹冰雹"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "热"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "局部雷雨"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "大面积雷雨"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "大面积阵雨"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "大雨"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "大面积阵雪"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "大雪"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "暴风雪"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "不可用"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "大面积阵雨"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "大面积阵雪"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "大面积雷阵雨"
+  },
+  "membership_benefit_remove_ad_rebate": { "message": "移除干扰内容" },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "不必看见，也无需绕开"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "开通会员后，新标签页中的广告与商业推广内容将自动移除，只留下您主动选择的内容。您的支持，也让我们能逐步降低对商业合作收入的依赖，让产品更贴近您的需要。"
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "离开扩展，不离开常用网站"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "无论使用手机、平板还是电脑，登录 MONKNOW 网页版都能查看已同步的分组和图标，并直接打开网站。"
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "打开 MONKNOW 网页版"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "不只是一张图片"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "背景里，也可以藏点好玩的想法。动动鼠标，换种配色，或再次打开，发现风景的新变化。我们还会陆续推出更多创意壁纸，也欢迎通过邮件分享您想看到的风景。"
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "让喜欢的壁纸轮流登场"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "把喜欢的图片加入本地壁纸库。会员可保存最多 $limit$ 张，随时选一张展示，或选择间隔自动轮播。",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "手动调整壁纸模糊程度"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "清晰一点，柔和一点，都由您决定"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "按喜好调整图片壁纸与创意壁纸的模糊程度，在保留风景细节和柔和背景之间找到喜欢的效果。待机页开启模糊时也适用。"
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "调整窄距菜单宽度"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "再宽一点，刚刚好"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "分组名称总差几个字才显示完整？把窄距菜单调宽一点，给文字多留些空间。"
+  },
+  "hide_icon_label": { "message": "隐藏图标名称" },
+  "membership_benefit_builtin_icon": {
+    "message": "内置图形免水印"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "分组与图标，都有更多选择"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "所有内置图形均可无水印展示。"
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "隐藏简单模式下的图标名称"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "熟悉的图标，一眼就够"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "隐藏图标下方的名称，释放文字占用的空间，让图标排列更紧凑。"
+  },
+  "membership_benefit_hide_search": { "message": "隐藏搜索框" },
+  "membership_benefit_hide_search_subtitle": { "message": "少一点，也很好" },
+  "membership_benefit_hide_search_description": {
+    "message": "只留下常用网站与壁纸。"
+  },
+  "membership_benefit_custom_search": { "message": "自定义搜索引擎" },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "又或者，按您的习惯来"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "添加常用搜索引擎，随时切换。"
+  },
+  "show_search_box": { "message": "显示搜索框" },
+  "membership_benefit_philosophy": {
+    "message": "工具不该制造更多负担。我们希望每次打开新标签页，都能安静地开始。"
+  },
+  "hide_search_box": {
+    "message": "隐藏搜索框"
+  },
+  "builtin_icon": {
+    "message": "内置图形"
+  },
+  "builtin_icon_more": {
+    "message": "更多"
+  },
+  "builtin_icon_field": {
+    "message": "图形"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "未开通会员时，使用会员图形会显示 MK+ 水印。"
+  },
+  "builtin_icon_free": {
+    "message": "免费"
+  },
+  "select_builtin_icon": {
+    "message": "选择图形"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "工作与学习"
+  },
+  "builtin_icon_category_tools": {
+    "message": "工具"
+  },
+  "builtin_icon_category_development": {
+    "message": "开发"
+  },
+  "builtin_icon_category_finance": {
+    "message": "金融"
+  },
+  "builtin_icon_category_life": {
+    "message": "生活"
+  },
+  "builtin_icon_category_media": {
+    "message": "娱乐与创作"
+  },
+  "find_website_image": { "message": "从网站查找图片" },
+  "find_website_image_hint": {
+    "message": "或者，从网站查找"
+  },
+  "website_image": { "message": "网站图片" },
+  "need_website_image_permission": {
+    "message": "请允许访问所有网站，以查找图片。"
+  },
+  "website_image_not_found": { "message": "未在网站中找到可用图片" },
+  "local_wallpaper_library": {
+    "message": "本地壁纸库"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "默认位"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "默认位用于在未开通会员或所选壁纸不可用时显示，图片可随时更换，位置固定在首位，不可移动或删除。"
+  },
+  "local_wallpaper_move_forward": {
+    "message": "前移"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "后移"
+  },
+  "local_wallpaper_apply": {
+    "message": "设为当前壁纸"
+  },
+  "local_wallpaper_usage": {
+    "message": "已用 $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "上传须知"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "壁纸图片将上传至云端存储。请勿上传色情低俗、暴恐、侵权或其他违法违规内容。违反法律法规或存储服务规则的图片可能被限制访问，导致无法加载。请自行保留原始文件。"
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "删除后将从所有设备的壁纸库中移除，是否继续？"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "与官方壁纸共用切换间隔。本地壁纸库轮播为 Plus 会员权益。"
+  },
+  "local_wallpaper_plus_description": {
+    "message": "会员可保存最多 $limit$ 张本地壁纸，自由设置自动轮播间隔。",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "更换图片" },
+  "update_promotion_title": {
+    "message": "有了这些新变化"
+  },
+  "update_promotion_changelog_link": {
+    "message": "查看此版本更新日志"
+  },
+  "wallpaper_flight": { "message": "飞行" },
+  "wallpaper_flight_variant_islands": { "message": "海岛" },
+  "wallpaper_flight_variant_planets": { "message": "星球" },
+  "wallpaper_glide": {
+    "message": "滑行"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "滑雪"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "滑沙"
+  },
+  "search_suggestions": {
+    "message": "搜索建议"
+  },
+  "search_suggestions_setting_description": {
+    "message": "输入关键词时，显示所选服务提供的搜索建议。能否获取取决于当前网络环境及服务可用情况。"
+  },
+  "not_used": {
+    "message": "不使用"
+  },
+  "search_suggestions_guide_description": {
+    "message": "开启搜索建议，输入关键词时即可查看相关建议。可在设置中选择搜索建议服务。"
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "开启并前往设置"
+  },
+  "search_suggestions_permission_description": {
+    "message": "允许扩展访问 $domain$，以获取该服务的搜索建议。",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "暂不使用"
+  },
+  "search_history": {
+    "message": "搜索历史记录"
+  },
+  "search_history_setting_description": {
+    "message": "保存最近 5 条搜索记录，仅存储在本地。"
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "上次搜过的，这次不用再想"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "保留最近 5 条搜索记录，点击即可再次搜索。记录仅保存在本地。"
+  },
+  "changelog_version_info": {
+    "message": "版本信息"
+  },
+  "changelog_current_version": {
+    "message": "当前版本（$version$）",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "未读更新"
+  },
+  "changelog_full_log": {
+    "message": "完整更新日志"
+  },
+  "changelog_unread": {
+    "message": "未读"
+  },
+  "changelog_no_unread": {
+    "message": "暂无未读更新"
+  },
+  "changelog_view_all": {
+    "message": "查看全部更新"
+  },
+  "changelog_add_icon": {
+    "message": "添加更新日志图标"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "更新日志图标将会添加到「$group_name$」分组，方便随时查看更新。在「$settings_path$」中开启「$badge_setting$」后，图标上还会显示未读数量。",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "全部标为已读"
+  },
+  "daily_picks": {
+    "message": "每日精选"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "壁纸信息"
+  },
+  "daily_picks_open_original_image": {
+    "message": "打开原图"
+  },
+  "daily_picks_open_source": {
+    "message": "了解这张壁纸"
+  },
+  "daily_picks_preferred_region": {
+    "message": "首选地区"
+  },
+  "daily_picks_source_with_region": {
+    "message": "来源：$source$（$region$）",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "发布时间：$time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "来源：$source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

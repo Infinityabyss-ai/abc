@@ -1,0 +1,58 @@
+{
+  "version": "8.11.18",
+  "manifest_version": 2,
+  "default_locale": "en",
+  "name": "__MSG_extension_name__",
+  "icons": {
+    "32": "asset/icon/32.png",
+    "64": "asset/icon/64.png",
+    "96": "asset/icon/96.png",
+    "128": "asset/icon/128.png"
+  },
+  "browser_action": {
+    "default_icon": {
+      "32": "asset/icon/32.png",
+      "64": "asset/icon/64.png",
+      "96": "asset/icon/96.png",
+      "128": "asset/icon/128.png"
+    },
+    "default_title": "__MSG_extension_name__",
+    "default_popup": "asset/html/popup.html"
+  },
+  "description": "__MSG_extension_desc__",
+  "chrome_url_overrides": {
+    "newtab": "asset/html/newtab.html"
+  },
+  "background": {
+    "scripts": [
+      "asset/js/563.js"
+    ],
+    "persistent": true
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "alarms",
+    "search",
+    "*://*.monknow.com/*"
+  ],
+  "optional_permissions": [
+    "bookmarks",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "chrome_settings_overrides": {
+    "homepage": "asset/html/newtab.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{e1c38463-46f4-46c7-bc71-1b82125a8fc4}",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      },
+      "strict_min_version": "153.0"
+    }
+  }
+}

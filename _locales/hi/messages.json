@@ -1,0 +1,1649 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "इस्तेमाल करने की जगह: $path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "बिल्ट-इन आइकन, समूहों और आइकन के लिए अधिक विकल्प"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "अपने समूहों के लिए अधिक उपयुक्त चित्र चुनें और किसी आइकन के लिए सही चित्र न मिलने पर एक और विकल्प पाएँ। सदस्य सभी बिल्ट-इन आइकन बिना वॉटरमार्क के दिखा सकते हैं।"
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "खोज सुझावों का स्रोत खुद चुनें"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "खोज सुझावों के लिए Google, Bing या Baidu चुनें और सेटिंग में स्रोत बदलें। अगर सुझावों से ध्यान भटकता है, तो आप उन्हें कभी भी बंद कर सकते हैं।"
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "संकीर्ण मेनू में थोड़ी और जगह"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "संकीर्ण मेनू का छोटा आकार पसंद है, लेकिन समूह के नाम में हमेशा कुछ अक्षर कट जाते हैं? नई “अतिरिक्त चौड़ाई” सेटिंग से मेनू को ज़रूरत के अनुसार थोड़ा चौड़ा करें और टेक्स्ट को अधिक जगह दें।"
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "खोज बॉक्स का बेहतर रूप"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "रचनात्मक वॉलपेपर थीम में खोज सुझावों के टेक्स्ट के गलत रंग और डिफ़ॉल्ट थीम में खोज बॉक्स पर फ़ोकस करने पर दिखने वाले अनचाहे काले बॉर्डर को ठीक किया गया है।"
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "नया रचनात्मक वॉलपेपर DailyPicks"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "DailyPicks का अपना स्वतंत्र चित्र स्रोत है और यह रोज़ अपडेट होता है। इसे चालू करने के लिए सेटिंग → थीम और वॉलपेपर → रचनात्मक वॉलपेपर में DailyPicks चुनें। नई टैब के राइट-क्लिक मेनू से तस्वीर के स्रोत की जानकारी देख सकते हैं या “मूल छवि खोलें” चुनकर हाई-रिज़ॉल्यूशन वाली छवि नई टैब में देख सकते हैं।"
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "वॉलपेपर बदलने पर अब बेहतर ट्रांज़िशन"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "नई तस्वीर लोड होने तक मौजूदा तस्वीर दिखती रहती है। फिर नई तस्वीर धीरे-धीरे दिखाई देती है।"
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "सदस्यता खरीदते समय भुगतान का तरीका चुनने के बाद भुगतान बटन दिखता है"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "भुगतान के किसी तरीके पर क्लिक करने के बाद अगर “भुगतान के लिए आगे बढ़ें” बटन दिखाई नहीं देता, तो डायलॉग अपने आप स्क्रॉल होकर बटन तक पहुँच जाता है।"
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "तय कॉलम वाले लेआउट में आइकन का अधिकतम आकार अब सभी सेट कर सकते हैं"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "तय करें कि एक पंक्ति में कितने आइकन हों और वे कितने बड़े हो सकते हैं, ताकि अलग-अलग चौड़ाई वाली विंडो में लेआउट आपकी पसंद के मुताबिक दिखे।"
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "स्वाइप करके ग्रुप बदलना अब और आसान है"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "सपोर्ट करने वाले ब्राउज़र में लगातार स्वाइप करने पर अगले ग्रुप पर जाना आसान है।"
+  },
+  "update_promotion_changelog_title": {
+    "message": "अपडेट जब चाहें तब देखें"
+  },
+  "update_promotion_changelog_description": {
+    "message": "नई सुविधाओं की सूचनाएँ अब अपने-आप पॉप-अप नहीं होंगी। इन्हें सेटिंग में “वर्शन की जानकारी” के तहत कभी भी देखें। आप बदलावों के विवरण का आइकन अक्सर इस्तेमाल होने वाले ग्रुप में जोड़कर बैज चालू कर सकते हैं, ताकि पता चले कि कितने अपडेट अभी पढ़े नहीं गए हैं।"
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "कॉलम की निश्चित संख्या वाले लेआउट में खींचने की सुविधा में सुधार"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "सिर्फ क्रम में रखना चाहते हैं, तो खींचते समय दूसरे आइकन अपने आप खाली जगह भर देते हैं। अपनी पसंद से सजाना चाहते हैं, तो जगह खाली छोड़कर आइकन मनचाही पंक्तियों और कॉलम में रख सकते हैं। रखने की जगह के संकेत जोड़े गए हैं और खींचते समय पेज के उछलने की समस्या ठीक की गई है। इसे आज़माने के लिए आइकन लेआउट की सेटिंग में “कॉलम की निश्चित संख्या” चुनें।"
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "दिखावट का पूर्वावलोकन और गाइड"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "बदलाव करते समय अपने होमपेज का रूप देखें। गाइड आकार और अंतर दिखाते हैं, और मानों के विवरण बताते हैं कि हर सेटिंग लेआउट को कैसे प्रभावित करती है।"
+  },
+  "update_promotion_search_history_title": {
+    "message": "खोज इतिहास"
+  },
+  "update_promotion_search_history_description": {
+    "message": "हाल की 5 खोजें सहेजें और क्लिक करके फिर से खोजें। इतिहास केवल आपके डिवाइस पर सहेजा जाता है। इसे सेटिंग्स → खोज में चालू करें।"
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "आइकन के नाम छिपाएँ"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "सरल मोड में आइकन के नाम छिपाकर टेक्स्ट की जगह बचाएँ। इसे सेटिंग्स → दिखावट → आइकन का स्वरूप → शैली में चालू करें।"
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "आइकन का अधिकतम आकार"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "कॉलम की निश्चित संख्या वाले लेआउट में आइकन का अधिकतम आकार तय करें, ताकि चौड़ी स्क्रीन पर भी आइकन आपके पसंदीदा आकार में रहें।"
+  },
+  "adjust_preview_size_limit": {
+    "message": "अधिकतम आकार: $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "सीमा तक पहुँच गया"
+  },
+  "icon_max_size": {
+    "message": "अधिकतम आकार"
+  },
+  "adjust_preview_shared_width": {
+    "message": "उपलब्ध क्षेत्र के सापेक्ष · खोज बॉक्स और आइकन लेआउट दोनों पर लागू"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "खोज बॉक्स के लिए उपलब्ध क्षेत्र के सापेक्ष"
+  },
+  "adjust_preview_standard_size": {
+    "message": "मानक आकार $size$ पर आधारित",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "डिस्प्ले की चौड़ाई के 1/$columns$ पर आधारित, अधिकतम आकार तक सीमित",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "आइकन की वर्तमान ऊँचाई पर आधारित"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "वर्तमान में “आकार” $size$% है, जिससे $remaining$% क्षैतिज स्थान बचता है",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "बचे हुए क्षैतिज स्थान को कॉलम के बीच बराबर बाँटने से मिलने वाली चौड़ाई पर आधारित"
+  },
+  "wallpaper_compression_title": {
+    "message": "इमेज का आकार सीमा से अधिक है"
+  },
+  "wallpaper_compression_description": {
+    "message": "वॉलपेपर आसानी से लोड होते रहें, इसलिए हमने चित्रों का आकार 2.5 MB तक सीमित रखा है। आप चित्र को स्वयं संपीड़ित करके दोबारा अपलोड कर सकते हैं या हमसे अपने आप संपीड़ित करवा सकते हैं। अपने आप संपीड़ित करने से चित्र की गुणवत्ता या रिज़ॉल्यूशन कम हो सकता है। पारदर्शी हिस्से सफ़ेद हो जाएंगे।"
+  },
+  "wallpaper_compression_confirm": {
+    "message": "अपने आप संपीड़ित करें"
+  },
+  "export_to_bookmarks": {
+    "message": "बुकमार्क में निर्यात करें"
+  },
+  "bookmarks_export_description": {
+    "message": "सभी समूहों के वेबसाइट आइकन को ब्राउज़र बुकमार्क में निर्यात करें। समूह, नाम, URL और क्रम बनाए रखे जाते हैं, लेकिन आइकन के स्वरूप का डेटा शामिल नहीं होता।"
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "डिवाइसों के बीच वेबसाइट समूहों और सेटिंग को सिंक करने के लिए खाता बनाकर साइन इन करने की सलाह दी जाती है। नया खाता बनाकर साइन इन करने के बाद, इस डिवाइस के वेबसाइट समूहों और सेटिंग का पूरा बैकअप क्लाउड में सहेजा जाएगा।"
+  },
+  "bookmarks_export_folder_name": {
+    "message": "फ़ोल्डर का नाम"
+  },
+  "bookmarks_export_name_required": {
+    "message": "फ़ोल्डर का नाम दर्ज करें।"
+  },
+  "bookmarks_export_permission_required": {
+    "message": "निर्यात करने के लिए ब्राउज़र बुकमार्क का ऐक्सेस दें।"
+  },
+  "bookmarks_export_create_failed": {
+    "message": "निर्यात फ़ोल्डर नहीं बनाया जा सका। बुकमार्क की अनुमति जाँचें और फिर कोशिश करें।"
+  },
+  "bookmarks_export_completed": {
+    "message": "निर्यात पूरा हुआ"
+  },
+  "bookmarks_export_partial": {
+    "message": "निर्यात आंशिक रूप से पूरा हुआ"
+  },
+  "bookmarks_export_total": {
+    "message": "मिले"
+  },
+  "bookmarks_export_added": {
+    "message": "जोड़े गए"
+  },
+  "bookmarks_export_filtered": {
+    "message": "छोड़े गए"
+  },
+  "bookmarks_export_failed": {
+    "message": "विफल"
+  },
+  "bookmarks_export_location": {
+    "message": "बुकमार्क बार की शुरुआत में “$folder$” बनाया गया।",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "निर्यात में आइकन के स्वरूप का डेटा शामिल नहीं है। एक्सटेंशन की आंतरिक सुविधाओं के शॉर्टकट निर्यात नहीं होते।"
+  },
+  "bookmarks_export_view": {
+    "message": "बुकमार्क देखें"
+  },
+  "bookmarks_export_download": {
+    "message": "बुकमार्क फ़ाइल डाउनलोड करें"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "बुकमार्क मैनेजर खोलने के लिए $shortcut$ दबाएँ और बुकमार्क बार में निर्यात किया गया फ़ोल्डर देखें।",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "नहीं जोड़े गए आइटम"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "कोई आइटम बाकी नहीं है"
+  },
+  "bookmarks_export_reason": {
+    "message": "कारण"
+  },
+  "bookmarks_export_internal": {
+    "message": "एक्सटेंशन की आंतरिक सुविधा का शॉर्टकट"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "समूह का फ़ोल्डर नहीं बना; आइटम नहीं जोड़ा गया"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "जोड़ने में विफल"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "समूह का फ़ोल्डर “$group$” नहीं बनाया जा सका।",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "बुकमार्क मैनेजर नहीं खुल सका। ब्राउज़र मेन्यू से बुकमार्क देखें।"
+  },
+  "bookmarks_export_done": {
+    "message": "पूर्ण"
+  },
+  "bookmarks_export_submit": {
+    "message": "निर्यात करें"
+  },
+  "wallpaper_blur": { "message": "वॉलपेपर धुंधलापन" },
+  "standby_page_blur": { "message": "स्टैंडबाय पेज धुंधलापन" },
+  "manually_adjust_blur_amount": {
+    "message": "धुंधलेपन को मैन्युअल रूप से समायोजित करें"
+  },
+  "wallpaper_blur_percentage": { "message": "धुंधलेपन की मात्रा" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "बंद होने पर बेहतर प्रदर्शन के लिए पहले से धुंधली की गई छवियों का उपयोग होता है। चालू होने पर अधिक स्वाभाविक प्रभाव के लिए धुंधलेपन को रीयल टाइम में समायोजित कर सकते हैं, लेकिन इससे संसाधनों का उपयोग बढ़ सकता है।"
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "बंद होने पर डिफ़ॉल्ट धुंधलापन लागू होता है। चालू होने पर धुंधलेपन को रीयल टाइम में समायोजित कर सकते हैं। एनिमेटेड वॉलपेपर पर रीयल टाइम धुंधलापन संसाधनों का उपयोग बढ़ा सकता है।"
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "एक महीने की सदस्यता लगभग एक बस यात्रा के खर्च में,\nएक साल की सदस्यता लगभग काम के दिन के एक दोपहर के भोजन के खर्च में।\nहर दिन अपने पसंदीदा नज़ारे का आनंद लें।"
+  },
+  "feature_promotion_got_it": { "message": "समझ गया" },
+  "extension_name": {
+    "message": "MONKNOW नया टैब - व्यक्तिगत डैशबोर्ड"
+  },
+  "extension_desc": {
+    "message": "यह वही नया टैब है जिसका आप सपना देखते रहे हैं—वेबसाइट लिंक के समूह, रीयल-टाइम क्लाउड सिंक और डार्क थीम के साथ।"
+  },
+  "wallpaper_tag_animated": { "message": "एनिमेटेड" },
+  "wallpaper_tag_random": { "message": "यादृच्छिक" },
+  "wallpaper_tag_daily_update": { "message": "हर दिन अपडेट" },
+  "wallpaper_tag_independent_source": { "message": "छवियों का अलग स्रोत" },
+  "creative_wallpaper": { "message": "रचनात्मक वॉलपेपर" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · सदस्य सुविधाओं का पूर्वावलोकन",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "सदस्यता लाभों की सूचना बंद करें"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "आप सदस्यता के बिना क्रिएटिव वॉलपेपर आज़मा रहे हैं, इसलिए यह सूचना आपके होमपेज पर दिखाई देती है।\nइसे छिपाने के लिए सेटिंग्स → थीम और वॉलपेपर → वॉलपेपर पर जाएँ और आधिकारिक लाइब्रेरी, स्थानीय वॉलपेपर या एक रंग वाला बैकग्राउंड चुनें। सदस्य बनने पर भी यह सूचना अपने आप छिप जाएगी।"
+  },
+  "explore_membership_benefits": { "message": "सदस्य सुविधाएँ जानें" },
+  "creative_wallpaper_trial_description": {
+    "message": "सदस्यता लेने से पहले भी आप क्रिएटिव वॉलपेपर आज़मा सकते हैं। इस्तेमाल के दौरान होम पेज पर सदस्य सुविधाओं का लिंक दिखाई देगा।"
+  },
+  "page_colors_follow_wallpaper": {
+    "message": "पृष्ठ के रंग वॉलपेपर के अनुसार"
+  },
+  "icon_colors_follow_wallpaper": {
+    "message": "आइकन के रंग वॉलपेपर के अनुसार"
+  },
+  "wallpaper_koi_pond": { "message": "कोई तालाब" },
+  "wallpaper_tides": { "message": "ज्वार-भाटा" },
+  "wallpaper_tides_palette_blue": { "message": "आसमानी नीला" },
+  "wallpaper_tides_palette_lagoon": { "message": "लैगून" },
+  "wallpaper_tides_palette_dusk": { "message": "सांझ" },
+  "wallpaper_clouds": { "message": "बादल" },
+  "wallpaper_paper_landscape": { "message": "कागज़ पर पहाड़" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "स्याही चित्र" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "जेड हरा" },
+  "wallpaper_paper_landscape_palette_smoky_purple": {
+    "message": "धुंधला बैंगनी"
+  },
+  "palette": { "message": "रंग-पैलेट" },
+  "wallpaper_koi_pond_palette_jade": { "message": "जेड" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "साफ़ आसमान" },
+  "wallpaper_clouds_palette_sunset": { "message": "सूर्यास्त" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "चंद्र श्वेत" },
+  "wallpaper_koi_pond_palette_amber": { "message": "अंबर" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "रूज" },
+  "search": {
+    "message": "खोज"
+  },
+  "settings": {
+    "message": "सेटिंग्स"
+  },
+  "membership": { "message": "सदस्यता" },
+  "monknow_web": { "message": "MONKNOW Web" },
+  "current_status": { "message": "वर्तमान स्थिति" },
+  "refresh": { "message": "रीफ़्रेश करें" },
+  "basic_features_ready": { "message": "बुनियादी सुविधाएँ उपलब्ध हैं" },
+  "choose_membership_plan_description": {
+    "message": "नीचे सदस्यता योजना चुनें।"
+  },
+  "choose_membership_plan": { "message": "सदस्यता योजना चुनें" },
+  "membership_payment_plan_unavailable": {
+    "message": "सदस्यता योजनाएँ अभी उपलब्ध नहीं हैं।"
+  },
+  "membership_plan_monthly": { "message": "मासिक सदस्यता" },
+  "membership_plan_yearly": { "message": "वार्षिक सदस्यता" },
+  "membership_billing_cycle_monthly": { "message": "मासिक" },
+  "membership_billing_cycle_yearly": { "message": "वार्षिक" },
+  "payment_method": { "message": "भुगतान का तरीका" },
+  "membership_payment_provider_alipay": { "message": "Alipay" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": {
+    "message": "अंतरराष्ट्रीय भुगतान"
+  },
+  "payment_redirect_to_provider": {
+    "message": "भुगतान पूरा करने के लिए आपको $provider$ पर भेजा जाएगा।",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "payment_auto_renewal_description": {
+    "message": "आपकी सदस्यता $billing_cycle$ अपने-आप नवीनीकृत होगी। आप इसे सदस्यता में कभी भी बंद कर सकते हैं।",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "यह सदस्यता अपने-आप नवीनीकृत नहीं होगी। अवधि समाप्त होने पर आप इसे मैन्युअल रूप से नवीनीकृत कर सकते हैं।"
+  },
+  "proceed_to_payment": { "message": "भुगतान के लिए आगे बढ़ें" },
+  "membership_payment_confirmation_title": {
+    "message": "भुगतान की पुष्टि करें"
+  },
+  "membership_payment_confirmation_description": {
+    "message": "भुगतान पृष्ठ खुल गया है। वहाँ भुगतान पूरा करें, फिर पुष्टि करने के लिए यहाँ लौटें।"
+  },
+  "membership_payment_completed": { "message": "भुगतान पूरा हो गया" },
+  "membership_payment_not_now": { "message": "अभी नहीं" },
+  "membership_payment_order_unavailable": {
+    "message": "यह सदस्यता योजना उपलब्ध नहीं है।"
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "स्वचालित नवीनीकरण पहले से सक्षम है, इसलिए मैन्युअल नवीनीकरण की आवश्यकता नहीं है।"
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "आपकी वर्तमान सदस्यता सक्रिय रहने के दौरान स्वचालित नवीनीकरण सक्षम नहीं किया जा सकता।"
+  },
+  "membership_active": { "message": "सदस्यता सक्रिय है" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "$provider$ के माध्यम से स्वचालित नवीनीकरण।",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "नवीनीकरण चक्र: $billing_cycle$।",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "नवीनीकरण राशि: $renewal_amount$।",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "अगला नवीनीकरण: $next_renewal_at$।",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "आपकी सदस्यता $expires_at$ तक सक्रिय है। नवीनीकरण के लिए सदस्यता योजना चुनें।",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "आपकी सदस्यता $expires_at$ तक सक्रिय है। स्वचालित नवीनीकरण बंद है और वर्तमान अवधि समाप्त होने के बाद फिर से शुरू नहीं होगा।",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "membership_auto_renewal_management": {
+    "message": "स्वचालित नवीनीकरण प्रबंधित करें"
+  },
+  "membership_auto_renewal_management_description": {
+    "message": "भविष्य के स्वचालित शुल्क रोकने के लिए, यहाँ स्वचालित नवीनीकरण रद्द करें।"
+  },
+  "cancel_auto_renewal": { "message": "स्वचालित नवीनीकरण रद्द करें" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "रद्द करने के बाद आपकी वर्तमान सदस्यता समाप्ति तक सक्रिय रहेगी। इसके बाद यह स्वचालित रूप से नवीनीकृत नहीं होगी और स्वचालित नवीनीकरण तुरंत बहाल नहीं किया जा सकता। सदस्यता जारी रखने के लिए समाप्ति के बाद नई योजना खरीदें।"
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "आपकी सदस्यता स्थिति बदल गई है, इसलिए अभी स्वचालित नवीनीकरण रद्द नहीं किया जा सकता। रीफ़्रेश करके फिर से कोशिश करें।"
+  },
+  "membership_benefits_register_description": {
+    "message": "खाता बनाने के बाद, आप सदस्यता शुरू करने के लिए कोई प्लान चुन सकते हैं।"
+  },
+  "membership_benefits_join_description": {
+    "message": "ऊपर दिए गए लाभों का आनंद लेने के लिए सदस्यता शुरू करें।"
+  },
+  "membership_register_now": { "message": "अभी पंजीकरण करें" },
+  "membership_register_title": {
+    "message": "आपके सदस्यता लाभों की सुरक्षा के लिए सदस्यता शुरू करने से पहले खाता बनाएँ।"
+  },
+  "membership_register_sync_description": {
+    "message": "सिर्फ़ एक ईमेल पते से पंजीकरण करें। पंजीकरण और साइन इन करने के बाद आपकी मौजूदा वेबसाइटें और सेटिंग्स क्लाउड से सिंक हो जाएँगी, ताकि दूसरे डिवाइस पर दोबारा सेटअप किए बिना उनका उपयोग कर सकें।"
+  },
+  "membership_join_now": { "message": "अभी सदस्य बनें" },
+  "membership_status": { "message": "सदस्यता स्थिति" },
+  "membership_benefits": { "message": "सदस्यता लाभ" },
+  "membership_duration_records": { "message": "सदस्यता इतिहास" },
+  "membership_duration_record_created_at": { "message": "बनाया गया" },
+  "membership_duration_record_expires_at": { "message": "समाप्त होगा" },
+  "membership_duration_record_source": { "message": "स्रोत" },
+  "membership_duration_record_order_id": { "message": "ऑर्डर ID" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$ दिनों का विस्तार",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": {
+    "message": "मैन्युअल खरीद"
+  },
+  "membership_duration_record_source_autoRenewal": {
+    "message": "स्वचालित नवीनीकरण"
+  },
+  "membership_duration_records_empty": {
+    "message": "अभी कोई सदस्यता इतिहास नहीं है।"
+  },
+  "general": {
+    "message": "सामान्य"
+  },
+  "theme_and_wallpaper": {
+    "message": "थीम और वॉलपेपर"
+  },
+  "appearance": {
+    "message": "दिखावट"
+  },
+  "about_and_feedback": {
+    "message": "हमारे बारे में और प्रतिक्रिया"
+  },
+  "feedback_and_rating": {
+    "message": "प्रतिक्रिया और रेटिंग"
+  },
+  "feedback": {
+    "message": "प्रतिक्रिया"
+  },
+  "rate_five_stars": {
+    "message": "पांच सितारा मूल्यांकन"
+  },
+  "about": {
+    "message": "हमारे बारे में"
+  },
+  "about_us": {
+    "message": "हमारे बारे में"
+  },
+  "homepage": {
+    "message": "मुखपृष्ठ"
+  },
+  "changelog": {
+    "message": "परिवर्तन सूची"
+  },
+  "privacy_policy": {
+    "message": "गोपनीयता नीति"
+  },
+  "terms_of_use": {
+    "message": "उपयोग की शर्तें"
+  },
+  "contact": {
+    "message": "संपर्क करें"
+  },
+  "open_target": {
+    "message": "खोलने का लक्ष्य"
+  },
+  "current_tab": {
+    "message": "वर्तमान टैब"
+  },
+  "new_tab": {
+    "message": "नया टैब"
+  },
+  "background_tab": {
+    "message": "पृष्ठभूमि टैब"
+  },
+  "open": {
+    "message": "खोलें"
+  },
+  "open_all": {
+    "message": "सभी खोलें"
+  },
+  "open_in_new_tab": {
+    "message": "नये टैब में खोलें"
+  },
+  "open_in_background_tab": {
+    "message": "पृष्ठभूमि टैब में खोलें"
+  },
+  "open_in_incognito_window": {
+    "message": "गुप्त विंडो में खोलें"
+  },
+  "search_results": {
+    "message": "खोज परिणाम"
+  },
+  "search_engine": {
+    "message": "खोज इंजन"
+  },
+  "logo": { "message": "लोगो" },
+  "search_box_appearance": { "message": "खोज बॉक्स का स्वरूप" },
+  "icon_appearance": { "message": "आइकन का स्वरूप" },
+  "search_engine_order": { "message": "खोज इंजनों का क्रम" },
+  "official_search_engine": { "message": "आधिकारिक खोज इंजन" },
+  "custom_search_engine": { "message": "कस्टम खोज इंजन" },
+  "add_search_engine": { "message": "खोज इंजन जोड़ें" },
+  "edit_search_engine": { "message": "खोज इंजन संपादित करें" },
+  "format_invalid": { "message": "फ़ॉर्मैट सही नहीं है" },
+  "custom_search_engine_url_hint": {
+    "message": "%s को खोज कीवर्ड के रूप में इस्तेमाल करें, उदाहरण: https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "पूरे निर्देश देखें" },
+  "no_search_engine": { "message": "कोई खोज इंजन नहीं" },
+  "no_custom_search_engine": { "message": "कोई कस्टम खोज इंजन नहीं" },
+  "included_in_order": { "message": "क्रम में" },
+  "action": { "message": "कार्रवाई" },
+  "move_up": { "message": "ऊपर ले जाएँ" },
+  "move_down": { "message": "नीचे ले जाएँ" },
+  "theme": {
+    "message": "थीम"
+  },
+  "sidebar": {
+    "message": "साइडबार"
+  },
+  "wallpaper": {
+    "message": "वॉलपेपर"
+  },
+  "light_theme": {
+    "message": "हल्की थीम"
+  },
+  "dark_theme": {
+    "message": "गहरी थीम"
+  },
+  "follow_the_system": {
+    "message": "सिस्टम सेटिंग का पालन करें"
+  },
+  "left_side": {
+    "message": "बाईं तरफ"
+  },
+  "right_side": {
+    "message": "दाईं ओर"
+  },
+  "auto_hide": {
+    "message": "स्वतः छिपना"
+  },
+  "narrow_menu": {
+    "message": "संकीर्ण मेनू"
+  },
+  "sidebar_extra_width": {
+    "message": "अतिरिक्त चौड़ाई"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% पर मूल चौड़ाई बनी रहती है; 100% पर चौड़ाई चौड़े मेन्यू के बराबर होती है। अपने आप छिपाने की सुविधा बंद होने पर, विंडो में जगह कम होने पर मेन्यू अपने आप संकरा हो जाता है।"
+  },
+  "local": {
+    "message": "स्थानीय"
+  },
+  "solid_color": {
+    "message": "शुद्ध रंग"
+  },
+  "standby_page": {
+    "message": "स्टैंडबाय पेज"
+  },
+  "enable_standby_page": {
+    "message": "स्टैंडबाय पेज सक्षम करें"
+  },
+  "show_on_new_tabs": {
+    "message": "नए टैब पर दिखाएँ"
+  },
+  "show_after_inactivity": {
+    "message": "निष्क्रियता के बाद दिखाएँ"
+  },
+  "standby_page_clock": {
+    "message": "स्टैंडबाय पेज की घड़ी"
+  },
+  "enable_clock": {
+    "message": "घड़ी सक्षम करें"
+  },
+  "standby_page_weather": {
+    "message": "स्टैंडबाय पेज का मौसम"
+  },
+  "enable_weather": {
+    "message": "मौसम सक्षम करें"
+  },
+  "main_view": {
+    "message": "मुख्य दृश्य"
+  },
+  "display_width": {
+    "message": "प्रदर्शन चौड़ाई"
+  },
+  "icon": {
+    "message": "आइकन"
+  },
+  "style": { "message": "शैली" },
+  "layout": { "message": "लेआउट" },
+  "arrangement": { "message": "व्यवस्था" },
+  "auto_fit_columns": { "message": "कॉलम की स्वचालित संख्या" },
+  "fixed_columns": { "message": "कॉलम की निश्चित संख्या" },
+  "column_count": { "message": "कॉलम संख्या" },
+  "show_notification_badge": {
+    "message": "नोटिफिकेशन बैज प्रदर्शित करें"
+  },
+  "show_add_button": {
+    "message": "ऐड बटन दिखाएँ"
+  },
+  "row_gap": {
+    "message": "पंक्ति अंतराल"
+  },
+  "column_gap": {
+    "message": "स्तंभ अंतराल"
+  },
+  "width": {
+    "message": "चौड़ाई"
+  },
+  "height": {
+    "message": "ऊँचाई"
+  },
+  "border_radius": {
+    "message": "बॉर्डर त्रिज्या"
+  },
+  "opacity": {
+    "message": "अपारदर्शिता"
+  },
+  "shadow": {
+    "message": "छाया"
+  },
+  "size": {
+    "message": "आकार"
+  },
+  "simple": {
+    "message": "सरल"
+  },
+  "detailed": {
+    "message": "विस्तृत"
+  },
+  "preset_layout_0": {
+    "message": "क्लासिक"
+  },
+  "preset_layout_1": {
+    "message": "क्लासिक (कॉम्पैक्ट)"
+  },
+  "preset_layout_2": {
+    "message": "सरल"
+  },
+  "preset_layout_3": {
+    "message": "सरल (कॉम्पैक्ट)"
+  },
+  "add": {
+    "message": "जोड़ना"
+  },
+  "added_successfully": {
+    "message": "सफलतापूर्वक जोड़ा गया"
+  },
+  "all": {
+    "message": "सभी"
+  },
+  "important": {
+    "message": "जरूरी"
+  },
+  "incomplete": {
+    "message": "अधूरे"
+  },
+  "completed": {
+    "message": "पूरे"
+  },
+  "icon_category_popular": {
+    "message": "लोकप्रिय"
+  },
+  "icon_category_shopping": {
+    "message": "खरीदारी"
+  },
+  "icon_category_social": {
+    "message": "सामाजिक"
+  },
+  "icon_category_entertainment": {
+    "message": "मनोरंजन"
+  },
+  "icon_category_news_and_reading": {
+    "message": "समाचार और पठन"
+  },
+  "icon_category_productivity": {
+    "message": "उत्पादकता"
+  },
+  "icon_category_internal_apps": {
+    "message": "आंतरिक ऐप"
+  },
+  "icon_category_graphics": {
+    "message": "ग्राफिक"
+  },
+  "icon_category_lifestyle": {
+    "message": "जीवन शैली"
+  },
+  "icon_category_travel": {
+    "message": "यात्रा"
+  },
+  "icon_category_technology_and_education": {
+    "message": "तकनीक और शिक्षा"
+  },
+  "icon_category_finance": {
+    "message": "वित्त"
+  },
+  "wallpaper_category_nature": {
+    "message": "प्रकृति"
+  },
+  "wallpaper_category_people": {
+    "message": "लोग"
+  },
+  "wallpaper_category_animals": {
+    "message": "जानवर"
+  },
+  "wallpaper_category_architecture": {
+    "message": "आर्किटेक्चर"
+  },
+  "wallpaper_category_anime": {
+    "message": "एनिमे"
+  },
+  "add_manually": {
+    "message": "मैन्युअल रूप से जोड़ें"
+  },
+  "add_icon": {
+    "message": "आइकन जोड़ें"
+  },
+  "edit": {
+    "message": "संपादित करें"
+  },
+  "delete": {
+    "message": "हटाएं"
+  },
+  "multi_select_delete": { "message": "हटाने के लिए कई चुनें" },
+  "selected_icon_count": {
+    "message": "$count$ आइकन चुने गए",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "क्या आप चुने गए $count$ आइकन हटाना चाहते हैं?",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "क्या आप वाकई इसे हटाना चाहते हैं?"
+  },
+  "hide": {
+    "message": "छिपाएँ"
+  },
+  "add_group": {
+    "message": "समूह जोड़ें"
+  },
+  "edit_group": {
+    "message": "समूह संपादित करें"
+  },
+  "name": {
+    "message": "नाम"
+  },
+  "modify": {
+    "message": "संशोधित करें"
+  },
+  "modified_successfully": {
+    "message": "सफलतापूर्वक संशोधित किया गया"
+  },
+  "cancel": {
+    "message": "रद्द करना"
+  },
+  "confirm": {
+    "message": "पुष्टि करें"
+  },
+  "add_and_continue": {
+    "message": "जोड़ें और जारी रखें"
+  },
+  "upload_icon": {
+    "message": "आइकन अपलोड करें"
+  },
+  "address": {
+    "message": "पता"
+  },
+  "website_name": {
+    "message": "वेबसाइट का नाम"
+  },
+  "desc": {
+    "message": "विवरण"
+  },
+  "website_desc_optional": {
+    "message": "वेबसाइट विवरण (वैकल्पिक)"
+  },
+  "background_color": {
+    "message": "पीछे का रंग"
+  },
+  "official": {
+    "message": "आधिकारिक"
+  },
+  "official_lib": {
+    "message": "आधिकारिक पुस्तकालय"
+  },
+  "exit_preview": {
+    "message": "पूर्वावलोकन से बाहर निकलें"
+  },
+  "preview": {
+    "message": "पूर्वावलोकन"
+  },
+  "searching": {
+    "message": "खोज जारी है"
+  },
+  "not_found": {
+    "message": "नहीं मिला"
+  },
+  "request_inclusion": {
+    "message": "समावेश के लिए अनुरोध"
+  },
+  "request_submitted_successfully": {
+    "message": "अनुरोध सफलतापूर्वक भेज दिया गया"
+  },
+  "thats_all": {
+    "message": "बस इतना ही"
+  },
+  "it_is_empty": {
+    "message": "यह खाली है"
+  },
+  "text": {
+    "message": "टेक्स्ट"
+  },
+  "upload": {
+    "message": "अपलोड"
+  },
+  "icon_text": {
+    "message": "आइकन पाठ"
+  },
+  "required": {
+    "message": "आवश्यक"
+  },
+  "edit_icon": {
+    "message": "आइकन संपादित करें"
+  },
+  "group": {
+    "message": "समूह"
+  },
+  "loading": {
+    "message": "लोड हो रहा है"
+  },
+  "replace": {
+    "message": "बदलें"
+  },
+  "change_interval": {
+    "message": "अंतराल बदलें"
+  },
+  "second_unit": {
+    "message": "सेकंड"
+  },
+  "minute_unit": {
+    "message": "मिनट"
+  },
+  "hour_unit": {
+    "message": "घंटा"
+  },
+  "category": {
+    "message": "वर्ग"
+  },
+  "unknown": {
+    "message": "अज्ञात"
+  },
+  "never": {
+    "message": "कभी नहीं"
+  },
+  "24_hour_format": {
+    "message": "24 घंटे का प्रारूप"
+  },
+  "scroll_or_click": {
+    "message": "स्क्रॉल या क्लिक करें"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "यहाँ के मौसम के लिए एक शहर चुनें"
+  },
+  "city": {
+    "message": "शहर"
+  },
+  "not_selected": {
+    "message": "चुना नहीं गया"
+  },
+  "choose_city": {
+    "message": "शहर चुनें"
+  },
+  "temperature_unit": {
+    "message": "तापमान इकाई"
+  },
+  "celsius": {
+    "message": "सेल्सीयस"
+  },
+  "fahrenheit": {
+    "message": "फारेनहाइट"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "MONKNOW नए टैब में आपका स्वागत है"
+  },
+  "set_nickname_first": {
+    "message": "पहले उपनाम सेट करें"
+  },
+  "skip": {
+    "message": "छोड़ें"
+  },
+  "prev_step": {
+    "message": "पिछला"
+  },
+  "next_step": {
+    "message": "अगला"
+  },
+  "allow_access": {
+    "message": "पहुँच की अनुमति दें"
+  },
+  "next_one": {
+    "message": "अगला"
+  },
+  "next_wallpaper": {
+    "message": "अगला वॉलपेपर"
+  },
+  "download": {
+    "message": "डाउनलोड"
+  },
+  "download_wallpaper": {
+    "message": "वॉलपेपर डाउनलोड करें"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "क्या आपके पास पहले से खाता है? अभी साइन इन करें"
+  },
+  "sign_in_now": {
+    "message": "अभी साइन इन करें"
+  },
+  "skip_setup_and_enter": {
+    "message": "गाइड छोड़ें और सीधे प्रवेश करें"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "अभी साइन अप न करें और सीधे प्रवेश करें"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "अभी साइन इन न करें और सीधे प्रवेश करें"
+  },
+  "sign_up_again": {
+    "message": "ईमेल पता गलत है? फिर से साइन अप करें"
+  },
+  "stay_logged_out": {
+    "message": "साइन इन किए बिना जारी रखें"
+  },
+  "please_complete_form": {
+    "message": "कृपया सभी आवश्यक फ़ील्ड भरें।"
+  },
+  "welcome_back": {
+    "message": "वापसी पर स्वागत है"
+  },
+  "sign_in": {
+    "message": "साइन इन करें"
+  },
+  "email": {
+    "message": "ईमेल"
+  },
+  "password": {
+    "message": "पासवर्ड"
+  },
+  "forgot_password": {
+    "message": "पासवर्ड भूल गए हैं?"
+  },
+  "no_account_sign_up_now": {
+    "message": "खाता नहीं है? अभी साइन अप करें"
+  },
+  "email_not_found": {
+    "message": "इस ईमेल पते से कोई खाता संबद्ध नहीं है।"
+  },
+  "email_format_invalid": {
+    "message": "ईमेल प्रारूप अमान्य है।"
+  },
+  "captcha_expired": {
+    "message": "कैप्चा की समय सीमा समाप्त हो गई है।"
+  },
+  "captcha_invalid": {
+    "message": "कैप्चा अमान्य है।"
+  },
+  "email_or_password_invalid": {
+    "message": "ईमेल या पासवर्ड अमान्य है।"
+  },
+  "visitor_backup_first_login_description": {
+    "message": "किसी खाते में पहली बार साइन इन करने पर, आपका मौजूदा अतिथि डेटा उस खाते में बैकअप किया जाएगा।"
+  },
+  "visitor_backup_required_for_login": {
+    "message": "अगर मेरे मौजूदा अतिथि डेटा का बैकअप नहीं हो सकता, तो साइन इन रोक दें"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "अपने वेबसाइट समूहों का पहले से बैकअप लेने के लिए, सेटिंग्स → सामान्य → आइकन में उन्हें बुकमार्क के रूप में निर्यात करें और साइन इन करने के बाद आयात करें।"
+  },
+  "visitor_backup_login_stopped": {
+    "message": "इस खाते में पहले साइन इन किया जा चुका है, इसलिए आपके मौजूदा अतिथि डेटा का बैकअप नहीं हो सकता। साइन इन रोक दिया गया है।"
+  },
+  "user_full_backup_in_progress": {
+    "message": "इस खाते का डेटा बैक अप किया जा रहा है।"
+  },
+  "email_already_registered": {
+    "message": "यह ईमेल पहले से पंजीकृत है।"
+  },
+  "reset_password": {
+    "message": "पासवर्ड रीसेट करें"
+  },
+  "create_account_to_sync_data": {
+    "message": "अपना डेटा सिंक करने के लिए खाता बनाएँ"
+  },
+  "password_reset_email_sent": {
+    "message": "हमने $email$ पर पासवर्ड रीसेट ईमेल भेजा है। पासवर्ड रीसेट करने के लिए अपना इनबॉक्स देखें।",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "साइन अप करें"
+  },
+  "captcha": {
+    "message": "कैप्चा"
+  },
+  "visitor_slogan_1": {
+    "message": "अपने डिवाइस सिंक करने के लिए साइन इन करें, "
+  },
+  "visitor_slogan_2": {
+    "message": "और दूसरे डिवाइस पर वहीं से जारी रखें जहाँ आपने छोड़ा था।"
+  },
+  "change_nickname": {
+    "message": "उपनाम संशोधित करें"
+  },
+  "change_profile_picture": {
+    "message": "प्रोफ़ाइल फ़ोटो बदलें"
+  },
+  "change_password": {
+    "message": "पासवर्ड संशोधित करें"
+  },
+  "sign_out": {
+    "message": "साइन आउट करें"
+  },
+  "new_nickname": {
+    "message": "नया उपनाम"
+  },
+  "nickname": {
+    "message": "उपनाम"
+  },
+  "inconsistent": {
+    "message": "असंगत"
+  },
+  "old_password": {
+    "message": "पुराना पासवर्ड"
+  },
+  "new_password": {
+    "message": "नया पासवर्ड"
+  },
+  "confirm_new_password": {
+    "message": "नए पासवर्ड की पुष्टि करें"
+  },
+  "old_password_incorrect": {
+    "message": "पुराना पासवर्ड गलत है।"
+  },
+  "network_error": {
+    "message": "नेटवर्क त्रुटि"
+  },
+  "server_error": {
+    "message": "सर्वर त्रुटि"
+  },
+  "app_error": {
+    "message": "एप्लिकेशन त्रुटि"
+  },
+  "user_state_not_ready": {
+    "message": "उपयोगकर्ता स्थिति अभी तैयार नहीं है"
+  },
+  "unknown_error": {
+    "message": "अज्ञात त्रुटि"
+  },
+  "user_changed": {
+    "message": "उपयोगकर्ता परिवर्तित"
+  },
+  "success": {
+    "message": "सफलता"
+  },
+  "failed": {
+    "message": "विफलता"
+  },
+  "info": {
+    "message": "जानकारी"
+  },
+  "warning": {
+    "message": "चेतावनी"
+  },
+  "image_size_can_not_exceed": {
+    "message": "छवि का आकार $size_limit$ से अधिक नहीं हो सकता है।",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "आयात सफल रहा"
+  },
+  "import_from_bookmarks": {
+    "message": "बुकमार्क से आयात करें"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "बहुत अधिक बुकमार्क चुने गए हैं। सेटिंग्स → सामान्य → बुकमार्क से आयात करें के माध्यम से उन्हें बैच में आयात करें।"
+  },
+  "select_bookmarks_to_import": {
+    "message": "उन बुकमार्क को चुनें जिन्हें आप आयात करना चाहते हैं"
+  },
+  "need_bookmarks_permission": {
+    "message": "बुकमार्क आयात करने के लिए, बुकमार्क तक पहुँच की अनुमति दें।"
+  },
+  "all_bookmarks": {
+    "message": "सभी बुकमार्क"
+  },
+  "target_group": {
+    "message": "लक्ष्य समूह"
+  },
+  "not_recognized": {
+    "message": "पहचाना नहीं गया"
+  },
+  "file_url_not_supported": {
+    "message": "स्थानीय फ़ाइलें खोलना अभी समर्थित नहीं है"
+  },
+  "not_supported_in_this_browser": {
+    "message": "इस ब्राउज़र में समर्थित नहीं है"
+  },
+  "todo": {
+    "message": "कार्य सूची"
+  },
+  "add_task": {
+    "message": "कार्य जोड़ें"
+  },
+  "delete_all_completed_tasks": {
+    "message": "सभी पूर्ण कार्य हटाएं"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "क्या आप वाकई सभी पूर्ण किए गए कार्यों को हटाना चाहते हैं?"
+  },
+  "any_plans": {
+    "message": "कोई योजना है?"
+  },
+  "any_important_plans": {
+    "message": "कोई महत्वपूर्ण योजना है?"
+  },
+  "scroll_to_switch_groups": {
+    "message": "समूह स्विच करने के लिए स्क्रॉल करें"
+  },
+  "remember_last_opened_group": {
+    "message": "पिछली बार खोला गया समूह याद रखें"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "बवंडर"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "उष्णकटिबंधीय तूफान"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "तूफान"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "भयंकर गरज के साथ बारिश"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "गरज के साथ बारिश"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "मिश्रित बारिश और हिमपात"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "मिश्रित बारिश और ओले"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "मिश्रित बर्फ और ओले"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "बर्फ़ीली फुहार"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "बूंदाबांदी"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "बर्फ़ीली वर्षा"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "बौछारें"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "बारिश"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "बर्फ़ीली बौछारें"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "हल्की बर्फ़बारी"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "बर्फ़ीला तूफ़ान"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "हिमपात"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "ओले"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "बारिश और ओले"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "धूल"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "धुंधला"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "धुन्ध"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "धुआँ"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "तेज़ हवा"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "हवादार"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "ठंड"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "धुंधला"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "अधिकतर बादल"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "अधिकतर बादल"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "आंशिक रूप से बादल"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "आंशिक रूप से बादल"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "साफ़"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "धूप"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "अच्छा मौसम"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "अच्छा मौसम"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "मिश्रित बारिश और ओले"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "गरम"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "एकाकी गरज के साथ बारिश"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "बिखरे हुए तूफ़ान"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "बिखरी हुई बौछारें"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "भारी बारिश"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "बिखरी हुई बर्फ़ीली बौछारें"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "भारी बर्फ़बारी"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "बर्फानी तूफान"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "उपलब्ध नहीं है"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "बिखरी हुई बौछारें"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "बिखरी हुई बर्फ़ीली बौछारें"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "बिखरी हुई गरज के साथ बौछारें"
+  },
+  "membership_benefit_remove_ad_rebate": {
+    "message": "ध्यान भटकाने वाली चीज़ें हटाएँ"
+  },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "न देखने की ज़रूरत, न उनसे बचने की"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "सदस्यता लेने पर आपके नए टैब में विज्ञापन और व्यावसायिक प्रचार सामग्री अपने-आप हट जाएगी और केवल आपकी चुनी हुई सामग्री रहेगी। आपका सहयोग हमें व्यावसायिक साझेदारियों से होने वाली आय पर अपनी निर्भरता धीरे-धीरे कम करने में भी मदद करता है, ताकि उत्पाद आपकी ज़रूरतों के और करीब हो सके।"
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "एक्सटेंशन से दूर, अपनी पसंदीदा साइटों से नहीं"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "फ़ोन, टैबलेट या कंप्यूटर पर, MONKNOW Web में साइन इन करके अपने सिंक किए गए समूह और आइकन देखें और वेबसाइटें सीधे खोलें।"
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "MONKNOW Web खोलें"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "सिर्फ़ एक तस्वीर से बढ़कर"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "बैकग्राउंड में भी कुछ मज़ेदार ख़याल छिपे हो सकते हैं। माउस हिलाएँ, रंग बदलें या नया टैब फिर से खोलें और नज़ारे में कुछ नया खोजें। हम आगे भी नए क्रिएटिव वॉलपेपर जोड़ते रहेंगे। आप कौन-से नज़ारे देखना चाहेंगे, यह हमें ईमेल से ज़रूर बताएँ।"
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "अपने पसंदीदा वॉलपेपर बारी-बारी से दिखाएँ"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "अपनी पसंदीदा तस्वीरें स्थानीय वॉलपेपर लाइब्रेरी में जोड़ें। सदस्य अधिकतम $limit$ वॉलपेपर सहेज सकते हैं, किसी एक को दिखा सकते हैं या अपने चुने हुए अंतराल पर उन्हें अपने आप बदल सकते हैं।",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "वॉलपेपर का धुंधलापन खुद समायोजित करें"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "ज़्यादा स्पष्ट या ज़्यादा मुलायम, चुनाव आपका"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "तस्वीर वाले और क्रिएटिव वॉलपेपर का धुंधलापन अपनी पसंद से समायोजित करें, ताकि नज़ारे के विवरण बने रहें या बैकग्राउंड अधिक मुलायम लगे। स्टैंडबाय पेज पर धुंधलापन चालू होने पर भी यही सेटिंग लागू होती है।"
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "संकीर्ण मेनू की चौड़ाई बदलें"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "थोड़ा और चौड़ा, बिल्कुल सही"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "समूहों के नाम पूरे दिखने में बस कुछ अक्षर कम पड़ जाते हैं? संकीर्ण मेनू को थोड़ा चौड़ा करके टेक्स्ट को और जगह दें।"
+  },
+  "hide_icon_label": { "message": "आइकन के नाम छिपाएँ" },
+  "membership_benefit_builtin_icon": {
+    "message": "बिना वॉटरमार्क के बिल्ट-इन आइकन"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "समूहों और आइकन के लिए अधिक विकल्प"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "सभी बिल्ट-इन आइकन बिना वॉटरमार्क के दिखाए जा सकते हैं।"
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "सरल मोड में आइकन के नाम छिपाएँ"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "पहचाने हुए आइकन, एक नज़र में पहचानें"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "आइकन के नीचे के नाम छिपाएँ और उनकी जगह खाली करें, ताकि आइकन कम जगह में व्यवस्थित हों।"
+  },
+  "membership_benefit_hide_search": { "message": "खोज बार छिपाएँ" },
+  "membership_benefit_hide_search_subtitle": { "message": "कम भी अच्छा है" },
+  "membership_benefit_hide_search_description": {
+    "message": "केवल अपनी पसंदीदा वेबसाइटें और वॉलपेपर रखें।"
+  },
+  "membership_benefit_custom_search": { "message": "कस्टम खोज इंजन" },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "या फिर, अपने तरीके से खोजें"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "अपने पसंदीदा खोज इंजन जोड़ें और कभी भी बदलें।"
+  },
+  "show_search_box": { "message": "खोज बार दिखाएँ" },
+  "membership_benefit_philosophy": {
+    "message": "टूल्स को और बोझ नहीं बढ़ाना चाहिए। हम चाहते हैं कि हर नया टैब शांति से शुरू हो।"
+  },
+  "hide_search_box": { "message": "खोज बार छिपाएँ" },
+  "builtin_icon": {
+    "message": "अंतर्निहित आइकन"
+  },
+  "builtin_icon_more": {
+    "message": "अधिक"
+  },
+  "builtin_icon_field": {
+    "message": "आइकन"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "सदस्यता के बिना प्रीमियम आइकन पर MK+ वॉटरमार्क दिखाई देगा।"
+  },
+  "builtin_icon_free": {
+    "message": "मुफ़्त"
+  },
+  "select_builtin_icon": {
+    "message": "आइकन चुनें"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "काम और पढ़ाई"
+  },
+  "builtin_icon_category_tools": {
+    "message": "उपकरण"
+  },
+  "builtin_icon_category_development": {
+    "message": "डेवलपमेंट"
+  },
+  "builtin_icon_category_finance": {
+    "message": "वित्त"
+  },
+  "builtin_icon_category_life": {
+    "message": "दैनिक जीवन"
+  },
+  "builtin_icon_category_media": {
+    "message": "मनोरंजन और रचना"
+  },
+  "find_website_image": { "message": "वेबसाइट से चित्र खोजें" },
+  "find_website_image_hint": { "message": "या, वेबसाइट से खोजें" },
+  "website_image": { "message": "वेबसाइट चित्र" },
+  "need_website_image_permission": {
+    "message": "चित्र खोजने के लिए सभी वेबसाइटों तक पहुँच की अनुमति दें।"
+  },
+  "website_image_not_found": {
+    "message": "वेबसाइट पर कोई उपयोगी चित्र नहीं मिला"
+  },
+  "local_wallpaper_library": {
+    "message": "स्थानीय वॉलपेपर लाइब्रेरी"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "डिफ़ॉल्ट स्लॉट"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "डिफ़ॉल्ट स्थान की तस्वीर तब दिखाई जाती है जब आपकी सदस्यता सक्रिय नहीं होती या चुना गया वॉलपेपर उपलब्ध नहीं होता। तस्वीर कभी भी बदली जा सकती है, लेकिन यह स्थान हमेशा पहले रहता है और इसे खिसकाया या हटाया नहीं जा सकता।"
+  },
+  "local_wallpaper_move_forward": {
+    "message": "आगे ले जाएँ"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "पीछे ले जाएँ"
+  },
+  "local_wallpaper_apply": {
+    "message": "वर्तमान वॉलपेपर बनाएँ"
+  },
+  "local_wallpaper_usage": {
+    "message": "इस्तेमाल किए गए: $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "अपलोड संबंधी निर्देश"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "वॉलपेपर चित्र क्लाउड स्टोरेज पर अपलोड किए जाते हैं। अश्लील, यौन रूप से स्पष्ट, हिंसक चरमपंथी, दूसरों के अधिकारों का उल्लंघन करने वाली या अन्य गैरकानूनी अथवा प्रतिबंधित सामग्री अपलोड न करें। लागू कानूनों या स्टोरेज सेवा के नियमों का उल्लंघन करने वाले चित्रों की पहुँच सीमित की जा सकती है और वे लोड नहीं हो पाएँगे। अपनी मूल फ़ाइलें सुरक्षित रखें।"
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "यह वॉलपेपर सभी डिवाइस की लाइब्रेरी से हटा दिया जाएगा। जारी रखें?"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "यह अंतराल आधिकारिक लाइब्रेरी के साथ साझा है। स्थानीय वॉलपेपर स्लाइडशो के लिए Plus आवश्यक है।"
+  },
+  "local_wallpaper_plus_description": {
+    "message": "सदस्य अधिकतम $limit$ स्थानीय वॉलपेपर सहेज सकते हैं और उनके अपने आप बदलने का अंतराल चुन सकते हैं।",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "चित्र बदलें" },
+  "update_promotion_title": {
+    "message": "ये हैं नए बदलाव"
+  },
+  "update_promotion_changelog_link": {
+    "message": "इस संस्करण का बदलाव लॉग देखें"
+  },
+  "wallpaper_flight": { "message": "उड़ान" },
+  "wallpaper_flight_variant_islands": { "message": "द्वीप" },
+  "wallpaper_flight_variant_planets": { "message": "ग्रह" },
+  "wallpaper_glide": {
+    "message": "फिसलन"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "बर्फ़ पर फिसलना"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "रेत पर फिसलना"
+  },
+  "search_suggestions": {
+    "message": "खोज सुझाव"
+  },
+  "search_suggestions_setting_description": {
+    "message": "टाइप करते समय एक्सटेंशन चुनी गई सेवा के खोज सुझाव दिखाता है। उनकी उपलब्धता आपके नेटवर्क कनेक्शन और सेवा पर निर्भर करती है।"
+  },
+  "not_used": {
+    "message": "उपयोग न करें"
+  },
+  "search_suggestions_guide_description": {
+    "message": "आप खोज सुझाव देने वाला प्रदाता चुन सकते हैं। कीवर्ड लिखने पर एक्सटेंशन उसे सीधे उस प्रदाता को भेजता है और उससे मिले सुझाव दिखाता है।"
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "चालू करें और सेटिंग खोलें"
+  },
+  "search_suggestions_permission_description": {
+    "message": "इस सेवा से खोज सुझाव पाने के लिए एक्सटेंशन को $domain$ तक पहुँच की अनुमति दें।",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "फ़िलहाल उपयोग न करें"
+  },
+  "search_history": {
+    "message": "खोज इतिहास"
+  },
+  "search_history_setting_description": {
+    "message": "अपनी पिछली 5 खोजें केवल इस डिवाइस पर सहेजें।"
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "पिछली बार क्या खोजा था, अगली बार याद नहीं करना पड़ेगा"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "अपनी पिछली 5 खोजें सहेजें और दोबारा खोजने के लिए क्लिक करें। इतिहास केवल इस डिवाइस पर सहेजा जाता है।"
+  },
+  "changelog_version_info": {
+    "message": "वर्शन की जानकारी"
+  },
+  "changelog_current_version": {
+    "message": "मौजूदा वर्शन ($version$)",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "अपठित अपडेट"
+  },
+  "changelog_full_log": {
+    "message": "बदलावों का पूरा विवरण"
+  },
+  "changelog_unread": {
+    "message": "अपठित"
+  },
+  "changelog_no_unread": {
+    "message": "कोई अपठित अपडेट नहीं"
+  },
+  "changelog_view_all": {
+    "message": "सभी अपडेट देखें"
+  },
+  "changelog_add_icon": {
+    "message": "बदलावों के विवरण का आइकन जोड़ें"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "बदलावों के विवरण का आइकन “$group_name$” समूह में जोड़ा जाएगा, ताकि आप कभी भी अपडेट देख सकें। आइकन पर अपठित अपडेट की संख्या दिखाने के लिए $settings_path$ में “$badge_setting$” चालू करें।",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "सभी को पढ़ा हुआ चिह्नित करें"
+  },
+  "daily_picks": {
+    "message": "DailyPicks"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "वॉलपेपर की जानकारी"
+  },
+  "daily_picks_open_original_image": {
+    "message": "मूल छवि खोलें"
+  },
+  "daily_picks_open_source": {
+    "message": "इस वॉलपेपर के बारे में जानें"
+  },
+  "daily_picks_preferred_region": {
+    "message": "पसंदीदा क्षेत्र"
+  },
+  "daily_picks_source_with_region": {
+    "message": "स्रोत: $source$ ($region$)",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "प्रकाशन का समय: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "स्रोत: $source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

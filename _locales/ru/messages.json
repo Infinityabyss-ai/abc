@@ -1,0 +1,1649 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "Где найти: $path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "Встроенные значки, больше вариантов для групп и значков"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "Выбирайте более подходящие значки для групп и попробуйте ещё один вариант, если не удаётся найти подходящее изображение для значка. Подписка позволяет отображать все встроенные значки без водяных знаков."
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "Подсказки от выбранного вами сервиса"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "Выбирайте Google, Bing или Baidu для поисковых подсказок и переключайте сервис в настройках. Если подсказки отвлекают, их можно отключить в любой момент."
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "Чуть больше места на компактной панели"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "Нравится компактная панель, но в названиях групп постоянно не помещается пара букв? Новая настройка «Дополнительная ширина» позволяет немного расширить панель и дать тексту больше места."
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "Более гармоничное отображение строки поиска"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "Исправлены неверные цвета текста поисковых подсказок в темах творческих обоев и неожиданная чёрная рамка при фокусировке строки поиска в стандартной теме."
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "DailyPicks — новые творческие обои"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "У DailyPicks собственный источник изображений, и обои обновляются каждый день. Чтобы включить DailyPicks, выберите его в разделе «Настройки → Тема и обои → Творческие обои». В контекстном меню новой вкладки можно узнать происхождение изображения или выбрать «Открыть оригинал изображения», чтобы посмотреть его в высоком разрешении в новой вкладке."
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "Более плавная смена обоев"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "Текущее изображение остаётся на экране, пока загружается новое, а затем плавно сменяется им."
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "При покупке подписки кнопка оплаты видна после выбора способа оплаты"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "Если после нажатия на способ оплаты кнопка «Перейти к оплате» не видна, диалоговое окно автоматически прокручивается до кнопки."
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "Максимальный размер значков при фиксированном числе столбцов доступен всем"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "Выберите, сколько значков помещается в ряд и до какого размера они могут увеличиваться, чтобы расположение выглядело как вам удобно при разной ширине окна."
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "Переключаться между группами жестом стало проще"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "В поддерживаемых браузерах легче переходить к следующей группе, когда вы делаете несколько жестов прокрутки подряд."
+  },
+  "update_promotion_changelog_title": {
+    "message": "Читайте об обновлениях в удобное время"
+  },
+  "update_promotion_changelog_description": {
+    "message": "Уведомления о новых функциях больше не всплывают автоматически. Их можно посмотреть в разделе «Информация о версии» в настройках. Добавьте значок истории изменений в часто используемую группу и включите индикаторы, чтобы сразу видеть число непрочитанных обновлений."
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "Улучшенное перетаскивание при фиксированном числе столбцов"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "Если нужен простой порядок, при перетаскивании остальные значки автоматически заполняют освободившееся место. Для собственной композиции можно оставлять промежутки и размещать значки в выбранных строках и столбцах. Добавлены подсказки мест размещения и исправлены скачки страницы при перетаскивании. Попробуйте выбрать «Фиксированное число столбцов» в настройках расположения значков."
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "Предпросмотр и направляющие"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "Следите за видом главной страницы во время настройки. Направляющие отмечают размеры и интервалы, а пояснения к значениям показывают, как каждая настройка влияет на расположение элементов."
+  },
+  "update_promotion_search_history_title": {
+    "message": "История поиска"
+  },
+  "update_promotion_search_history_description": {
+    "message": "Сохраняйте 5 последних запросов и повторяйте поиск одним нажатием. История хранится только на устройстве. Включите эту функцию в разделе Настройки → Поиск."
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "Скрытие названий значков"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "Скрывайте названия значков в простом режиме, чтобы освободить место для значков. Включите эту функцию в разделе Настройки → Внешний вид → Внешний вид значка → Стиль."
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "Максимальный размер значков"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "Задайте максимальный размер значков при фиксированном числе столбцов, чтобы сохранять удобный для вас размер даже на широких экранах."
+  },
+  "adjust_preview_size_limit": {
+    "message": "Максимальный размер: $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "Предел достигнут"
+  },
+  "icon_max_size": {
+    "message": "Максимальный размер"
+  },
+  "adjust_preview_shared_width": {
+    "message": "Относительно доступной области · Влияет на поиск и расположение значков"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "Относительно области, доступной для поиска"
+  },
+  "adjust_preview_standard_size": {
+    "message": "На основе стандартного размера $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "На основе 1/$columns$ ширины отображения, с ограничением максимального размера",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "На основе текущей высоты значка"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "Сейчас «Размер» составляет $size$%, оставляя $remaining$% горизонтального пространства",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "За основу берётся оставшееся горизонтальное пространство, равномерно распределённое между столбцами"
+  },
+  "wallpaper_compression_title": {
+    "message": "Изображение превышает допустимый размер"
+  },
+  "wallpaper_compression_description": {
+    "message": "Чтобы обои продолжали загружаться плавно, мы ограничиваем размер изображения до 2.5 MB. Вы можете сжать изображение самостоятельно и загрузить его снова или воспользоваться автоматическим сжатием. Автоматическое сжатие может снизить качество или разрешение. Прозрачные области станут белыми."
+  },
+  "wallpaper_compression_confirm": {
+    "message": "Сжать автоматически"
+  },
+  "export_to_bookmarks": {
+    "message": "Экспорт в закладки"
+  },
+  "bookmarks_export_description": {
+    "message": "Экспорт значков сайтов из всех групп в закладки браузера с сохранением групп, названий, URL и порядка, без данных оформления значков."
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "Рекомендуем создать аккаунт и войти, чтобы синхронизировать группы сайтов и настройки между устройствами. После создания нового аккаунта и входа группы сайтов и настройки на этом устройстве будут полностью сохранены в облаке."
+  },
+  "bookmarks_export_folder_name": {
+    "message": "Название папки"
+  },
+  "bookmarks_export_name_required": {
+    "message": "Введите название папки."
+  },
+  "bookmarks_export_permission_required": {
+    "message": "Разрешите доступ к закладкам браузера для экспорта."
+  },
+  "bookmarks_export_create_failed": {
+    "message": "Не удалось создать папку экспорта. Проверьте разрешение на доступ к закладкам и повторите попытку."
+  },
+  "bookmarks_export_completed": {
+    "message": "Экспорт завершён"
+  },
+  "bookmarks_export_partial": {
+    "message": "Экспорт частично завершён"
+  },
+  "bookmarks_export_total": {
+    "message": "Найдено"
+  },
+  "bookmarks_export_added": {
+    "message": "Добавлено"
+  },
+  "bookmarks_export_filtered": {
+    "message": "Пропущено"
+  },
+  "bookmarks_export_failed": {
+    "message": "Ошибки"
+  },
+  "bookmarks_export_location": {
+    "message": "Папка «$folder$» создана в начале панели закладок.",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "Экспорт не содержит данных оформления значков. Ссылки на внутренние функции расширения не экспортируются."
+  },
+  "bookmarks_export_view": {
+    "message": "Посмотреть закладки"
+  },
+  "bookmarks_export_download": {
+    "message": "Скачать файл закладок"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "Нажмите $shortcut$, чтобы открыть управление закладками и найти экспортированную папку на панели закладок.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "Недобавленные элементы"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "Все элементы добавлены"
+  },
+  "bookmarks_export_reason": {
+    "message": "Причина"
+  },
+  "bookmarks_export_internal": {
+    "message": "Внутренняя функция расширения"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "Не удалось создать папку группы; элемент не добавлен"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "Ошибка добавления"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "Не удалось создать папку группы «$group$».",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "Не удалось открыть управление закладками. Воспользуйтесь меню браузера."
+  },
+  "bookmarks_export_done": {
+    "message": "Готово"
+  },
+  "bookmarks_export_submit": {
+    "message": "Экспортировать"
+  },
+  "wallpaper_blur": { "message": "Размытие обоев" },
+  "standby_page_blur": { "message": "Размытие страницы ожидания" },
+  "manually_adjust_blur_amount": { "message": "Настроить размытие вручную" },
+  "wallpaper_blur_percentage": { "message": "Степень размытия" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "Когда выключено, используются заранее размытые изображения для повышения производительности. Когда включено, степень размытия можно менять в реальном времени для более естественного эффекта, но это может увеличить нагрузку."
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "Когда выключено, используется стандартная степень размытия. Когда включено, степень размытия можно менять в реальном времени. Размытие анимированных обоев в реальном времени может увеличить нагрузку."
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "Месяц подписки стоит примерно как поездка на автобусе,\nа год — как один обед в рабочий день.\nПусть любимый пейзаж радует вас каждый день."
+  },
+  "feature_promotion_got_it": { "message": "Понятно" },
+  "extension_name": {
+    "message": "MONKNOW Новая вкладка - Личная панель инструментов"
+  },
+  "extension_desc": {
+    "message": "Новая вкладка, о которой вы мечтали: группировка ссылок на сайты, синхронизация с облаком в реальном времени и тёмная тема."
+  },
+  "wallpaper_tag_animated": { "message": "Анимация" },
+  "wallpaper_tag_random": { "message": "Случайная генерация" },
+  "wallpaper_tag_daily_update": { "message": "Обновляется ежедневно" },
+  "wallpaper_tag_independent_source": { "message": "Отдельный источник изображений" },
+  "creative_wallpaper": { "message": "Творческие обои" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · Попробуйте преимущества подписки",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "Закрыть уведомление о преимуществах подписки"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "Вы пробуете креативные обои без подписки, поэтому на главной странице отображается это уведомление.\nЧтобы скрыть его, перейдите в Настройки → Тема и обои → Обои и выберите официальную библиотеку, локальные обои или сплошной цвет. При оформлении подписки уведомление также исчезнет."
+  },
+  "explore_membership_benefits": {
+    "message": "Узнать о преимуществах подписки"
+  },
+  "creative_wallpaper_trial_description": {
+    "message": "Вы можете попробовать творческие обои до оформления подписки. Во время использования на главной странице будет показана ссылка на преимущества подписки."
+  },
+  "page_colors_follow_wallpaper": { "message": "Цвета страницы в тон обоям" },
+  "icon_colors_follow_wallpaper": { "message": "Цвета значков в тон обоям" },
+  "wallpaper_koi_pond": { "message": "Пруд с карпами кои" },
+  "wallpaper_tides": { "message": "Приливы" },
+  "wallpaper_tides_palette_blue": { "message": "Небесно-голубой" },
+  "wallpaper_tides_palette_lagoon": { "message": "Лагуна" },
+  "wallpaper_tides_palette_dusk": { "message": "Сумерки" },
+  "wallpaper_clouds": { "message": "Облака" },
+  "wallpaper_paper_landscape": { "message": "Горы на бумаге" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "Тушь" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "Нефритовый" },
+  "wallpaper_paper_landscape_palette_smoky_purple": {
+    "message": "Дымчато-фиолетовый"
+  },
+  "palette": { "message": "Палитра" },
+  "wallpaper_koi_pond_palette_jade": { "message": "Нефрит" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "Ясное небо" },
+  "wallpaper_clouds_palette_sunset": { "message": "Закат" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "Лунно-белый" },
+  "wallpaper_koi_pond_palette_amber": { "message": "Янтарь" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "Руж" },
+  "search": {
+    "message": "Поиск"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "membership": { "message": "Подписка" },
+  "monknow_web": { "message": "MONKNOW Web" },
+  "current_status": { "message": "Текущий статус" },
+  "refresh": { "message": "Обновить" },
+  "basic_features_ready": { "message": "Основные функции доступны" },
+  "choose_membership_plan_description": {
+    "message": "Выберите тариф подписки ниже."
+  },
+  "choose_membership_plan": { "message": "Выбрать тариф подписки" },
+  "membership_payment_plan_unavailable": {
+    "message": "Тарифы подписки сейчас недоступны."
+  },
+  "membership_plan_monthly": { "message": "Ежемесячная подписка" },
+  "membership_plan_yearly": { "message": "Ежегодная подписка" },
+  "membership_billing_cycle_monthly": { "message": "ежемесячно" },
+  "membership_billing_cycle_yearly": { "message": "ежегодно" },
+  "payment_method": { "message": "Способ оплаты" },
+  "membership_payment_provider_alipay": { "message": "Alipay" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": {
+    "message": "Международные платежи"
+  },
+  "payment_redirect_to_provider": {
+    "message": "Вы будете перенаправлены на $provider$ для завершения оплаты.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "payment_auto_renewal_description": {
+    "message": "Подписка будет продлеваться автоматически $billing_cycle$. Отключить это можно в разделе «Подписка» в любое время.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "После окончания срока подписка не будет продлена автоматически."
+  },
+  "proceed_to_payment": { "message": "Перейти к оплате" },
+  "membership_payment_confirmation_title": { "message": "Подтвердить оплату" },
+  "membership_payment_confirmation_description": {
+    "message": "Открыта страница оплаты. Завершите оплату там, затем вернитесь сюда для подтверждения."
+  },
+  "membership_payment_completed": { "message": "Оплата завершена" },
+  "membership_payment_not_now": { "message": "Не сейчас" },
+  "membership_payment_order_unavailable": {
+    "message": "Этот тариф подписки недоступен."
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "Автопродление уже включено, поэтому продлевать подписку вручную не нужно."
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "Нельзя включить автопродление, пока текущая подписка активна."
+  },
+  "membership_active": { "message": "Подписка активна" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "Автопродление через $provider$.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "Период продления: $billing_cycle$.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "Сумма продления: $renewal_amount$.",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "Следующее продление: $next_renewal_at$.",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "Подписка активна до $expires_at$. Для продления выберите тариф подписки.",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "Подписка активна до $expires_at$. Автопродление отключено и не возобновится после окончания текущего периода.",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "membership_auto_renewal_management": {
+    "message": "Управление автопродлением"
+  },
+  "membership_auto_renewal_management_description": {
+    "message": "Чтобы остановить будущие автоматические списания, отмените автопродление здесь."
+  },
+  "cancel_auto_renewal": { "message": "Отменить автопродление" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "После отмены текущая подписка останется активной до окончания срока. Она не будет продлена автоматически, а сразу восстановить автопродление нельзя. Чтобы продолжить пользоваться подпиской, купите новый тариф после окончания текущего срока."
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "Статус подписки изменился. Обновите страницу и повторите попытку."
+  },
+  "membership_benefits_register_description": {
+    "message": "После регистрации аккаунта вы сможете выбрать план и активировать подписку."
+  },
+  "membership_benefits_join_description": {
+    "message": "Активируйте подписку, чтобы пользоваться перечисленными преимуществами."
+  },
+  "membership_register_now": { "message": "Зарегистрироваться сейчас" },
+  "membership_register_title": {
+    "message": "Чтобы защитить ваши преимущества подписки, создайте аккаунт перед её активацией"
+  },
+  "membership_register_sync_description": {
+    "message": "Для регистрации нужен только адрес электронной почты. После регистрации и входа ваши текущие сайты и настройки синхронизируются с облаком, и вы сможете пользоваться ими на другом устройстве без повторной настройки."
+  },
+  "membership_join_now": { "message": "Оформить подписку" },
+  "membership_status": { "message": "Статус подписки" },
+  "membership_benefits": { "message": "Преимущества подписки" },
+  "membership_duration_records": { "message": "История подписки" },
+  "membership_duration_record_created_at": { "message": "Дата оформления" },
+  "membership_duration_record_expires_at": { "message": "Действует до" },
+  "membership_duration_record_source": { "message": "Источник" },
+  "membership_duration_record_order_id": { "message": "Номер заказа" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$ дн.",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": {
+    "message": "Ручная покупка"
+  },
+  "membership_duration_record_source_autoRenewal": {
+    "message": "Автопродление"
+  },
+  "membership_duration_records_empty": {
+    "message": "Истории подписки пока нет."
+  },
+  "general": {
+    "message": "Общее"
+  },
+  "theme_and_wallpaper": {
+    "message": "Тема и обои"
+  },
+  "appearance": {
+    "message": "Внешний вид"
+  },
+  "about_and_feedback": {
+    "message": "О приложении и обратная связь"
+  },
+  "feedback_and_rating": {
+    "message": "Обратная связь и оценка"
+  },
+  "feedback": {
+    "message": "Обратная связь"
+  },
+  "rate_five_stars": {
+    "message": "Оценить на 5 звёзд"
+  },
+  "about": {
+    "message": "О нас"
+  },
+  "about_us": {
+    "message": "О нас"
+  },
+  "homepage": {
+    "message": "Домашняя страница"
+  },
+  "changelog": {
+    "message": "История изменений"
+  },
+  "privacy_policy": {
+    "message": "Политика конфиденциальности"
+  },
+  "terms_of_use": {
+    "message": "Условия использования"
+  },
+  "contact": {
+    "message": "Контакты"
+  },
+  "open_target": {
+    "message": "Место открытия"
+  },
+  "current_tab": {
+    "message": "Текущая вкладка"
+  },
+  "new_tab": {
+    "message": "Новая вкладка"
+  },
+  "background_tab": {
+    "message": "Фоновая вкладка"
+  },
+  "open": {
+    "message": "Открыть"
+  },
+  "open_all": {
+    "message": "Открыть все"
+  },
+  "open_in_new_tab": {
+    "message": "Открыть в новой вкладке"
+  },
+  "open_in_background_tab": {
+    "message": "Открыть в фоновой вкладке"
+  },
+  "open_in_incognito_window": {
+    "message": "Открыть в окне инкогнито"
+  },
+  "search_results": {
+    "message": "Результаты поиска"
+  },
+  "search_engine": {
+    "message": "Поисковый движок"
+  },
+  "logo": { "message": "Логотип" },
+  "search_box_appearance": { "message": "Внешний вид поля поиска" },
+  "icon_appearance": { "message": "Внешний вид значка" },
+  "search_engine_order": { "message": "Порядок поисковых систем" },
+  "official_search_engine": { "message": "Официальные поисковые системы" },
+  "custom_search_engine": { "message": "Пользовательские поисковые системы" },
+  "add_search_engine": { "message": "Добавить поисковую систему" },
+  "edit_search_engine": { "message": "Изменить поисковую систему" },
+  "format_invalid": { "message": "Неверный формат" },
+  "custom_search_engine_url_hint": {
+    "message": "Используйте %s в качестве поискового запроса, например: https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "Посмотреть полные инструкции" },
+  "no_search_engine": { "message": "Нет поисковых систем" },
+  "no_custom_search_engine": {
+    "message": "Нет пользовательских поисковых систем"
+  },
+  "included_in_order": { "message": "В сортировке" },
+  "action": { "message": "Действие" },
+  "move_up": { "message": "Переместить вверх" },
+  "move_down": { "message": "Переместить вниз" },
+  "theme": {
+    "message": "Тема"
+  },
+  "sidebar": {
+    "message": "Боковая панель"
+  },
+  "wallpaper": {
+    "message": "Обои"
+  },
+  "light_theme": {
+    "message": "Светлая тема"
+  },
+  "dark_theme": {
+    "message": "Тёмная тема"
+  },
+  "follow_the_system": {
+    "message": "Следовать системным настройкам"
+  },
+  "left_side": {
+    "message": "Слева"
+  },
+  "right_side": {
+    "message": "Справа"
+  },
+  "auto_hide": {
+    "message": "Авто-скрытие"
+  },
+  "narrow_menu": {
+    "message": "Компактная панель"
+  },
+  "sidebar_extra_width": {
+    "message": "Дополнительная ширина"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% сохраняет исходную ширину, 100% соответствует широкому меню. Если автоматическое скрытие отключено, при нехватке места в окне меню автоматически сужается."
+  },
+  "local": {
+    "message": "Локальный"
+  },
+  "solid_color": {
+    "message": "Сплошной цвет"
+  },
+  "standby_page": {
+    "message": "Страница ожидания"
+  },
+  "enable_standby_page": {
+    "message": "Включить страницу ожидания"
+  },
+  "show_on_new_tabs": {
+    "message": "Показывать в новых вкладках"
+  },
+  "show_after_inactivity": {
+    "message": "Показывать после периода бездействия"
+  },
+  "standby_page_clock": {
+    "message": "Часы страницы ожидания"
+  },
+  "enable_clock": {
+    "message": "Включить часы"
+  },
+  "standby_page_weather": {
+    "message": "Погода на странице ожидания"
+  },
+  "enable_weather": {
+    "message": "Включить погоду"
+  },
+  "main_view": {
+    "message": "Основной вид"
+  },
+  "display_width": {
+    "message": "Ширина экрана"
+  },
+  "icon": {
+    "message": "Значок"
+  },
+  "style": { "message": "Стиль" },
+  "layout": { "message": "Макет" },
+  "arrangement": { "message": "Способ размещения" },
+  "auto_fit_columns": { "message": "Автоматическое число столбцов" },
+  "fixed_columns": { "message": "Фиксированное число столбцов" },
+  "column_count": { "message": "Число столбцов" },
+  "show_notification_badge": {
+    "message": "Отображать значок уведомления"
+  },
+  "show_add_button": {
+    "message": "Показать кнопку добавления"
+  },
+  "row_gap": {
+    "message": "Интервал между строками"
+  },
+  "column_gap": {
+    "message": "Интервал между столбцами"
+  },
+  "width": {
+    "message": "Ширина"
+  },
+  "height": {
+    "message": "Высота"
+  },
+  "border_radius": {
+    "message": "Радиус скругления"
+  },
+  "opacity": {
+    "message": "Непрозрачность"
+  },
+  "shadow": {
+    "message": "Тень"
+  },
+  "size": {
+    "message": "Размер"
+  },
+  "simple": {
+    "message": "Простой"
+  },
+  "detailed": {
+    "message": "Детальный"
+  },
+  "preset_layout_0": {
+    "message": "Классический"
+  },
+  "preset_layout_1": {
+    "message": "Классический (компактный)"
+  },
+  "preset_layout_2": {
+    "message": "Простой"
+  },
+  "preset_layout_3": {
+    "message": "Простой (компактный)"
+  },
+  "add": {
+    "message": "Добавить"
+  },
+  "added_successfully": {
+    "message": "Успешно добавлено"
+  },
+  "all": {
+    "message": "Все"
+  },
+  "important": {
+    "message": "Важные"
+  },
+  "incomplete": {
+    "message": "Незавершённые"
+  },
+  "completed": {
+    "message": "Завершённые"
+  },
+  "icon_category_popular": {
+    "message": "Популярное"
+  },
+  "icon_category_shopping": {
+    "message": "Покупки"
+  },
+  "icon_category_social": {
+    "message": "Социальные"
+  },
+  "icon_category_entertainment": {
+    "message": "Развлечения"
+  },
+  "icon_category_news_and_reading": {
+    "message": "Новости и чтение"
+  },
+  "icon_category_productivity": {
+    "message": "Продуктивность"
+  },
+  "icon_category_internal_apps": {
+    "message": "Встроенные приложения"
+  },
+  "icon_category_graphics": {
+    "message": "Графика"
+  },
+  "icon_category_lifestyle": {
+    "message": "Образ жизни"
+  },
+  "icon_category_travel": {
+    "message": "Путешествия"
+  },
+  "icon_category_technology_and_education": {
+    "message": "Технологии и образование"
+  },
+  "icon_category_finance": {
+    "message": "Финансы"
+  },
+  "wallpaper_category_nature": {
+    "message": "Природа"
+  },
+  "wallpaper_category_people": {
+    "message": "Люди"
+  },
+  "wallpaper_category_animals": {
+    "message": "Животные"
+  },
+  "wallpaper_category_architecture": {
+    "message": "Архитектура"
+  },
+  "wallpaper_category_anime": {
+    "message": "Аниме"
+  },
+  "add_manually": {
+    "message": "Добавить вручную"
+  },
+  "add_icon": {
+    "message": "Добавить иконку"
+  },
+  "edit": {
+    "message": "Редактировать"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "multi_select_delete": { "message": "Выбрать несколько для удаления" },
+  "selected_icon_count": {
+    "message": "Выбрано значков: $count$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "Удалить выбранные значки ($count$)?",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "Вы действительно хотите удалить этот элемент?"
+  },
+  "hide": {
+    "message": "Скрыть"
+  },
+  "add_group": {
+    "message": "Добавить группу"
+  },
+  "edit_group": {
+    "message": "Редактировать группу"
+  },
+  "name": {
+    "message": "Название"
+  },
+  "modify": {
+    "message": "Изменить"
+  },
+  "modified_successfully": {
+    "message": "Успешно изменено"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "confirm": {
+    "message": "Подтвердить"
+  },
+  "add_and_continue": {
+    "message": "Добавить и продолжить"
+  },
+  "upload_icon": {
+    "message": "Загрузить значок"
+  },
+  "address": {
+    "message": "Адрес"
+  },
+  "website_name": {
+    "message": "Название сайта"
+  },
+  "desc": {
+    "message": "Описание"
+  },
+  "website_desc_optional": {
+    "message": "Описание сайта (необязательно)"
+  },
+  "background_color": {
+    "message": "Фоновый цвет"
+  },
+  "official": {
+    "message": "Официальная"
+  },
+  "official_lib": {
+    "message": "Официальная библиотека"
+  },
+  "exit_preview": {
+    "message": "Выйти из предпросмотра"
+  },
+  "preview": {
+    "message": "Предварительный просмотр"
+  },
+  "searching": {
+    "message": "Поиск"
+  },
+  "not_found": {
+    "message": "Не обнаружено"
+  },
+  "request_inclusion": {
+    "message": "Запрос на добавление"
+  },
+  "request_submitted_successfully": {
+    "message": "Запрос успешно отправлен"
+  },
+  "thats_all": {
+    "message": "На этом всё"
+  },
+  "it_is_empty": {
+    "message": "Здесь пусто"
+  },
+  "text": {
+    "message": "Текст"
+  },
+  "upload": {
+    "message": "Загрузить"
+  },
+  "icon_text": {
+    "message": "Текст значка"
+  },
+  "required": {
+    "message": "Обязательно"
+  },
+  "edit_icon": {
+    "message": "Редактировать иконку"
+  },
+  "group": {
+    "message": "Группа"
+  },
+  "loading": {
+    "message": "Загрузка"
+  },
+  "replace": {
+    "message": "Заменить"
+  },
+  "change_interval": {
+    "message": "Изменить интервал"
+  },
+  "second_unit": {
+    "message": "сек"
+  },
+  "minute_unit": {
+    "message": "минут"
+  },
+  "hour_unit": {
+    "message": "час"
+  },
+  "category": {
+    "message": "Категория"
+  },
+  "unknown": {
+    "message": "Неизвестно"
+  },
+  "never": {
+    "message": "Никогда"
+  },
+  "24_hour_format": {
+    "message": "24-часовой формат"
+  },
+  "scroll_or_click": {
+    "message": "Прокрутите или нажмите"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "Выберите город, чтобы показывать здесь погоду"
+  },
+  "city": {
+    "message": "Город"
+  },
+  "not_selected": {
+    "message": "Не выбрано"
+  },
+  "choose_city": {
+    "message": "Выбрать город"
+  },
+  "temperature_unit": {
+    "message": "Единица измерения температуры"
+  },
+  "celsius": {
+    "message": "Цельсий"
+  },
+  "fahrenheit": {
+    "message": "Фаренгейт"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "Добро пожаловать в новую вкладку MONKNOW"
+  },
+  "set_nickname_first": {
+    "message": "Сначала укажите имя пользователя"
+  },
+  "skip": {
+    "message": "Пропустить"
+  },
+  "prev_step": {
+    "message": "Назад"
+  },
+  "next_step": {
+    "message": "Далее"
+  },
+  "allow_access": {
+    "message": "Разрешить доступ"
+  },
+  "next_one": {
+    "message": "Далее"
+  },
+  "next_wallpaper": {
+    "message": "Следующие обои"
+  },
+  "download": {
+    "message": "Скачать"
+  },
+  "download_wallpaper": {
+    "message": "Скачать обои"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "Уже есть аккаунт? Войдите сейчас"
+  },
+  "sign_in_now": {
+    "message": "Войти сейчас"
+  },
+  "skip_setup_and_enter": {
+    "message": "Пропустить настройку и перейти напрямую"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "Перейти напрямую без регистрации"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "Перейти напрямую без входа"
+  },
+  "sign_up_again": {
+    "message": "Неверный адрес электронной почты? Зарегистрируйтесь снова"
+  },
+  "stay_logged_out": {
+    "message": "Продолжить без входа"
+  },
+  "please_complete_form": {
+    "message": "Заполните все обязательные поля."
+  },
+  "welcome_back": {
+    "message": "С возвращением"
+  },
+  "sign_in": {
+    "message": "Войти"
+  },
+  "email": {
+    "message": "Электронная почта"
+  },
+  "password": {
+    "message": "Пароль"
+  },
+  "forgot_password": {
+    "message": "Забыли пароль?"
+  },
+  "no_account_sign_up_now": {
+    "message": "Нет аккаунта? Зарегистрируйтесь сейчас"
+  },
+  "email_not_found": {
+    "message": "Аккаунт с таким адресом электронной почты не найден."
+  },
+  "email_format_invalid": {
+    "message": "Неверный формат электронной почты."
+  },
+  "captcha_expired": {
+    "message": "Срок действия кода проверки истёк."
+  },
+  "captcha_invalid": {
+    "message": "Неверный код проверки."
+  },
+  "email_or_password_invalid": {
+    "message": "Неверный адрес электронной почты или пароль."
+  },
+  "visitor_backup_first_login_description": {
+    "message": "При первом входе в аккаунт ваши текущие гостевые данные будут сохранены в этом аккаунте."
+  },
+  "visitor_backup_required_for_login": {
+    "message": "Остановить вход, если нельзя сохранить мои текущие гостевые данные"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "Чтобы заранее сохранить группы сайтов, экспортируйте их в закладки в разделе «Настройки → Общее → Значок», а после входа импортируйте."
+  },
+  "visitor_backup_login_stopped": {
+    "message": "В этот аккаунт уже выполнялся вход, поэтому сохранить в нём текущие гостевые данные нельзя. Вход остановлен."
+  },
+  "user_full_backup_in_progress": {
+    "message": "Для этой учётной записи выполняется резервное копирование данных."
+  },
+  "email_already_registered": {
+    "message": "Этот адрес электронной почты уже зарегистрирован."
+  },
+  "reset_password": {
+    "message": "Сбросить пароль"
+  },
+  "create_account_to_sync_data": {
+    "message": "Создайте аккаунт для синхронизации данных"
+  },
+  "password_reset_email_sent": {
+    "message": "Мы отправили письмо для сброса пароля на адрес $email$. Откройте входящие, чтобы сбросить пароль.",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "Зарегистрироваться"
+  },
+  "captcha": {
+    "message": "Проверочный код с изображения"
+  },
+  "visitor_slogan_1": {
+    "message": "Войдите, чтобы синхронизировать устройства, "
+  },
+  "visitor_slogan_2": {
+    "message": "и продолжить на другом устройстве с того места, где вы остановились."
+  },
+  "change_nickname": {
+    "message": "Изменить имя пользователя"
+  },
+  "change_profile_picture": {
+    "message": "Изменить фото профиля"
+  },
+  "change_password": {
+    "message": "Изменить пароль"
+  },
+  "sign_out": {
+    "message": "Выйти"
+  },
+  "new_nickname": {
+    "message": "Новое имя пользователя"
+  },
+  "nickname": {
+    "message": "Имя пользователя"
+  },
+  "inconsistent": {
+    "message": "Не совпадает"
+  },
+  "old_password": {
+    "message": "Текущий пароль"
+  },
+  "new_password": {
+    "message": "Новый пароль"
+  },
+  "confirm_new_password": {
+    "message": "Подтвердите новый пароль"
+  },
+  "old_password_incorrect": {
+    "message": "Текущий пароль неверен."
+  },
+  "network_error": {
+    "message": "Сетевая ошибка"
+  },
+  "server_error": {
+    "message": "Ошибка сервера"
+  },
+  "app_error": {
+    "message": "Ошибка приложения"
+  },
+  "user_state_not_ready": {
+    "message": "Состояние пользователя ещё не готово"
+  },
+  "unknown_error": {
+    "message": "Неизвестная ошибка"
+  },
+  "user_changed": {
+    "message": "Данные пользователя изменены"
+  },
+  "success": {
+    "message": "Успех"
+  },
+  "failed": {
+    "message": "Ошибка"
+  },
+  "info": {
+    "message": "Информация"
+  },
+  "warning": {
+    "message": "Предупреждение"
+  },
+  "image_size_can_not_exceed": {
+    "message": "Размер изображения не должен превышать $size_limit$.",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "Импорт выполнен успешно"
+  },
+  "import_from_bookmarks": {
+    "message": "Импорт из закладок"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "Выбрано слишком много закладок. Импортируйте их партиями через Настройки → Общее → Импорт из закладок."
+  },
+  "select_bookmarks_to_import": {
+    "message": "Выберите закладки, которые вы хотите импортировать"
+  },
+  "need_bookmarks_permission": {
+    "message": "Разрешите доступ к закладкам, чтобы импортировать их."
+  },
+  "all_bookmarks": {
+    "message": "Все закладки"
+  },
+  "target_group": {
+    "message": "Группа назначения"
+  },
+  "not_recognized": {
+    "message": "Не распознано"
+  },
+  "file_url_not_supported": {
+    "message": "Открытие локальных файлов пока не поддерживается"
+  },
+  "not_supported_in_this_browser": {
+    "message": "Не поддерживается в этом браузере"
+  },
+  "todo": {
+    "message": "Задачи"
+  },
+  "add_task": {
+    "message": "Добавить задачу"
+  },
+  "delete_all_completed_tasks": {
+    "message": "Удалить все выполненные задачи"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "Вы уверены, что хотите удалить все выполненные задачи?"
+  },
+  "any_plans": {
+    "message": "Есть планы?"
+  },
+  "any_important_plans": {
+    "message": "Есть важные планы?"
+  },
+  "scroll_to_switch_groups": {
+    "message": "Прокрутите, чтобы переключить группу"
+  },
+  "remember_last_opened_group": {
+    "message": "Запомнить последнюю открытую группу"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "Торнадо"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "Тропический шторм"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "Ураган"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "Сильные грозы"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "Грозы"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "Дождь со снегом"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "Дождь и мокрый снег"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "Снег и мокрый снег"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "Морось с обледенением"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "Морось"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "Ледяной дождь"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "Ливень"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "Дождь"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "Снежные заряды"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "Легкий снегопад"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "Позёмка"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "Снег"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "Град"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "Мокрый снег"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "Пыль"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "Туман"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "Дымка"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "Дымка"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "Шквалистый ветер"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "Ветрено"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "Холодно"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "Облачно"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "В основном облачно"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "В основном облачно"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "Переменная облачность"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "Переменная облачность"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "Ясно"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "Солнечно"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "Ясно"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "Ясно"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "Дождь с градом"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "Жарко"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "Изолированные грозы"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "Местами грозы"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "Местами дожди"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "Сильный дождь"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "Местами снег"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "Сильный снегопад"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "Снежная буря"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "Недоступно"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "Местами дожди"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "Местами снег"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "Местами грозы"
+  },
+  "membership_benefit_remove_ad_rebate": {
+    "message": "Убрать отвлекающий контент"
+  },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "Не нужно ни видеть, ни обходить"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "С подпиской реклама и коммерческий промоконтент в новой вкладке будут удаляться автоматически — останется только выбранный вами контент. Ваша поддержка также помогает нам постепенно снижать зависимость от доходов от коммерческих партнёрств, чтобы продукт лучше отвечал вашим потребностям."
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "Без расширения, но с любимыми сайтами"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "На телефоне, планшете или компьютере войдите в MONKNOW Web, чтобы просматривать синхронизированные группы и значки и открывать сайты напрямую."
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "Открыть MONKNOW Web"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "Больше, чем просто картинка"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "Даже в фоне могут скрываться забавные идеи. Подвигайте мышью, смените палитру или снова откройте вкладку и откройте для себя новые детали пейзажа. Мы будем постепенно добавлять новые творческие обои. Расскажите нам по электронной почте, какие пейзажи вам хотелось бы видеть."
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "Любимые обои — по очереди"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "Добавьте любимые изображения в библиотеку локальных обоев. Участники могут сохранить до $limit$ обоев, выбрать одни для показа или задать интервал автоматической смены.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "Настроить размытие обоев вручную"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "Чётче или мягче — решать вам"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "Настройте размытие обоев с изображениями и творческих обоев по своему вкусу: сохраните детали пейзажа или сделайте фон мягче. Та же настройка действует, когда размытие включено на странице ожидания."
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "Настройка ширины компактной панели"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "Чуть шире — в самый раз"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "Не хватает места для последних букв в названиях групп? Немного расширьте компактную панель, чтобы дать тексту больше места."
+  },
+  "hide_icon_label": { "message": "Скрыть названия значков" },
+  "membership_benefit_builtin_icon": {
+    "message": "Встроенные значки без водяных знаков"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "Больше вариантов для групп и значков"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "Все встроенные значки можно отображать без водяных знаков."
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "Скрыть названия значков в режиме «Простой»"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "Знакомые значки узнаются с первого взгляда"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "Скройте названия под значками и освободите занимаемое ими место, чтобы расположить значки компактнее."
+  },
+  "membership_benefit_hide_search": { "message": "Скрыть строку поиска" },
+  "membership_benefit_hide_search_subtitle": {
+    "message": "Меньше — тоже хорошо"
+  },
+  "membership_benefit_hide_search_description": {
+    "message": "Оставьте только любимые сайты и обои."
+  },
+  "membership_benefit_custom_search": {
+    "message": "Пользовательские поисковые системы"
+  },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "Или ищите по-своему"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "Добавляйте часто используемые поисковые системы и переключайтесь между ними в любой момент."
+  },
+  "show_search_box": { "message": "Показать строку поиска" },
+  "membership_benefit_philosophy": {
+    "message": "Инструменты не должны создавать лишнюю нагрузку. Мы хотим, чтобы каждая новая вкладка начиналась спокойно."
+  },
+  "hide_search_box": { "message": "Скрыть строку поиска" },
+  "builtin_icon": {
+    "message": "Встроенные значки"
+  },
+  "builtin_icon_more": {
+    "message": "Ещё"
+  },
+  "builtin_icon_field": {
+    "message": "Значок"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "Без подписки премиум-значки отображаются с водяным знаком MK+."
+  },
+  "builtin_icon_free": {
+    "message": "Бесплатно"
+  },
+  "select_builtin_icon": {
+    "message": "Выбрать значок"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "Работа и учёба"
+  },
+  "builtin_icon_category_tools": {
+    "message": "Инструменты"
+  },
+  "builtin_icon_category_development": {
+    "message": "Разработка"
+  },
+  "builtin_icon_category_finance": {
+    "message": "Финансы"
+  },
+  "builtin_icon_category_life": {
+    "message": "Повседневная жизнь"
+  },
+  "builtin_icon_category_media": {
+    "message": "Развлечения и творчество"
+  },
+  "find_website_image": { "message": "Найти изображения на сайте" },
+  "find_website_image_hint": { "message": "Или найти на сайте" },
+  "website_image": { "message": "Изображения сайта" },
+  "need_website_image_permission": {
+    "message": "Разрешите доступ ко всем сайтам, чтобы найти изображения."
+  },
+  "website_image_not_found": {
+    "message": "На сайте не найдено подходящих изображений"
+  },
+  "local_wallpaper_library": {
+    "message": "Библиотека локальных обоев"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "Основной слот"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "Слот по умолчанию содержит изображение, которое показывается, когда у вас нет активной подписки или выбранные обои недоступны. Изображение можно заменить в любое время, но слот всегда остаётся первым: его нельзя переместить или удалить."
+  },
+  "local_wallpaper_move_forward": {
+    "message": "Сдвинуть вперёд"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "Сдвинуть назад"
+  },
+  "local_wallpaper_apply": {
+    "message": "Сделать текущими обоями"
+  },
+  "local_wallpaper_usage": {
+    "message": "Использовано: $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "Правила загрузки"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "Изображения обоев загружаются в облачное хранилище. Не загружайте порнографические, откровенно сексуальные, насильственно-экстремистские материалы, контент, нарушающий чужие права, и другие незаконные или запрещённые материалы. Доступ к изображениям, нарушающим законодательство или правила сервиса хранения, может быть ограничен, и они перестанут загружаться. Сохраняйте исходные файлы."
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "Эти обои будут удалены из библиотеки на всех устройствах. Продолжить?"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "Интервал общий с официальной библиотекой. Слайд-шоу локальных обоев доступно с Plus."
+  },
+  "local_wallpaper_plus_description": {
+    "message": "Участники могут сохранять до $limit$ локальных обоев и выбирать интервал их автоматической смены.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "Заменить изображение" },
+  "update_promotion_title": {
+    "message": "Что нового"
+  },
+  "update_promotion_changelog_link": {
+    "message": "Посмотреть журнал изменений этой версии"
+  },
+  "wallpaper_flight": { "message": "Полёт" },
+  "wallpaper_flight_variant_islands": { "message": "Острова" },
+  "wallpaper_flight_variant_planets": { "message": "Планеты" },
+  "wallpaper_glide": {
+    "message": "Скольжение"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "По снегу"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "По песку"
+  },
+  "search_suggestions": {
+    "message": "Поисковые подсказки"
+  },
+  "search_suggestions_setting_description": {
+    "message": "По мере ввода расширение показывает поисковые подсказки от выбранного сервиса. Их доступность зависит от вашего сетевого подключения и работы сервиса."
+  },
+  "not_used": {
+    "message": "Не использовать"
+  },
+  "search_suggestions_guide_description": {
+    "message": "Вы можете выбрать поставщика поисковых подсказок. При вводе запроса расширение отправляет его напрямую этому поставщику и показывает полученные подсказки."
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "Включить и открыть настройки"
+  },
+  "search_suggestions_permission_description": {
+    "message": "Разрешите расширению доступ к $domain$, чтобы получать поисковые подсказки от этого сервиса.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "Пока не использовать"
+  },
+  "search_history": {
+    "message": "История поиска"
+  },
+  "search_history_setting_description": {
+    "message": "Сохраняйте 5 последних поисковых запросов только на этом устройстве."
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "Искали раньше? Не придётся вспоминать запрос"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "Сохраняйте 5 последних запросов и повторяйте поиск одним нажатием. История хранится только на этом устройстве."
+  },
+  "changelog_version_info": {
+    "message": "Информация о версии"
+  },
+  "changelog_current_version": {
+    "message": "Текущая версия ($version$)",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "Непрочитанные обновления"
+  },
+  "changelog_full_log": {
+    "message": "Полная история изменений"
+  },
+  "changelog_unread": {
+    "message": "Непрочитанные"
+  },
+  "changelog_no_unread": {
+    "message": "Нет непрочитанных обновлений"
+  },
+  "changelog_view_all": {
+    "message": "Все обновления"
+  },
+  "changelog_add_icon": {
+    "message": "Добавить значок истории изменений"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "Значок истории изменений будет добавлен в группу «$group_name$», чтобы вы могли просматривать обновления в любое время. Включите «$badge_setting$» в разделе $settings_path$, чтобы отображать количество непрочитанных обновлений на значке.",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "Отметить всё как прочитанное"
+  },
+  "daily_picks": {
+    "message": "DailyPicks"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "Информация об обоях"
+  },
+  "daily_picks_open_original_image": {
+    "message": "Открыть оригинал изображения"
+  },
+  "daily_picks_open_source": {
+    "message": "Подробнее об этих обоях"
+  },
+  "daily_picks_preferred_region": {
+    "message": "Предпочитаемый регион"
+  },
+  "daily_picks_source_with_region": {
+    "message": "Источник: $source$ ($region$)",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "Дата публикации: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "Источник: $source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,1651 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "Where to use: $path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "Built-in graphics, more choices for groups and icons"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "Choose graphics that better suit your groups, and give icons another option when you cannot find a suitable image. Members can display all built-in graphics without watermarks."
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "Search suggestions, from the provider you choose"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "Choose Google, Bing or Baidu for search suggestions and switch providers in settings. If you find suggestions distracting, you can turn them off at any time."
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "A little more room for your narrow menu"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "Like the compact narrow menu, but group names keep getting cut off by just a few letters? The new “Extra width” setting lets you widen it a little to give text more room."
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "A more consistent search box"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "Fixed incorrect search suggestion text colors with creative wallpaper themes, and an unexpected black border when the search box is focused with the default theme."
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "New DailyPicks creative wallpaper"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "DailyPicks has its own image source and updates daily. To turn it on, choose DailyPicks under Settings → Theme & wallpaper → Creative wallpapers. If an image catches your eye, open the new tab’s context menu and choose “Wallpaper information” to learn where it came from, or “Open original image” to view the high-resolution image in a new tab."
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "Smoother wallpaper transitions"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "When you change image wallpapers, the current image stays in view until the new one loads, then smoothly fades into the new image."
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "See the payment button after choosing a payment method for a membership"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "If the “Proceed to payment” button is out of view, clicking a payment method automatically scrolls the dialog to the button."
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "Maximum icon size in fixed-column layouts is now available to everyone"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "Choose how many icons fit in a row and how large they can get, so your layout looks the way you want at different window widths."
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "More responsive group switching"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "In supported browsers, it’s easier to move to the next group when you swipe several times in a row."
+  },
+  "update_promotion_changelog_title": {
+    "message": "Catch up on updates whenever you like"
+  },
+  "update_promotion_changelog_description": {
+    "message": "New feature announcements no longer pop up automatically. View them anytime under Version information in Settings, or add the changelog icon to a group you use often and enable badges to see how many updates are unread."
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "Improved dragging in layouts with a fixed column count"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "For a simple ordered layout, other icons automatically fill the gaps as you drag. For a custom arrangement, leave spaces and place icons in the rows and columns you choose. Added drop position hints and fixed page jumping during dragging. Try it by selecting “Fixed column count” in the icon layout settings."
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "Appearance preview and guides"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "See your homepage as you adjust it. Guides mark sizes and spacing, with value explanations that show how each setting affects the layout."
+  },
+  "update_promotion_search_history_title": {
+    "message": "Search history"
+  },
+  "update_promotion_search_history_description": {
+    "message": "Keep your 5 most recent searches and click to search again. Stored only on your device. Enable it under Settings → Search."
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "Hide icon names"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "Hide icon names in simple mode to free up space used by text. Enable it under Settings → Appearance → Icon appearance → Style."
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "Maximum icon size"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "Set a maximum icon size for layouts with a fixed column count to keep icons at your preferred size, even on wide screens."
+  },
+  "adjust_preview_size_limit": {
+    "message": "Maximum size: $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "Limit reached"
+  },
+  "icon_max_size": {
+    "message": "Maximum size"
+  },
+  "adjust_preview_shared_width": {
+    "message": "Relative to the available area · Affects the search box and icon layout"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "Relative to the area available to the search box"
+  },
+  "adjust_preview_standard_size": {
+    "message": "Based on the standard size of $size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "Based on 1/$columns$ of the display width, capped by the maximum size",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "Based on the current icon height"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "“Size” is currently $size$%, leaving $remaining$% of the horizontal space",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "Based on the remaining horizontal space divided evenly between columns"
+  },
+  "wallpaper_compression_title": {
+    "message": "Image exceeds size limit"
+  },
+  "wallpaper_compression_description": {
+    "message": "To keep wallpapers loading smoothly, we limit image size to 2.5 MB. You can compress the image yourself and upload it again, or let us compress it automatically. Automatic compression may reduce image quality or resolution. Transparent areas will turn white."
+  },
+  "wallpaper_compression_confirm": {
+    "message": "Compress automatically"
+  },
+  "export_to_bookmarks": {
+    "message": "Export to bookmarks"
+  },
+  "bookmarks_export_description": {
+    "message": "Export website icons from all groups to browser bookmarks, preserving groups, names, URLs, and order. Icon appearance data is not included."
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "We recommend creating an account and signing in to sync website groups and settings across devices. After you create a new account and sign in, the website groups and settings on this device will be fully backed up to the cloud."
+  },
+  "bookmarks_export_folder_name": {
+    "message": "Folder name"
+  },
+  "bookmarks_export_name_required": {
+    "message": "Enter a folder name."
+  },
+  "bookmarks_export_permission_required": {
+    "message": "Allow access to browser bookmarks to export."
+  },
+  "bookmarks_export_create_failed": {
+    "message": "Unable to create the export folder. Check bookmark permissions and try again."
+  },
+  "bookmarks_export_completed": {
+    "message": "Export completed"
+  },
+  "bookmarks_export_partial": {
+    "message": "Export partially completed"
+  },
+  "bookmarks_export_total": {
+    "message": "Found"
+  },
+  "bookmarks_export_added": {
+    "message": "Added"
+  },
+  "bookmarks_export_filtered": {
+    "message": "Skipped"
+  },
+  "bookmarks_export_failed": {
+    "message": "Failed"
+  },
+  "bookmarks_export_location": {
+    "message": "Created “$folder$” at the start of the bookmarks bar.",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "Exported content does not include icon appearance data. Extension feature shortcuts are not exported."
+  },
+  "bookmarks_export_view": {
+    "message": "View bookmarks"
+  },
+  "bookmarks_export_download": {
+    "message": "Download bookmarks file"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "Press $shortcut$ to open the bookmark manager and find the exported folder in the bookmarks toolbar.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "Items not added"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "No items were left out"
+  },
+  "bookmarks_export_reason": {
+    "message": "Reason"
+  },
+  "bookmarks_export_internal": {
+    "message": "Extension feature shortcut"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "Group folder creation failed; item not added"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "Failed to add"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "Unable to create group folder “$group$”.",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "Unable to open the bookmark manager. Use the browser menu to view bookmarks."
+  },
+  "bookmarks_export_done": {
+    "message": "Done"
+  },
+  "bookmarks_export_submit": {
+    "message": "Export"
+  },
+  "wallpaper_blur": { "message": "Wallpaper blur" },
+  "standby_page_blur": { "message": "Standby page blur" },
+  "manually_adjust_blur_amount": { "message": "Manually adjust blur amount" },
+  "wallpaper_blur_percentage": { "message": "Blur amount" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "When off, pre-generated blurred images offer better performance. When on, you can adjust the blur amount in real time for a more natural softening effect, though this may increase rendering costs."
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "When off, the default blur amount is used. When on, you can adjust the blur amount in real time. Real-time blur on animated wallpapers may increase rendering costs."
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "A month of membership costs about a bus ride,\na year about a weekday lunch.\nEnjoy your favorite scenery every day."
+  },
+  "feature_promotion_got_it": { "message": "Got it" },
+  "extension_name": {
+    "message": "MONKNOW New Tab - Personal Dashboard"
+  },
+  "extension_desc": {
+    "message": "The new tab page you've been dreaming of, with grouped website links, real-time cloud sync, and a dark theme."
+  },
+  "wallpaper_tag_animated": { "message": "Animated" },
+  "wallpaper_tag_random": { "message": "Randomized" },
+  "wallpaper_tag_daily_update": { "message": "Updated daily" },
+  "wallpaper_tag_independent_source": { "message": "Separate image source" },
+  "creative_wallpaper": { "message": "Creative wallpapers" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · A preview of member benefits",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "Close membership benefits notice"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "You are trying creative wallpapers without a membership, so this notice appears on your homepage.\nTo hide it, go to Settings → Theme & wallpaper → Wallpaper, and choose the official library, a local wallpaper, or a solid color. This notice also disappears when you become a member."
+  },
+  "explore_membership_benefits": {
+    "message": "Explore member benefits"
+  },
+  "creative_wallpaper_trial_description": {
+    "message": "You can try creative wallpapers before joining. A link to explore member benefits will appear on the home page while a creative wallpaper is in use."
+  },
+  "page_colors_follow_wallpaper": { "message": "Page colors follow wallpaper" },
+  "icon_colors_follow_wallpaper": { "message": "Icon colors follow wallpaper" },
+  "wallpaper_koi_pond": { "message": "Koi pond" },
+  "wallpaper_tides": { "message": "Tides" },
+  "wallpaper_tides_palette_blue": { "message": "Sky blue" },
+  "wallpaper_tides_palette_lagoon": { "message": "Lagoon" },
+  "wallpaper_tides_palette_dusk": { "message": "Dusk" },
+  "wallpaper_clouds": { "message": "Clouds" },
+  "wallpaper_paper_landscape": { "message": "Mountains on paper" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "Ink wash" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "Jade green" },
+  "wallpaper_paper_landscape_palette_smoky_purple": {
+    "message": "Smoky purple"
+  },
+  "palette": { "message": "Palette" },
+  "wallpaper_koi_pond_palette_jade": { "message": "Jade" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "Clear sky" },
+  "wallpaper_clouds_palette_sunset": { "message": "Sunset" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "Moon white" },
+  "wallpaper_koi_pond_palette_amber": { "message": "Amber" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "Rouge" },
+  "search": {
+    "message": "Search"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "membership": { "message": "Membership" },
+  "monknow_web": { "message": "MONKNOW Web" },
+  "current_status": { "message": "Current status" },
+  "refresh": { "message": "Refresh" },
+  "basic_features_ready": { "message": "Basic features are available" },
+  "choose_membership_plan_description": {
+    "message": "Choose a membership plan below."
+  },
+  "choose_membership_plan": { "message": "Choose a membership plan" },
+  "membership_payment_plan_unavailable": {
+    "message": "No membership plans are currently available."
+  },
+  "membership_plan_monthly": { "message": "Monthly membership" },
+  "membership_plan_yearly": { "message": "Yearly membership" },
+  "membership_billing_cycle_monthly": { "message": "monthly" },
+  "membership_billing_cycle_yearly": { "message": "yearly" },
+  "payment_method": { "message": "Payment method" },
+  "membership_payment_provider_alipay": { "message": "Alipay" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": {
+    "message": "International payments"
+  },
+  "payment_redirect_to_provider": {
+    "message": "You'll be redirected to $provider$ to complete payment.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "payment_auto_renewal_description": {
+    "message": "Your membership auto-renews $billing_cycle$. You can turn this off anytime in Membership.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "Your membership will not renew automatically when it expires."
+  },
+  "proceed_to_payment": { "message": "Proceed to payment" },
+  "membership_payment_confirmation_title": { "message": "Confirm payment" },
+  "membership_payment_confirmation_description": {
+    "message": "A payment page has opened. Complete payment there, then return here to confirm."
+  },
+  "membership_payment_completed": { "message": "I've completed payment" },
+  "membership_payment_not_now": { "message": "Not now" },
+  "membership_payment_order_unavailable": {
+    "message": "This membership plan is unavailable."
+  },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "Auto-renewal is already enabled, so manual renewal isn't needed."
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "Auto-renewal can't be enabled while your current membership is active."
+  },
+  "membership_active": { "message": "Membership active" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "Auto-renewal via $provider$.",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "Renewal cycle: $billing_cycle$.",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "Renewal amount: $renewal_amount$.",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "Next renewal: $next_renewal_at$.",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "Your membership is active until $expires_at$. Choose a membership plan to renew.",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "Your membership is active until $expires_at$. Auto-renewal is off and will not resume after the current term ends.",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "membership_auto_renewal_management": {
+    "message": "Auto-renewal management"
+  },
+  "membership_auto_renewal_management_description": {
+    "message": "To stop future automatic charges, cancel auto-renewal here."
+  },
+  "cancel_auto_renewal": { "message": "Cancel auto-renewal" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "After cancellation, your current membership remains active until it expires. It will not renew automatically, and auto-renewal cannot be restored immediately. To continue using your membership, purchase a new plan after it expires."
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "Your membership status has changed, so auto-renewal can't be canceled right now. Refresh and try again."
+  },
+  "membership_benefits_register_description": {
+    "message": "After creating an account, you can choose a plan to activate your membership."
+  },
+  "membership_benefits_join_description": {
+    "message": "Activate your membership to enjoy the benefits above."
+  },
+  "membership_register_now": { "message": "Sign up now" },
+  "membership_register_title": {
+    "message": "To protect your membership benefits, create an account before activating membership"
+  },
+  "membership_register_sync_description": {
+    "message": "Sign up with just an email address. After signing up and signing in, your current websites and settings sync to the cloud, so you can keep using them on another device without setting everything up again."
+  },
+  "membership_join_now": { "message": "Join now" },
+  "membership_status": { "message": "Membership status" },
+  "membership_benefits": { "message": "Membership benefits" },
+  "membership_duration_records": { "message": "Membership history" },
+  "membership_duration_record_created_at": { "message": "Created on" },
+  "membership_duration_record_expires_at": { "message": "Expires on" },
+  "membership_duration_record_source": { "message": "Source" },
+  "membership_duration_record_order_id": { "message": "Order ID" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$-day extension",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": {
+    "message": "Manual purchase"
+  },
+  "membership_duration_record_source_autoRenewal": {
+    "message": "Auto-renewal"
+  },
+  "membership_duration_records_empty": {
+    "message": "No membership history yet."
+  },
+  "general": {
+    "message": "General"
+  },
+  "theme_and_wallpaper": {
+    "message": "Theme & wallpaper"
+  },
+  "appearance": {
+    "message": "Appearance"
+  },
+  "about_and_feedback": {
+    "message": "About & feedback"
+  },
+  "feedback_and_rating": {
+    "message": "Feedback & rating"
+  },
+  "feedback": {
+    "message": "Feedback"
+  },
+  "feedback_url": {
+    "message": "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASCXo9JUNVhRNEdDNVE0RVc5QjJBMk5RUVQyRzZNNi4u"
+  },
+  "uninstall_reason_feedback_url": {
+    "message": "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAASCXo9JUNlNBQlU2NEFEMEkyMFdXUFdFUDc5TjFIMi4u"
+  },
+  "rate_five_stars": {
+    "message": "Rate 5 stars"
+  },
+  "about": {
+    "message": "About"
+  },
+  "about_us": {
+    "message": "About us"
+  },
+  "homepage": {
+    "message": "Homepage"
+  },
+  "changelog": {
+    "message": "Changelog"
+  },
+  "privacy_policy": {
+    "message": "Privacy policy"
+  },
+  "terms_of_use": {
+    "message": "Terms of use"
+  },
+  "contact": {
+    "message": "Contact"
+  },
+  "open_target": {
+    "message": "Open target"
+  },
+  "current_tab": {
+    "message": "Current tab"
+  },
+  "new_tab": {
+    "message": "New tab"
+  },
+  "background_tab": {
+    "message": "Background tab"
+  },
+  "open": {
+    "message": "Open"
+  },
+  "open_all": {
+    "message": "Open all"
+  },
+  "open_in_new_tab": {
+    "message": "Open in new tab"
+  },
+  "open_in_background_tab": {
+    "message": "Open in background tab"
+  },
+  "open_in_incognito_window": {
+    "message": "Open in incognito window"
+  },
+  "search_results": {
+    "message": "Search results"
+  },
+  "search_engine": {
+    "message": "Search engine"
+  },
+  "logo": { "message": "Logo" },
+  "search_box_appearance": { "message": "Search box appearance" },
+  "icon_appearance": { "message": "Icon appearance" },
+  "search_engine_order": { "message": "Search engine order" },
+  "official_search_engine": { "message": "Official search engines" },
+  "custom_search_engine": { "message": "Custom search engines" },
+  "add_search_engine": { "message": "Add search engine" },
+  "edit_search_engine": { "message": "Edit search engine" },
+  "format_invalid": { "message": "Invalid format" },
+  "custom_search_engine_url_hint": {
+    "message": "Use %s as the search keyword, for example: https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "View full instructions" },
+  "no_search_engine": { "message": "No search engines" },
+  "no_custom_search_engine": { "message": "No custom search engines" },
+  "included_in_order": { "message": "In order" },
+  "action": { "message": "Action" },
+  "move_up": { "message": "Move up" },
+  "move_down": { "message": "Move down" },
+  "theme": {
+    "message": "Theme"
+  },
+  "sidebar": {
+    "message": "Sidebar"
+  },
+  "wallpaper": {
+    "message": "Wallpaper"
+  },
+  "light_theme": {
+    "message": "Light"
+  },
+  "dark_theme": {
+    "message": "Dark"
+  },
+  "follow_the_system": {
+    "message": "Follow the system"
+  },
+  "left_side": {
+    "message": "Left side"
+  },
+  "right_side": {
+    "message": "Right side"
+  },
+  "auto_hide": {
+    "message": "Auto-hide"
+  },
+  "narrow_menu": {
+    "message": "Narrow menu"
+  },
+  "sidebar_extra_width": {
+    "message": "Extra width"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% keeps the original width; 100% matches the wide menu. When auto-hide is off, the menu narrows automatically when window space is limited."
+  },
+  "local": {
+    "message": "Local"
+  },
+  "solid_color": {
+    "message": "Solid color"
+  },
+  "standby_page": {
+    "message": "Standby page"
+  },
+  "enable_standby_page": {
+    "message": "Enable standby page"
+  },
+  "show_on_new_tabs": {
+    "message": "Show on new tabs"
+  },
+  "show_after_inactivity": {
+    "message": "Show after inactivity"
+  },
+  "standby_page_clock": {
+    "message": "Standby page clock"
+  },
+  "enable_clock": {
+    "message": "Enable clock"
+  },
+  "standby_page_weather": {
+    "message": "Standby page weather"
+  },
+  "enable_weather": {
+    "message": "Enable weather"
+  },
+  "main_view": {
+    "message": "Main view"
+  },
+  "display_width": {
+    "message": "Display width"
+  },
+  "icon": {
+    "message": "Icon"
+  },
+  "style": { "message": "Style" },
+  "layout": { "message": "Layout" },
+  "arrangement": { "message": "Arrangement" },
+  "auto_fit_columns": { "message": "Automatic column count" },
+  "fixed_columns": { "message": "Fixed column count" },
+  "column_count": { "message": "Column count" },
+  "show_notification_badge": {
+    "message": "Show notification badge"
+  },
+  "show_add_button": {
+    "message": "Show add button"
+  },
+  "row_gap": {
+    "message": "Row gap"
+  },
+  "column_gap": {
+    "message": "Column gap"
+  },
+  "width": {
+    "message": "Width"
+  },
+  "height": {
+    "message": "Height"
+  },
+  "border_radius": {
+    "message": "Border radius"
+  },
+  "opacity": {
+    "message": "Opacity"
+  },
+  "shadow": {
+    "message": "Shadow"
+  },
+  "size": {
+    "message": "Size"
+  },
+  "simple": {
+    "message": "Simple"
+  },
+  "detailed": {
+    "message": "Detailed"
+  },
+  "preset_layout_0": {
+    "message": "Classic"
+  },
+  "preset_layout_1": {
+    "message": "Classic (compact)"
+  },
+  "preset_layout_2": {
+    "message": "Simple"
+  },
+  "preset_layout_3": {
+    "message": "Simple (compact)"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "added_successfully": {
+    "message": "Added successfully"
+  },
+  "all": {
+    "message": "All"
+  },
+  "important": {
+    "message": "Important"
+  },
+  "incomplete": {
+    "message": "Incomplete"
+  },
+  "completed": {
+    "message": "Completed"
+  },
+  "icon_category_popular": {
+    "message": "Popular"
+  },
+  "icon_category_shopping": {
+    "message": "Shopping"
+  },
+  "icon_category_social": {
+    "message": "Social"
+  },
+  "icon_category_entertainment": {
+    "message": "Entertainment"
+  },
+  "icon_category_news_and_reading": {
+    "message": "News & reading"
+  },
+  "icon_category_productivity": {
+    "message": "Productivity"
+  },
+  "icon_category_internal_apps": {
+    "message": "Internal apps"
+  },
+  "icon_category_graphics": {
+    "message": "Graphic"
+  },
+  "icon_category_lifestyle": {
+    "message": "Lifestyle"
+  },
+  "icon_category_travel": {
+    "message": "Travel"
+  },
+  "icon_category_technology_and_education": {
+    "message": "Technology & education"
+  },
+  "icon_category_finance": {
+    "message": "Finance"
+  },
+  "wallpaper_category_nature": {
+    "message": "Nature"
+  },
+  "wallpaper_category_people": {
+    "message": "People"
+  },
+  "wallpaper_category_animals": {
+    "message": "Animals"
+  },
+  "wallpaper_category_architecture": {
+    "message": "Architecture"
+  },
+  "wallpaper_category_anime": {
+    "message": "Anime"
+  },
+  "add_manually": {
+    "message": "Add manually"
+  },
+  "add_icon": {
+    "message": "Add icon"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "multi_select_delete": { "message": "Select multiple to delete" },
+  "selected_icon_count": {
+    "message": "$count$ icons selected",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "Delete $count$ selected icons?",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "Are you sure you want to delete?"
+  },
+  "hide": {
+    "message": "Hide"
+  },
+  "add_group": {
+    "message": "Add group"
+  },
+  "edit_group": {
+    "message": "Edit group"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "modify": {
+    "message": "Modify"
+  },
+  "modified_successfully": {
+    "message": "Modified successfully"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "confirm": {
+    "message": "Confirm"
+  },
+  "add_and_continue": {
+    "message": "Add and continue"
+  },
+  "upload_icon": {
+    "message": "Upload icon"
+  },
+  "address": {
+    "message": "Address"
+  },
+  "website_name": {
+    "message": "Website name"
+  },
+  "desc": {
+    "message": "Description"
+  },
+  "website_desc_optional": {
+    "message": "Website description (optional)"
+  },
+  "background_color": {
+    "message": "Background color"
+  },
+  "official": {
+    "message": "Official"
+  },
+  "official_lib": {
+    "message": "Official library"
+  },
+  "exit_preview": {
+    "message": "Exit preview"
+  },
+  "preview": {
+    "message": "Preview"
+  },
+  "searching": {
+    "message": "Searching"
+  },
+  "not_found": {
+    "message": "Not found"
+  },
+  "request_inclusion": {
+    "message": "Request inclusion"
+  },
+  "request_submitted_successfully": {
+    "message": "Request submitted successfully"
+  },
+  "thats_all": {
+    "message": "That's all"
+  },
+  "it_is_empty": {
+    "message": "It is empty"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "upload": {
+    "message": "Upload"
+  },
+  "icon_text": {
+    "message": "Icon text"
+  },
+  "required": {
+    "message": "Required"
+  },
+  "edit_icon": {
+    "message": "Edit icon"
+  },
+  "group": {
+    "message": "Group"
+  },
+  "loading": {
+    "message": "Loading"
+  },
+  "replace": {
+    "message": "Replace"
+  },
+  "change_interval": {
+    "message": "Change interval"
+  },
+  "second_unit": {
+    "message": "sec"
+  },
+  "minute_unit": {
+    "message": "min"
+  },
+  "hour_unit": {
+    "message": "h"
+  },
+  "category": {
+    "message": "Category"
+  },
+  "unknown": {
+    "message": "Unknown"
+  },
+  "never": {
+    "message": "Never"
+  },
+  "24_hour_format": {
+    "message": "24-hour format"
+  },
+  "scroll_or_click": {
+    "message": "Scroll or click"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "Choose a city for the weather here"
+  },
+  "city": {
+    "message": "City"
+  },
+  "not_selected": {
+    "message": "Not selected"
+  },
+  "choose_city": {
+    "message": "Choose a city"
+  },
+  "temperature_unit": {
+    "message": "Temperature unit"
+  },
+  "celsius": {
+    "message": "Celsius"
+  },
+  "fahrenheit": {
+    "message": "Fahrenheit"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "Welcome to MONKNOW New Tab"
+  },
+  "set_nickname_first": {
+    "message": "Set a nickname first"
+  },
+  "skip": {
+    "message": "Skip"
+  },
+  "prev_step": {
+    "message": "Back"
+  },
+  "next_step": {
+    "message": "Next"
+  },
+  "allow_access": {
+    "message": "Allow access"
+  },
+  "next_one": {
+    "message": "Next one"
+  },
+  "next_wallpaper": {
+    "message": "Next wallpaper"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "download_wallpaper": {
+    "message": "Download wallpaper"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "Already have an account? Sign in now"
+  },
+  "sign_in_now": {
+    "message": "Sign in now"
+  },
+  "skip_setup_and_enter": {
+    "message": "Skip setup and go straight in"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "Skip sign-up and go straight in"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "Skip sign-in and go straight in"
+  },
+  "sign_up_again": {
+    "message": "Wrong email address? Sign up again"
+  },
+  "stay_logged_out": {
+    "message": "Continue without logging in"
+  },
+  "please_complete_form": {
+    "message": "Please fill in all required fields."
+  },
+  "welcome_back": {
+    "message": "Welcome back"
+  },
+  "sign_in": {
+    "message": "Sign in"
+  },
+  "email": {
+    "message": "Email"
+  },
+  "password": {
+    "message": "Password"
+  },
+  "forgot_password": {
+    "message": "Forgot your password?"
+  },
+  "no_account_sign_up_now": {
+    "message": "Don't have an account? Sign up now"
+  },
+  "email_not_found": {
+    "message": "No account found with this email address."
+  },
+  "email_format_invalid": {
+    "message": "Enter a valid email address."
+  },
+  "captcha_expired": {
+    "message": "The verification code has expired."
+  },
+  "captcha_invalid": {
+    "message": "Incorrect verification code."
+  },
+  "email_or_password_invalid": {
+    "message": "Incorrect email or password."
+  },
+  "visitor_backup_first_login_description": {
+    "message": "The first time you sign in to an account, your current guest data will be backed up to that account."
+  },
+  "visitor_backup_required_for_login": {
+    "message": "Stop signing in if my current guest data cannot be backed up"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "To back up your website groups beforehand, export them to bookmarks under Settings → General → Icon, then import them after signing in."
+  },
+  "visitor_backup_login_stopped": {
+    "message": "This account has been signed in to before and cannot back up your current guest data. Sign-in has been stopped."
+  },
+  "user_full_backup_in_progress": {
+    "message": "This account's data is being backed up."
+  },
+  "email_already_registered": {
+    "message": "This email address is already registered."
+  },
+  "reset_password": {
+    "message": "Reset password"
+  },
+  "create_account_to_sync_data": {
+    "message": "Create an account to sync your data"
+  },
+  "password_reset_email_sent": {
+    "message": "We've sent a password reset email to $email$. Check your inbox to reset your password.",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "Sign up"
+  },
+  "captcha": {
+    "message": "Image verification code"
+  },
+  "visitor_slogan_1": {
+    "message": "Sign in to sync across devices, "
+  },
+  "visitor_slogan_2": {
+    "message": "and pick up where you left off."
+  },
+  "change_nickname": {
+    "message": "Change nickname"
+  },
+  "change_profile_picture": {
+    "message": "Change profile picture"
+  },
+  "change_password": {
+    "message": "Change password"
+  },
+  "sign_out": {
+    "message": "Sign out"
+  },
+  "new_nickname": {
+    "message": "New nickname"
+  },
+  "nickname": {
+    "message": "Nickname"
+  },
+  "inconsistent": {
+    "message": "Inconsistent"
+  },
+  "old_password": {
+    "message": "Old password"
+  },
+  "new_password": {
+    "message": "New password"
+  },
+  "confirm_new_password": {
+    "message": "Confirm new password"
+  },
+  "old_password_incorrect": {
+    "message": "The old password is incorrect."
+  },
+  "network_error": {
+    "message": "Network error"
+  },
+  "server_error": {
+    "message": "Server error"
+  },
+  "app_error": {
+    "message": "Application error"
+  },
+  "user_state_not_ready": {
+    "message": "User state is not ready"
+  },
+  "unknown_error": {
+    "message": "Unknown error"
+  },
+  "user_changed": {
+    "message": "User changed"
+  },
+  "success": {
+    "message": "Success"
+  },
+  "failed": {
+    "message": "Failed"
+  },
+  "info": {
+    "message": "Info"
+  },
+  "warning": {
+    "message": "Warning"
+  },
+  "image_size_can_not_exceed": {
+    "message": "Image size can't exceed $size_limit$.",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "Imported successfully"
+  },
+  "import_from_bookmarks": {
+    "message": "Import from bookmarks"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "Too many bookmarks selected. Import them in batches via Settings → General → Import from bookmarks."
+  },
+  "select_bookmarks_to_import": {
+    "message": "Select bookmarks to import"
+  },
+  "need_bookmarks_permission": {
+    "message": "Allow access to your bookmarks to import them."
+  },
+  "all_bookmarks": {
+    "message": "All bookmarks"
+  },
+  "target_group": {
+    "message": "Target group"
+  },
+  "not_recognized": {
+    "message": "Not recognized"
+  },
+  "file_url_not_supported": {
+    "message": "Opening local files is not supported yet"
+  },
+  "not_supported_in_this_browser": {
+    "message": "Not supported in this browser"
+  },
+  "todo": {
+    "message": "Todo"
+  },
+  "add_task": {
+    "message": "Add task"
+  },
+  "delete_all_completed_tasks": {
+    "message": "Delete all completed tasks"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "Are you sure you want to delete all completed tasks?"
+  },
+  "any_plans": {
+    "message": "Any plans?"
+  },
+  "any_important_plans": {
+    "message": "Any important plans?"
+  },
+  "scroll_to_switch_groups": {
+    "message": "Scroll to switch groups"
+  },
+  "remember_last_opened_group": {
+    "message": "Remember the last opened group"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "Tornado"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "Tropical storm"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "Hurricane"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "Severe thunderstorms"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "Thunderstorms"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "Mixed rain and snow"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "Mixed rain and sleet"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "Mixed snow and sleet"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "Freezing drizzle"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "Drizzle"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "Freezing rain"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "Showers"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "Rain"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "Snow flurries"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "Light snow showers"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "Blowing snow"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "Snow"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "Hail"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "Sleet"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "Dust"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "Foggy"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "Haze"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "Smoky"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "Blustery"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "Windy"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "Cold"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "Cloudy"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "Mostly cloudy"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "Mostly cloudy"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "Partly cloudy"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "Partly cloudy"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "Clear"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "Sunny"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "Fair"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "Fair"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "Mixed rain and hail"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "Hot"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "Isolated thunderstorms"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "Scattered thunderstorms"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "Scattered showers"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "Heavy rain"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "Scattered snow showers"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "Heavy snow"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "Blizzard"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "Not available"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "Scattered showers"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "Scattered snow showers"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "Scattered thundershowers"
+  },
+  "membership_benefit_remove_ad_rebate": { "message": "Remove distractions" },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "No need to see them or work around them"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "With a membership, ads and commercial promotions in your new tab will be removed automatically, leaving only the content you choose. Your support also helps us gradually reduce our reliance on commercial partnership revenue, so the product can better meet your needs."
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "Away from the extension, never from your favorite sites"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "On your phone, tablet, or computer, sign in to MONKNOW Web to view synced groups and icons, then open sites directly."
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "Open MONKNOW Web"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "More than just a picture"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "A background can hold a few playful ideas, too. Move your mouse, try another palette, or open a new tab again to discover new details in the scenery. We’ll keep adding more creative wallpapers, and we’d love to hear by email what scenery you’d like to see."
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "Let your favorite wallpapers take turns"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "Add your favorite images to the local wallpaper library. Members can save up to $limit$ wallpapers, display any one of them, or choose an interval for automatic rotation.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "Adjust wallpaper blur manually"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "Sharper or softer, it’s up to you"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "Adjust the blur of image and creative wallpapers to your liking, balancing scenery details with a softer background. The same setting applies when blur is enabled on the standby page."
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "Adjust narrow menu width"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "A little wider, just right"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "Group names cut off just a few letters too soon? Widen the narrow menu a little to give them more room."
+  },
+  "hide_icon_label": { "message": "Hide icon labels" },
+  "membership_benefit_builtin_icon": {
+    "message": "Watermark-free built-in graphics"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "More choices for groups and icons"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "Display all built-in graphics without watermarks."
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "Hide icon labels in Simple mode"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "Familiar icons, recognized at a glance"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "Hide the labels below icons and reclaim the space they occupy for a more compact icon layout."
+  },
+  "membership_benefit_hide_search": { "message": "Hide search box" },
+  "membership_benefit_hide_search_subtitle": {
+    "message": "Less can be good too"
+  },
+  "membership_benefit_hide_search_description": {
+    "message": "Keep just your frequently used sites and wallpaper."
+  },
+  "membership_benefit_custom_search": {
+    "message": "Custom search engines"
+  },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "Or, search your way"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "Add the search engines you use most and switch anytime."
+  },
+  "show_search_box": { "message": "Show search box" },
+  "membership_benefit_philosophy": {
+    "message": "Tools shouldn't add to your workload. We hope every new tab feels like a quiet start."
+  },
+  "hide_search_box": { "message": "Hide search box" },
+  "builtin_icon": {
+    "message": "Built-in icons"
+  },
+  "builtin_icon_more": {
+    "message": "More"
+  },
+  "builtin_icon_field": {
+    "message": "Graphic"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "Premium graphics display an MK+ watermark if you don’t have a membership."
+  },
+  "builtin_icon_free": {
+    "message": "Free"
+  },
+  "select_builtin_icon": {
+    "message": "Choose an icon"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "Work and learning"
+  },
+  "builtin_icon_category_tools": {
+    "message": "Tools"
+  },
+  "builtin_icon_category_development": {
+    "message": "Development"
+  },
+  "builtin_icon_category_finance": {
+    "message": "Finance"
+  },
+  "builtin_icon_category_life": {
+    "message": "Lifestyle"
+  },
+  "builtin_icon_category_media": {
+    "message": "Entertainment and creation"
+  },
+  "find_website_image": { "message": "Find images from website" },
+  "find_website_image_hint": { "message": "Or find from website" },
+  "website_image": { "message": "Website images" },
+  "need_website_image_permission": {
+    "message": "Allow access to all websites to find images."
+  },
+  "website_image_not_found": {
+    "message": "No usable images found on the website"
+  },
+  "local_wallpaper_library": {
+    "message": "Local wallpaper library"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "Default slot"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "The default slot provides the image shown when you do not have an active membership or the selected wallpaper is unavailable. You can replace its image at any time, but the slot stays first and cannot be moved or deleted."
+  },
+  "local_wallpaper_move_forward": {
+    "message": "Move earlier"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "Move later"
+  },
+  "local_wallpaper_apply": {
+    "message": "Set as current wallpaper"
+  },
+  "local_wallpaper_usage": {
+    "message": "Used $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "Upload guidelines"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "Wallpaper images are uploaded to cloud storage. Do not upload pornographic, sexually explicit, violent extremist, infringing, or other unlawful or prohibited content. Images that violate applicable laws or storage service rules may have access restricted and fail to load. Please keep your original files."
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "This wallpaper will be removed from the library on all devices. Continue?"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "The interval is shared with the official library. Local wallpaper slideshows require Plus."
+  },
+  "local_wallpaper_plus_description": {
+    "message": "Members can save up to $limit$ local wallpapers and choose how often they rotate automatically.",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "Replace image" },
+  "update_promotion_title": {
+    "message": "Here’s what’s new"
+  },
+  "update_promotion_changelog_link": {
+    "message": "View changelog for this version"
+  },
+  "wallpaper_flight": { "message": "Flight" },
+  "wallpaper_flight_variant_islands": { "message": "Islands" },
+  "wallpaper_flight_variant_planets": { "message": "Planets" },
+  "wallpaper_glide": {
+    "message": "Glide"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "Snow glide"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "Sand glide"
+  },
+  "search_suggestions": {
+    "message": "Search suggestions"
+  },
+  "search_suggestions_setting_description": {
+    "message": "As you type, the extension shows search suggestions from the selected service. Availability depends on your network connection and the service."
+  },
+  "not_used": {
+    "message": "Do not use"
+  },
+  "search_suggestions_guide_description": {
+    "message": "You can choose your search suggestion provider. When you enter a keyword, the extension sends it directly to that provider and displays the suggestions it returns."
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "Enable and open settings"
+  },
+  "search_suggestions_permission_description": {
+    "message": "Allow the extension to access $domain$ to get search suggestions from this service.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "Don't use for now"
+  },
+  "search_history": {
+    "message": "Search history"
+  },
+  "search_history_setting_description": {
+    "message": "Save your 5 most recent searches on this device only."
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "What you searched last time, ready for next time"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "Keep your 5 most recent searches and click to search again. Your history is stored only on this device."
+  },
+  "changelog_version_info": {
+    "message": "Version information"
+  },
+  "changelog_current_version": {
+    "message": "Current version ($version$)",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "Unread updates"
+  },
+  "changelog_full_log": {
+    "message": "Full changelog"
+  },
+  "changelog_unread": {
+    "message": "Unread"
+  },
+  "changelog_no_unread": {
+    "message": "No unread updates"
+  },
+  "changelog_view_all": {
+    "message": "View all updates"
+  },
+  "changelog_add_icon": {
+    "message": "Add changelog icon"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "The changelog icon will be added to the “$group_name$” group so you can view updates anytime. Enable “$badge_setting$” in $settings_path$ to show the unread count on the icon.",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "Mark all as read"
+  },
+  "daily_picks": {
+    "message": "DailyPicks"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "Wallpaper information"
+  },
+  "daily_picks_open_original_image": {
+    "message": "Open original image"
+  },
+  "daily_picks_open_source": {
+    "message": "Learn about this wallpaper"
+  },
+  "daily_picks_preferred_region": {
+    "message": "Preferred region"
+  },
+  "daily_picks_source_with_region": {
+    "message": "Source: $source$ ($region$)",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "Published: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "Source: $source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,1621 @@
+{
+  "membership_benefit_usage_location": {
+    "message": "使用位置：$path$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "update_promotion_builtin_icon_title": {
+    "message": "內建圖案，分組與圖示都有更多選擇"
+  },
+  "update_promotion_builtin_icon_description": {
+    "message": "為分組挑選更貼切的圖案，也為找不到合適圖片的圖示多添一種選擇。會員可享所有內建圖案無浮水印顯示。"
+  },
+  "update_promotion_search_suggestions_title": {
+    "message": "搜尋建議，來源由你選"
+  },
+  "update_promotion_search_suggestions_description": {
+    "message": "支援選擇 Google、Bing 或 Baidu 提供搜尋建議，可在設定中切換；如果覺得打擾，也可以隨時關閉。"
+  },
+  "update_promotion_narrow_menu_width_title": {
+    "message": "窄版選單，再寬一點就剛好"
+  },
+  "update_promotion_narrow_menu_width_description": {
+    "message": "喜歡窄版選單的精簡，群組名稱卻總差幾個字才顯示完整？新增「額外寬度」設定，依需求調寬一點，給文字多留些空間。"
+  },
+  "update_promotion_searcher_display_title": {
+    "message": "搜尋框顯示更協調"
+  },
+  "update_promotion_searcher_display_description": {
+    "message": "修正創意桌布主題下搜尋建議文字顏色異常，以及預設主題下搜尋框取得焦點時出現異常黑色邊框的問題。"
+  },
+  "update_promotion_daily_picks_title": {
+    "message": "新增「每日精選」創意桌布"
+  },
+  "update_promotion_daily_picks_description": {
+    "message": "「每日精選」有獨立的圖源，每天更新。在「設定 → 主題與桌布 → 創意桌布」中選擇「每日精選」即可啟用。遇到喜歡的桌布，可以在新分頁的右鍵選單中選擇「桌布資訊」了解它的來歷，或選擇「開啟原圖」在新分頁查看高畫質原圖。"
+  },
+  "update_promotion_wallpaper_transition_title": {
+    "message": "圖片桌布切換更流暢"
+  },
+  "update_promotion_wallpaper_transition_description": {
+    "message": "更換桌布時，原本的畫面會保留到新圖片載入完成，再自然過渡到新畫面。"
+  },
+  "update_promotion_membership_payment_scroll_title": {
+    "message": "購買會員時，選好付款方式就能看到付款按鈕"
+  },
+  "update_promotion_membership_payment_scroll_description": {
+    "message": "點選付款方式後，如果看不到「前往付款」按鈕，彈出視窗會自動捲動到按鈕所在的位置。"
+  },
+  "update_promotion_fixed_columns_max_size_title": {
+    "message": "固定欄數版面的圖示大小上限開放給所有使用者"
+  },
+  "update_promotion_fixed_columns_max_size_description": {
+    "message": "你可以同時設定每列顯示幾個圖示，以及圖示的大小上限，讓版面在不同視窗寬度下都符合你的預期。"
+  },
+  "update_promotion_group_swipe_title": {
+    "message": "滑動切換群組更順手"
+  },
+  "update_promotion_group_swipe_description": {
+    "message": "在支援的瀏覽器中，連續滑動時更容易順暢地切換到下一個群組。"
+  },
+  "update_promotion_changelog_title": {
+    "message": "更新消息，想看時再看"
+  },
+  "update_promotion_changelog_description": {
+    "message": "有新功能介紹時，更新提示不再自動彈出打斷你。你可以隨時在設定的「版本資訊」中查看，也可以把「更新日誌」圖示加到常用群組，開啟通知標記後就能一眼看到有幾則未讀更新。"
+  },
+  "update_promotion_fixed_columns_title": {
+    "message": "固定欄數佈局拖曳改進"
+  },
+  "update_promotion_fixed_columns_description": {
+    "message": "只想按順序排列，拖曳時其他圖示會自動補位；想自己安排位置，也能留出空位，按行列擺放。新增拖曳放置提示，並修正拖曳時的頁面抖動。可在圖示佈局設定中切換為「固定欄數」試試。"
+  },
+  "update_promotion_appearance_preview_title": {
+    "message": "外觀預覽與輔助線"
+  },
+  "update_promotion_appearance_preview_description": {
+    "message": "邊調整邊看首頁效果，輔助線標出尺寸與間距，搭配數值說明，讓每個設定如何影響佈局一目了然。"
+  },
+  "update_promotion_search_history_title": {
+    "message": "搜尋歷史記錄"
+  },
+  "update_promotion_search_history_description": {
+    "message": "保留最近 5 筆搜尋記錄，點擊即可再次搜尋，僅儲存在本機。可在「設定 → 搜尋」中啟用。"
+  },
+  "update_promotion_hide_icon_label_title": {
+    "message": "隱藏圖示名稱"
+  },
+  "update_promotion_hide_icon_label_description": {
+    "message": "支援隱藏簡單模式下的圖示名稱，減少文字佔用的空間。可在「設定 → 外觀 → 圖示外觀 → 樣式」中啟用。"
+  },
+  "update_promotion_icon_max_size_title": {
+    "message": "圖示尺寸上限"
+  },
+  "update_promotion_icon_max_size_description": {
+    "message": "為固定欄數佈局設定圖示尺寸上限，讓寬螢幕首頁也能維持你喜歡的圖示大小。"
+  },
+  "adjust_preview_size_limit": {
+    "message": "最大尺寸：$size$",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_size_limit_reached": {
+    "message": "已達上限"
+  },
+  "icon_max_size": {
+    "message": "最大尺寸"
+  },
+  "adjust_preview_shared_width": {
+    "message": "相對於可用區域 · 同時影響搜尋框和圖示配置"
+  },
+  "adjust_preview_searcher_width": {
+    "message": "相對於搜尋框可用區域"
+  },
+  "adjust_preview_standard_size": {
+    "message": "以標準尺寸 $size$ 為基準",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_column_size": {
+    "message": "以顯示寬度的 1/$columns$ 為基準，受最大尺寸限制",
+    "placeholders": {
+      "columns": {
+        "content": "$1"
+      }
+    }
+  },
+  "adjust_preview_current_icon_size": {
+    "message": "以目前圖示高度為基準"
+  },
+  "adjust_preview_remaining_space_detail": {
+    "message": "目前「尺寸」為 $size$%，剩餘橫向空間占 $remaining$%",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      },
+      "remaining": {
+        "content": "$2"
+      }
+    }
+  },
+  "adjust_preview_remaining_space": {
+    "message": "以剩餘橫向空間均分到欄間後的寬度為基準"
+  },
+  "wallpaper_compression_title": {
+    "message": "圖片大小超限"
+  },
+  "wallpaper_compression_description": {
+    "message": "為了讓桌布載入保持順暢，我們將圖片大小限制為 2.5 MB。您可以自行壓縮後重新上傳，也可以交給我們自動壓縮。自動壓縮可能降低畫質或解析度，透明區域將變為白色。"
+  },
+  "wallpaper_compression_confirm": {
+    "message": "自動壓縮"
+  },
+  "export_to_bookmarks": {
+    "message": "匯出至書籤"
+  },
+  "bookmarks_export_description": {
+    "message": "將所有群組中的網址圖示匯出為瀏覽器書籤，保留群組、名稱、網址及順序，不包含圖示的外觀資料。"
+  },
+  "bookmarks_export_sync_hint": {
+    "message": "建議註冊並登入帳號，透過雲端同步在多台裝置間同步網址群組和設定。註冊新帳號並登入後，目前裝置的網址群組和設定會完整備份至雲端。"
+  },
+  "bookmarks_export_folder_name": {
+    "message": "資料夾名稱"
+  },
+  "bookmarks_export_name_required": {
+    "message": "請輸入資料夾名稱。"
+  },
+  "bookmarks_export_permission_required": {
+    "message": "請允許存取瀏覽器書籤後再匯出。"
+  },
+  "bookmarks_export_create_failed": {
+    "message": "無法建立匯出資料夾，請檢查書籤權限後重試。"
+  },
+  "bookmarks_export_completed": {
+    "message": "匯出完成"
+  },
+  "bookmarks_export_partial": {
+    "message": "部分匯出完成"
+  },
+  "bookmarks_export_total": {
+    "message": "找到"
+  },
+  "bookmarks_export_added": {
+    "message": "已新增"
+  },
+  "bookmarks_export_filtered": {
+    "message": "已略過"
+  },
+  "bookmarks_export_failed": {
+    "message": "失敗"
+  },
+  "bookmarks_export_location": {
+    "message": "已在書籤工具列最前方建立資料夾「$folder$」。",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_result_note": {
+    "message": "匯出內容不包含圖示的外觀資料，擴充功能內部的功能捷徑不會匯出。"
+  },
+  "bookmarks_export_view": {
+    "message": "查看書籤"
+  },
+  "bookmarks_export_download": {
+    "message": "下載書籤檔案"
+  },
+  "bookmarks_export_firefox_hint": {
+    "message": "按 $shortcut$ 開啟書籤管理員，在書籤工具列中查看匯出的資料夾。",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_missing": {
+    "message": "未新增的項目"
+  },
+  "bookmarks_export_no_missing": {
+    "message": "沒有未新增的項目"
+  },
+  "bookmarks_export_reason": {
+    "message": "原因"
+  },
+  "bookmarks_export_internal": {
+    "message": "擴充功能內部的功能捷徑"
+  },
+  "bookmarks_export_group_unavailable": {
+    "message": "群組資料夾建立失敗，未新增"
+  },
+  "bookmarks_export_item_failed": {
+    "message": "新增失敗"
+  },
+  "bookmarks_export_group_failed": {
+    "message": "無法建立群組資料夾「$group$」。",
+    "placeholders": {
+      "group": {
+        "content": "$1"
+      }
+    }
+  },
+  "bookmarks_export_view_failed": {
+    "message": "無法開啟書籤管理員，請透過瀏覽器選單查看。"
+  },
+  "bookmarks_export_done": {
+    "message": "完成"
+  },
+  "bookmarks_export_submit": {
+    "message": "匯出"
+  },
+  "wallpaper_blur": { "message": "桌布模糊" },
+  "standby_page_blur": { "message": "待機頁模糊" },
+  "manually_adjust_blur_amount": { "message": "手動調整模糊程度" },
+  "wallpaper_blur_percentage": { "message": "模糊程度" },
+  "image_wallpaper_manual_blur_description": {
+    "message": "關閉時使用預先產生的模糊圖片，效能較佳；開啟後可即時調整模糊程度，柔化效果更自然，但可能增加效能負擔。"
+  },
+  "creative_wallpaper_manual_blur_description": {
+    "message": "關閉時使用預設模糊程度；開啟後可即時調整模糊程度。動態桌布的即時模糊可能增加效能負擔。"
+  },
+  "creative_wallpaper_membership_prompt_description": {
+    "message": "月會員約一趟公車的花費，\n年會員約一份工作餐的花費。\n讓喜歡的風景，每天陪您。"
+  },
+  "feature_promotion_got_it": { "message": "我知道了" },
+  "extension_name": {
+    "message": "MONKNOW 新分頁 - 個人化面板"
+  },
+  "extension_desc": {
+    "message": "這是您夢寐以求的新分頁，支援網站連結分組管理、資料即時雲端同步和深色主題。"
+  },
+  "wallpaper_tag_animated": { "message": "動態" },
+  "wallpaper_tag_random": { "message": "隨機" },
+  "wallpaper_tag_daily_update": { "message": "每日更新" },
+  "wallpaper_tag_independent_source": { "message": "獨立圖源" },
+  "creative_wallpaper": { "message": "創意桌布" },
+  "creative_wallpaper_trial": {
+    "message": "$wallpaper$ · 會員權益搶先體驗",
+    "placeholders": {
+      "wallpaper": { "content": "$1" }
+    }
+  },
+  "creative_wallpaper_membership_prompt_close_title": {
+    "message": "關閉會員權益提示"
+  },
+  "creative_wallpaper_membership_prompt_close_description": {
+    "message": "您正在未開通會員的情況下體驗創意桌布，因此首頁會顯示會員權益提示。\n如需關閉，請前往「設定 → 主題與桌布 → 桌布」，切換為官方桌布、本機桌布或純色背景；開通會員後，此提示也會自動隱藏。"
+  },
+  "explore_membership_benefits": { "message": "了解更多會員權益" },
+  "creative_wallpaper_trial_description": {
+    "message": "尚未開通會員的使用者也可體驗創意桌布，使用時首頁會顯示會員權益入口。"
+  },
+  "page_colors_follow_wallpaper": { "message": "頁面配色跟隨桌布" },
+  "icon_colors_follow_wallpaper": { "message": "圖示配色跟隨桌布" },
+  "wallpaper_koi_pond": { "message": "鯉池" },
+  "wallpaper_tides": { "message": "潮汐" },
+  "wallpaper_tides_palette_blue": { "message": "晴藍" },
+  "wallpaper_tides_palette_lagoon": { "message": "碧海" },
+  "wallpaper_tides_palette_dusk": { "message": "暮霞" },
+  "wallpaper_clouds": { "message": "雲彩" },
+  "wallpaper_paper_landscape": { "message": "一紙遠山" },
+  "wallpaper_paper_landscape_palette_ink": { "message": "水墨" },
+  "wallpaper_paper_landscape_palette_jade": { "message": "青綠" },
+  "wallpaper_paper_landscape_palette_smoky_purple": { "message": "煙紫" },
+  "palette": { "message": "配色" },
+  "wallpaper_koi_pond_palette_jade": { "message": "翡翠" },
+  "wallpaper_clouds_palette_clear_sky": { "message": "晴空" },
+  "wallpaper_clouds_palette_sunset": { "message": "晚霞" },
+  "wallpaper_koi_pond_palette_moon_white": { "message": "月白" },
+  "wallpaper_koi_pond_palette_amber": { "message": "琥珀" },
+  "wallpaper_koi_pond_palette_rouge": { "message": "胭脂" },
+  "search": {
+    "message": "搜尋"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "membership": { "message": "會員服務" },
+  "monknow_web": { "message": "MONKNOW 網頁版" },
+  "current_status": { "message": "目前狀態" },
+  "refresh": { "message": "重新整理" },
+  "basic_features_ready": { "message": "基本功能已就緒" },
+  "choose_membership_plan_description": { "message": "請在下方選擇會員方案。" },
+  "choose_membership_plan": { "message": "選擇會員方案" },
+  "membership_payment_plan_unavailable": {
+    "message": "目前沒有可用的會員方案。"
+  },
+  "membership_plan_monthly": { "message": "月費會員" },
+  "membership_plan_yearly": { "message": "年費會員" },
+  "membership_billing_cycle_monthly": { "message": "每月" },
+  "membership_billing_cycle_yearly": { "message": "每年" },
+  "payment_method": { "message": "付款方式" },
+  "membership_payment_provider_alipay": { "message": "支付寶" },
+  "membership_payment_provider_waffo": { "message": "Waffo Pancake" },
+  "membership_payment_provider_waffo_description": { "message": "國際付款" },
+  "payment_redirect_to_provider": {
+    "message": "您將被重新導向至 $provider$ 完成付款。",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "payment_auto_renewal_description": {
+    "message": "您的會員資格將$billing_cycle$自動續訂。您可以隨時在會員服務中關閉。",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "payment_no_auto_renewal_description": {
+    "message": "您的會員資格到期後不會自動續訂。"
+  },
+  "proceed_to_payment": { "message": "前往付款" },
+  "membership_payment_confirmation_title": { "message": "確認付款" },
+  "membership_payment_confirmation_description": {
+    "message": "付款頁面已開啟。請在該頁面完成付款，然後返回此處確認。"
+  },
+  "membership_payment_completed": { "message": "我已完成付款" },
+  "membership_payment_not_now": { "message": "暫不付款" },
+  "membership_payment_order_unavailable": { "message": "此會員方案無法使用。" },
+  "membership_payment_manual_renewal_not_needed": {
+    "message": "自動續訂已啟用，因此不需要手動續訂。"
+  },
+  "membership_payment_auto_renewal_unavailable": {
+    "message": "目前的會員資格有效期間無法啟用自動續訂。"
+  },
+  "membership_active": { "message": "會員資格有效" },
+  "subscription_auto_renewal_provider_description": {
+    "message": "透過 $provider$ 自動續訂。",
+    "placeholders": { "provider": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_billing_cycle_description": {
+    "message": "續訂週期：$billing_cycle$。",
+    "placeholders": { "billing_cycle": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_amount_description": {
+    "message": "續訂金額：$renewal_amount$。",
+    "placeholders": { "renewal_amount": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_next_renewal_description": {
+    "message": "下次續訂：$next_renewal_at$。",
+    "placeholders": { "next_renewal_at": { "content": "$1" } }
+  },
+  "manual_membership_description": {
+    "message": "您的會員資格有效至 $expires_at$。選擇會員方案即可續訂。",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "subscription_auto_renewal_disabled_description": {
+    "message": "您的會員資格有效至 $expires_at$。自動續訂已關閉，目前方案結束後不會恢復。",
+    "placeholders": { "expires_at": { "content": "$1" } }
+  },
+  "membership_auto_renewal_management": { "message": "自動續訂管理" },
+  "membership_auto_renewal_management_description": {
+    "message": "如要停止之後的自動扣款，請在此取消自動續訂。"
+  },
+  "cancel_auto_renewal": { "message": "取消自動續訂" },
+  "cancel_auto_renewal_confirmation_description": {
+    "message": "取消後目前的會員仍可使用至到期，之後將不再自動續訂，且無法立即恢復自動續訂。如要繼續使用，請在會員到期後重新購買。"
+  },
+  "membership_auto_renewal_cancellation_conflict": {
+    "message": "您的會員狀態已變更。請重新整理後再試一次。"
+  },
+  "membership_benefits_register_description": {
+    "message": "註冊帳戶後，您可以選擇方案開通會員。"
+  },
+  "membership_benefits_join_description": {
+    "message": "開通會員，即可享受以上權益。"
+  },
+  "membership_register_now": { "message": "即刻註冊" },
+  "membership_register_title": {
+    "message": "為保障您的會員權益，開通會員前需先註冊帳戶"
+  },
+  "membership_register_sync_description": {
+    "message": "只需一個電子信箱即可註冊。註冊並登入後，目前的網址和設定會同步到雲端，換裝置也能繼續使用，無需重新整理。"
+  },
+  "membership_join_now": { "message": "即刻開通" },
+  "membership_status": { "message": "會員狀態" },
+  "membership_benefits": { "message": "會員權益" },
+  "membership_duration_records": { "message": "會員記錄" },
+  "membership_duration_record_created_at": { "message": "建立時間" },
+  "membership_duration_record_expires_at": { "message": "到期時間" },
+  "membership_duration_record_source": { "message": "來源" },
+  "membership_duration_record_order_id": { "message": "訂單編號" },
+  "membership_duration_record_days_added": {
+    "message": "+$days$ 天",
+    "placeholders": { "days": { "content": "$1" } }
+  },
+  "membership_duration_record_source_manualPurchase": { "message": "手動購買" },
+  "membership_duration_record_source_autoRenewal": { "message": "自動續訂" },
+  "membership_duration_records_empty": { "message": "尚無會員記錄。" },
+  "general": {
+    "message": "常規"
+  },
+  "theme_and_wallpaper": {
+    "message": "主題與桌布"
+  },
+  "appearance": {
+    "message": "外觀"
+  },
+  "about_and_feedback": {
+    "message": "關於與回饋"
+  },
+  "feedback_and_rating": {
+    "message": "回饋與評分"
+  },
+  "feedback": {
+    "message": "回饋"
+  },
+  "rate_five_stars": {
+    "message": "給予五星評價"
+  },
+  "about": {
+    "message": "關於"
+  },
+  "about_us": {
+    "message": "關於我們"
+  },
+  "homepage": {
+    "message": "首頁"
+  },
+  "changelog": {
+    "message": "更新日誌"
+  },
+  "privacy_policy": {
+    "message": "隱私政策"
+  },
+  "terms_of_use": {
+    "message": "使用條款"
+  },
+  "contact": {
+    "message": "聯絡"
+  },
+  "open_target": {
+    "message": "開啟目標"
+  },
+  "current_tab": {
+    "message": "目前分頁"
+  },
+  "new_tab": {
+    "message": "新分頁"
+  },
+  "background_tab": {
+    "message": "背景分頁"
+  },
+  "open": {
+    "message": "開啟"
+  },
+  "open_all": {
+    "message": "全部開啟"
+  },
+  "open_in_new_tab": {
+    "message": "在新分頁中開啟"
+  },
+  "open_in_background_tab": {
+    "message": "在背景分頁中開啟"
+  },
+  "open_in_incognito_window": {
+    "message": "在無痕視窗中開啟"
+  },
+  "search_results": {
+    "message": "搜尋結果"
+  },
+  "search_engine": {
+    "message": "搜尋引擎"
+  },
+  "logo": { "message": "標誌" },
+  "search_box_appearance": { "message": "搜尋框外觀" },
+  "icon_appearance": { "message": "圖示外觀" },
+  "search_engine_order": { "message": "搜尋引擎排序" },
+  "official_search_engine": { "message": "官方搜尋引擎" },
+  "custom_search_engine": { "message": "自訂搜尋引擎" },
+  "add_search_engine": { "message": "新增搜尋引擎" },
+  "edit_search_engine": { "message": "編輯搜尋引擎" },
+  "format_invalid": { "message": "格式不正確" },
+  "custom_search_engine_url_hint": {
+    "message": "使用 %s 代表搜尋關鍵字，例如：https://www.google.com/search?ie=utf-8&q=%s"
+  },
+  "view_full_instructions": { "message": "查看完整說明" },
+  "no_search_engine": { "message": "暫無搜尋引擎" },
+  "no_custom_search_engine": { "message": "暫無自訂搜尋引擎" },
+  "included_in_order": { "message": "參與排序" },
+  "action": { "message": "操作" },
+  "move_up": { "message": "上移" },
+  "move_down": { "message": "下移" },
+  "theme": {
+    "message": "主題"
+  },
+  "sidebar": {
+    "message": "側邊欄"
+  },
+  "wallpaper": {
+    "message": "桌布"
+  },
+  "light_theme": {
+    "message": "淺色"
+  },
+  "dark_theme": {
+    "message": "深色"
+  },
+  "follow_the_system": {
+    "message": "跟隨系統設定"
+  },
+  "left_side": {
+    "message": "左側"
+  },
+  "right_side": {
+    "message": "右側"
+  },
+  "auto_hide": {
+    "message": "自動隱藏"
+  },
+  "narrow_menu": {
+    "message": "窄版選單"
+  },
+  "sidebar_extra_width": {
+    "message": "額外寬度"
+  },
+  "sidebar_extra_width_description": {
+    "message": "0% 維持原有寬度，100% 與寬距選單等寬。未啟用自動隱藏時，會隨視窗空間不足自動縮窄。"
+  },
+  "local": {
+    "message": "本地"
+  },
+  "solid_color": {
+    "message": "純色"
+  },
+  "standby_page": {
+    "message": "待機頁"
+  },
+  "enable_standby_page": {
+    "message": "啟用待機頁"
+  },
+  "show_on_new_tabs": {
+    "message": "開啟新分頁時顯示"
+  },
+  "show_after_inactivity": {
+    "message": "閒置後顯示"
+  },
+  "standby_page_clock": {
+    "message": "待機頁時鐘"
+  },
+  "enable_clock": {
+    "message": "啟用時鐘"
+  },
+  "standby_page_weather": {
+    "message": "待機頁天氣"
+  },
+  "enable_weather": {
+    "message": "啟用天氣"
+  },
+  "main_view": {
+    "message": "主視圖"
+  },
+  "display_width": {
+    "message": "顯示寬度"
+  },
+  "icon": {
+    "message": "圖示"
+  },
+  "style": { "message": "樣式" },
+  "layout": { "message": "版面配置" },
+  "arrangement": { "message": "排列方式" },
+  "auto_fit_columns": { "message": "自動調整欄數" },
+  "fixed_columns": { "message": "固定欄數" },
+  "column_count": { "message": "欄數" },
+  "show_notification_badge": {
+    "message": "顯示通知徽章"
+  },
+  "show_add_button": {
+    "message": "顯示新增按鈕"
+  },
+  "row_gap": {
+    "message": "列間距"
+  },
+  "column_gap": {
+    "message": "欄間距"
+  },
+  "width": {
+    "message": "寬度"
+  },
+  "height": {
+    "message": "高度"
+  },
+  "border_radius": {
+    "message": "圓角"
+  },
+  "opacity": {
+    "message": "不透明度"
+  },
+  "shadow": {
+    "message": "陰影"
+  },
+  "size": {
+    "message": "尺寸"
+  },
+  "simple": {
+    "message": "簡易"
+  },
+  "detailed": {
+    "message": "詳細"
+  },
+  "preset_layout_0": {
+    "message": "經典"
+  },
+  "preset_layout_1": {
+    "message": "經典（緊湊）"
+  },
+  "preset_layout_2": {
+    "message": "簡約"
+  },
+  "preset_layout_3": {
+    "message": "簡約（緊湊）"
+  },
+  "add": {
+    "message": "新增"
+  },
+  "added_successfully": {
+    "message": "新增成功"
+  },
+  "all": {
+    "message": "全部"
+  },
+  "important": {
+    "message": "重要"
+  },
+  "incomplete": {
+    "message": "未完成"
+  },
+  "completed": {
+    "message": "已完成"
+  },
+  "icon_category_popular": {
+    "message": "熱門"
+  },
+  "icon_category_shopping": {
+    "message": "購物"
+  },
+  "icon_category_social": {
+    "message": "社交"
+  },
+  "icon_category_entertainment": {
+    "message": "娛樂"
+  },
+  "icon_category_news_and_reading": {
+    "message": "新聞與閱讀"
+  },
+  "icon_category_productivity": {
+    "message": "效率"
+  },
+  "icon_category_internal_apps": {
+    "message": "內建 App"
+  },
+  "icon_category_graphics": {
+    "message": "圖片"
+  },
+  "icon_category_lifestyle": {
+    "message": "生活方式"
+  },
+  "icon_category_travel": {
+    "message": "旅行"
+  },
+  "icon_category_technology_and_education": {
+    "message": "科技與教育"
+  },
+  "icon_category_finance": {
+    "message": "金融"
+  },
+  "wallpaper_category_nature": {
+    "message": "自然"
+  },
+  "wallpaper_category_people": {
+    "message": "人物"
+  },
+  "wallpaper_category_animals": {
+    "message": "動物"
+  },
+  "wallpaper_category_architecture": {
+    "message": "建築"
+  },
+  "wallpaper_category_anime": {
+    "message": "動漫"
+  },
+  "add_manually": {
+    "message": "手動新增"
+  },
+  "add_icon": {
+    "message": "新增圖示"
+  },
+  "edit": {
+    "message": "編輯"
+  },
+  "delete": {
+    "message": "刪除"
+  },
+  "multi_select_delete": { "message": "多選刪除" },
+  "selected_icon_count": {
+    "message": "已選取 $count$ 個圖示",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_selected_icons_confirmation": {
+    "message": "確定要刪除選取的 $count$ 個圖示嗎？",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "delete_confirmation": {
+    "message": "您確定要刪除嗎？"
+  },
+  "hide": {
+    "message": "隱藏"
+  },
+  "add_group": {
+    "message": "新增群組"
+  },
+  "edit_group": {
+    "message": "編輯群組"
+  },
+  "name": {
+    "message": "名稱"
+  },
+  "modify": {
+    "message": "修改"
+  },
+  "modified_successfully": {
+    "message": "修改成功"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "confirm": {
+    "message": "確定"
+  },
+  "add_and_continue": {
+    "message": "新增並繼續"
+  },
+  "upload_icon": {
+    "message": "上傳圖示"
+  },
+  "address": {
+    "message": "地址"
+  },
+  "website_name": {
+    "message": "網站名稱"
+  },
+  "desc": {
+    "message": "描述"
+  },
+  "website_desc_optional": {
+    "message": "網站描述（選填）"
+  },
+  "background_color": {
+    "message": "背景顏色"
+  },
+  "official": {
+    "message": "官方"
+  },
+  "official_lib": {
+    "message": "官方資料庫"
+  },
+  "exit_preview": {
+    "message": "退出預覽"
+  },
+  "preview": {
+    "message": "預覽"
+  },
+  "searching": {
+    "message": "搜尋中"
+  },
+  "not_found": {
+    "message": "找不到"
+  },
+  "request_inclusion": {
+    "message": "申請收錄"
+  },
+  "request_submitted_successfully": {
+    "message": "請求已成功提交"
+  },
+  "thats_all": {
+    "message": "就這些"
+  },
+  "it_is_empty": {
+    "message": "目前沒有內容"
+  },
+  "text": {
+    "message": "文字"
+  },
+  "upload": {
+    "message": "上傳"
+  },
+  "icon_text": {
+    "message": "圖示文字"
+  },
+  "required": {
+    "message": "必填欄位"
+  },
+  "edit_icon": {
+    "message": "編輯圖示"
+  },
+  "group": {
+    "message": "分組"
+  },
+  "loading": {
+    "message": "載入中"
+  },
+  "replace": {
+    "message": "更換"
+  },
+  "change_interval": {
+    "message": "更換頻率"
+  },
+  "second_unit": {
+    "message": "秒"
+  },
+  "minute_unit": {
+    "message": "分鐘"
+  },
+  "hour_unit": {
+    "message": "小時"
+  },
+  "category": {
+    "message": "類別"
+  },
+  "unknown": {
+    "message": "未知"
+  },
+  "never": {
+    "message": "從不"
+  },
+  "24_hour_format": {
+    "message": "24 小時制"
+  },
+  "scroll_or_click": {
+    "message": "滾動或點擊"
+  },
+  "choose_a_city_for_the_weather_here": {
+    "message": "為這裡的天氣選擇城市"
+  },
+  "city": {
+    "message": "城市"
+  },
+  "not_selected": {
+    "message": "尚未選擇"
+  },
+  "choose_city": {
+    "message": "選擇城市"
+  },
+  "temperature_unit": {
+    "message": "溫度單位"
+  },
+  "celsius": {
+    "message": "攝氏"
+  },
+  "fahrenheit": {
+    "message": "華氏"
+  },
+  "welcome_to_monknow_new_tab": {
+    "message": "歡迎加入 MONKNOW 新分頁"
+  },
+  "set_nickname_first": {
+    "message": "先設定一個暱稱"
+  },
+  "skip": {
+    "message": "跳過"
+  },
+  "prev_step": {
+    "message": "上一步"
+  },
+  "next_step": {
+    "message": "下一步"
+  },
+  "allow_access": {
+    "message": "允許存取"
+  },
+  "next_one": {
+    "message": "下一個"
+  },
+  "next_wallpaper": {
+    "message": "下一張桌布"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "download_wallpaper": {
+    "message": "下載桌布"
+  },
+  "already_have_account_sign_in_now": {
+    "message": "已經有帳戶？立即登入"
+  },
+  "sign_in_now": {
+    "message": "立即登入"
+  },
+  "skip_setup_and_enter": {
+    "message": "跳過引導，直接進入"
+  },
+  "skip_sign_up_and_enter": {
+    "message": "暫不註冊，直接進入"
+  },
+  "skip_sign_in_and_enter": {
+    "message": "暫不登入，直接進入"
+  },
+  "sign_up_again": {
+    "message": "電子郵件地址錯誤？重新註冊"
+  },
+  "stay_logged_out": {
+    "message": "繼續保持登出"
+  },
+  "please_complete_form": {
+    "message": "請填寫所有必填欄位。"
+  },
+  "welcome_back": {
+    "message": "歡迎回來"
+  },
+  "sign_in": {
+    "message": "登入"
+  },
+  "email": {
+    "message": "電子郵件"
+  },
+  "password": {
+    "message": "密碼"
+  },
+  "forgot_password": {
+    "message": "忘記密碼？"
+  },
+  "no_account_sign_up_now": {
+    "message": "沒有帳戶？立即註冊"
+  },
+  "email_not_found": {
+    "message": "找不到使用此電子郵件地址的帳戶。"
+  },
+  "email_format_invalid": {
+    "message": "請輸入有效的電子郵件地址。"
+  },
+  "captcha_expired": {
+    "message": "驗證碼已過期。"
+  },
+  "captcha_invalid": {
+    "message": "驗證碼不正確。"
+  },
+  "email_or_password_invalid": {
+    "message": "電子郵件或密碼不正確。"
+  },
+  "visitor_backup_first_login_description": {
+    "message": "帳號首次登入時，會將目前的訪客資料備份到該帳號。"
+  },
+  "visitor_backup_required_for_login": {
+    "message": "如果無法備份目前的訪客資料，我希望停止登入"
+  },
+  "visitor_backup_bookmarks_hint": {
+    "message": "如需提前備份網站分組，可在「設定 → 常規 → 圖示」中匯出至書籤，登入後再匯入。"
+  },
+  "visitor_backup_login_stopped": {
+    "message": "此帳號曾經登入，無法備份目前的訪客資料，已停止登入。"
+  },
+  "user_full_backup_in_progress": {
+    "message": "此帳號正在備份資料。"
+  },
+  "email_already_registered": {
+    "message": "此電子郵件地址已註冊。"
+  },
+  "reset_password": {
+    "message": "重設密碼"
+  },
+  "create_account_to_sync_data": {
+    "message": "建立帳戶以同步您的資料"
+  },
+  "password_reset_email_sent": {
+    "message": "我們已將密碼重設郵件傳送至 $email$。請查看收件匣以重設密碼。",
+    "placeholders": {
+      "email": {
+        "content": "$1"
+      }
+    }
+  },
+  "sign_up": {
+    "message": "註冊"
+  },
+  "captcha": {
+    "message": "圖片驗證碼"
+  },
+  "visitor_slogan_1": {
+    "message": "登入即可跨裝置同步，"
+  },
+  "visitor_slogan_2": {
+    "message": "換裝置也能繼續使用。"
+  },
+  "change_nickname": {
+    "message": "修改暱稱"
+  },
+  "change_profile_picture": {
+    "message": "修改個人頭像"
+  },
+  "change_password": {
+    "message": "修改密碼"
+  },
+  "sign_out": {
+    "message": "登出"
+  },
+  "new_nickname": {
+    "message": "新暱稱"
+  },
+  "nickname": {
+    "message": "暱稱"
+  },
+  "inconsistent": {
+    "message": "不一致"
+  },
+  "old_password": {
+    "message": "舊密碼"
+  },
+  "new_password": {
+    "message": "新密碼"
+  },
+  "confirm_new_password": {
+    "message": "確認新密碼"
+  },
+  "old_password_incorrect": {
+    "message": "舊密碼不正確。"
+  },
+  "network_error": {
+    "message": "網路錯誤"
+  },
+  "server_error": {
+    "message": "伺服器錯誤"
+  },
+  "app_error": {
+    "message": "應用程式錯誤"
+  },
+  "user_state_not_ready": {
+    "message": "使用者狀態尚未就緒"
+  },
+  "unknown_error": {
+    "message": "未知錯誤"
+  },
+  "user_changed": {
+    "message": "使用者已變更"
+  },
+  "success": {
+    "message": "成功"
+  },
+  "failed": {
+    "message": "失敗"
+  },
+  "info": {
+    "message": "資訊"
+  },
+  "warning": {
+    "message": "警告"
+  },
+  "image_size_can_not_exceed": {
+    "message": "圖片大小不得超過 $size_limit$。",
+    "placeholders": {
+      "size_limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "imported_successfully": {
+    "message": "匯入成功"
+  },
+  "import_from_bookmarks": {
+    "message": "從書籤匯入"
+  },
+  "bookmark_import_limit_exceeded": {
+    "message": "選取的書籤太多。請透過「設定 → 一般 → 從書籤匯入」分批匯入。"
+  },
+  "select_bookmarks_to_import": {
+    "message": "選取要匯入的書籤"
+  },
+  "need_bookmarks_permission": {
+    "message": "請允許存取書籤，以匯入書籤。"
+  },
+  "all_bookmarks": {
+    "message": "所有書籤"
+  },
+  "target_group": {
+    "message": "目標群組"
+  },
+  "not_recognized": {
+    "message": "無法辨識"
+  },
+  "file_url_not_supported": {
+    "message": "暫不支援開啟本機檔案"
+  },
+  "not_supported_in_this_browser": {
+    "message": "此瀏覽器不支援"
+  },
+  "todo": {
+    "message": "待辦事項"
+  },
+  "add_task": {
+    "message": "新增工作"
+  },
+  "delete_all_completed_tasks": {
+    "message": "刪除全部已完成的任務"
+  },
+  "delete_all_completed_tasks_confirmation": {
+    "message": "您確定要刪除全部已完成的任務嗎？"
+  },
+  "any_plans": {
+    "message": "有什麼計劃嗎？"
+  },
+  "any_important_plans": {
+    "message": "有什麼重要的計劃嗎？"
+  },
+  "scroll_to_switch_groups": {
+    "message": "滾動以切換群組"
+  },
+  "remember_last_opened_group": {
+    "message": "記住最後開啟的群組"
+  },
+  "yahoo_condition_code_desc_0": {
+    "message": "龍捲風"
+  },
+  "yahoo_condition_code_desc_1": {
+    "message": "熱帶風暴"
+  },
+  "yahoo_condition_code_desc_2": {
+    "message": "颱風"
+  },
+  "yahoo_condition_code_desc_3": {
+    "message": "大雷雨"
+  },
+  "yahoo_condition_code_desc_4": {
+    "message": "雷雨"
+  },
+  "yahoo_condition_code_desc_5": {
+    "message": "雨夾雪"
+  },
+  "yahoo_condition_code_desc_6": {
+    "message": "雨夾雪"
+  },
+  "yahoo_condition_code_desc_7": {
+    "message": "雨夾雪"
+  },
+  "yahoo_condition_code_desc_8": {
+    "message": "凍毛毛雨"
+  },
+  "yahoo_condition_code_desc_9": {
+    "message": "毛毛雨"
+  },
+  "yahoo_condition_code_desc_10": {
+    "message": "凍雨"
+  },
+  "yahoo_condition_code_desc_11": {
+    "message": "陣雨"
+  },
+  "yahoo_condition_code_desc_12": {
+    "message": "雨"
+  },
+  "yahoo_condition_code_desc_13": {
+    "message": "小陣雪"
+  },
+  "yahoo_condition_code_desc_14": {
+    "message": "小陣雪"
+  },
+  "yahoo_condition_code_desc_15": {
+    "message": "高吹雪"
+  },
+  "yahoo_condition_code_desc_16": {
+    "message": "雪"
+  },
+  "yahoo_condition_code_desc_17": {
+    "message": "冰雹"
+  },
+  "yahoo_condition_code_desc_18": {
+    "message": "雨夾雪"
+  },
+  "yahoo_condition_code_desc_19": {
+    "message": "沙塵"
+  },
+  "yahoo_condition_code_desc_20": {
+    "message": "霧"
+  },
+  "yahoo_condition_code_desc_21": {
+    "message": "霾"
+  },
+  "yahoo_condition_code_desc_22": {
+    "message": "煙霧"
+  },
+  "yahoo_condition_code_desc_23": {
+    "message": "大風"
+  },
+  "yahoo_condition_code_desc_24": {
+    "message": "大風"
+  },
+  "yahoo_condition_code_desc_25": {
+    "message": "寒冷"
+  },
+  "yahoo_condition_code_desc_26": {
+    "message": "多雲"
+  },
+  "yahoo_condition_code_desc_27": {
+    "message": "大部分多雲"
+  },
+  "yahoo_condition_code_desc_28": {
+    "message": "大部分多雲"
+  },
+  "yahoo_condition_code_desc_29": {
+    "message": "少部分多雲"
+  },
+  "yahoo_condition_code_desc_30": {
+    "message": "少部分多雲"
+  },
+  "yahoo_condition_code_desc_31": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_32": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_33": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_34": {
+    "message": "晴"
+  },
+  "yahoo_condition_code_desc_35": {
+    "message": "雨夾冰雹"
+  },
+  "yahoo_condition_code_desc_36": {
+    "message": "熱"
+  },
+  "yahoo_condition_code_desc_37": {
+    "message": "局部雷雨"
+  },
+  "yahoo_condition_code_desc_38": {
+    "message": "大面積雷雨"
+  },
+  "yahoo_condition_code_desc_39": {
+    "message": "大面積陣雨"
+  },
+  "yahoo_condition_code_desc_40": {
+    "message": "大雨"
+  },
+  "yahoo_condition_code_desc_41": {
+    "message": "大面積陣雪"
+  },
+  "yahoo_condition_code_desc_42": {
+    "message": "大雪"
+  },
+  "yahoo_condition_code_desc_43": {
+    "message": "暴風雪"
+  },
+  "yahoo_condition_code_desc_44": {
+    "message": "不可用"
+  },
+  "yahoo_condition_code_desc_45": {
+    "message": "大面積陣雨"
+  },
+  "yahoo_condition_code_desc_46": {
+    "message": "大面積陣雪"
+  },
+  "yahoo_condition_code_desc_47": {
+    "message": "大面積雷陣雨"
+  },
+  "membership_benefit_remove_ad_rebate": { "message": "移除干擾內容" },
+  "membership_benefit_remove_ad_rebate_subtitle": {
+    "message": "不必看見，也無需繞開"
+  },
+  "membership_benefit_remove_ad_rebate_description": {
+    "message": "開通會員後，新分頁中的廣告與商業推廣內容將自動移除，只留下您主動選擇的內容。您的支持，也讓我們能逐步降低對商業合作收入的依賴，讓產品更貼近您的需要。"
+  },
+  "membership_benefit_monknow_web_subtitle": {
+    "message": "離開擴充功能，不離開常用網站"
+  },
+  "membership_benefit_monknow_web_description": {
+    "message": "無論使用手機、平板或電腦，登入 MONKNOW 網頁版都能檢視已同步的群組和圖示，並直接開啟網站。"
+  },
+  "membership_benefit_monknow_web_open": {
+    "message": "開啟 MONKNOW 網頁版"
+  },
+  "membership_benefit_creative_wallpaper_subtitle": {
+    "message": "不只是一張圖片"
+  },
+  "membership_benefit_creative_wallpaper_description": {
+    "message": "背景裡，也可以藏點好玩的想法。動動滑鼠，換種配色，或再次開啟，發現風景的新變化。我們還會陸續推出更多創意桌布，也歡迎透過電子郵件分享您想看到的風景。"
+  },
+  "membership_benefit_local_wallpaper_subtitle": {
+    "message": "讓喜歡的桌布輪流登場"
+  },
+  "membership_benefit_local_wallpaper_description": {
+    "message": "把喜歡的圖片加入本地桌布庫。會員最多可儲存 $limit$ 張，隨時選一張顯示，或選擇間隔自動輪播。",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "membership_benefit_manual_wallpaper_blur": {
+    "message": "手動調整桌布模糊程度"
+  },
+  "membership_benefit_manual_wallpaper_blur_subtitle": {
+    "message": "清晰一點，柔和一點，都由您決定"
+  },
+  "membership_benefit_manual_wallpaper_blur_description": {
+    "message": "依喜好調整圖片桌布與創意桌布的模糊程度，在保留風景細節與柔和背景之間找到喜歡的效果。待機頁開啟模糊時也適用。"
+  },
+  "membership_benefit_narrow_menu_width": {
+    "message": "調整窄版選單寬度"
+  },
+  "membership_benefit_narrow_menu_width_subtitle": {
+    "message": "再寬一點，剛剛好"
+  },
+  "membership_benefit_narrow_menu_width_description": {
+    "message": "群組名稱總差幾個字才顯示完整？把窄版選單調寬一點，給文字多留些空間。"
+  },
+  "hide_icon_label": { "message": "隱藏圖示名稱" },
+  "membership_benefit_builtin_icon": {
+    "message": "內建圖案免浮水印"
+  },
+  "membership_benefit_builtin_icon_subtitle": {
+    "message": "分組與圖示，都有更多選擇"
+  },
+  "membership_benefit_builtin_icon_description": {
+    "message": "所有內建圖案均可無浮水印顯示。"
+  },
+  "membership_benefit_hide_icon_label": {
+    "message": "隱藏簡易模式下的圖示名稱"
+  },
+  "membership_benefit_hide_icon_label_subtitle": {
+    "message": "熟悉的圖示，一眼就夠"
+  },
+  "membership_benefit_hide_icon_label_description": {
+    "message": "隱藏圖示下方的名稱，釋放文字佔用的空間，讓圖示排列更緊密。"
+  },
+  "membership_benefit_hide_search": { "message": "隱藏搜尋框" },
+  "membership_benefit_hide_search_subtitle": { "message": "少一點，也很好" },
+  "membership_benefit_hide_search_description": {
+    "message": "只留下常用網站與桌布。"
+  },
+  "membership_benefit_custom_search": { "message": "自訂搜尋引擎" },
+  "membership_benefit_custom_search_subtitle": {
+    "message": "又或者，照您的習慣來"
+  },
+  "membership_benefit_custom_search_description": {
+    "message": "新增常用搜尋引擎，隨時切換。"
+  },
+  "show_search_box": { "message": "顯示搜尋框" },
+  "membership_benefit_philosophy": {
+    "message": "工具不該製造更多負擔。我們希望每次開啟新分頁，都能安靜地開始。"
+  },
+  "hide_search_box": { "message": "隱藏搜尋框" },
+  "builtin_icon": {
+    "message": "內建圖案"
+  },
+  "builtin_icon_more": {
+    "message": "更多"
+  },
+  "builtin_icon_field": {
+    "message": "圖案"
+  },
+  "builtin_icon_watermark_description": {
+    "message": "未開通會員時，使用會員圖案會顯示 MK+ 浮水印。"
+  },
+  "builtin_icon_free": {
+    "message": "免費"
+  },
+  "select_builtin_icon": {
+    "message": "選擇圖案"
+  },
+  "builtin_icon_category_work_learning": {
+    "message": "工作與學習"
+  },
+  "builtin_icon_category_tools": {
+    "message": "工具"
+  },
+  "builtin_icon_category_development": {
+    "message": "開發"
+  },
+  "builtin_icon_category_finance": {
+    "message": "金融"
+  },
+  "builtin_icon_category_life": {
+    "message": "生活"
+  },
+  "builtin_icon_category_media": {
+    "message": "娛樂與創作"
+  },
+  "find_website_image": { "message": "從網站尋找圖片" },
+  "find_website_image_hint": { "message": "或者，從網站尋找" },
+  "website_image": { "message": "網站圖片" },
+  "need_website_image_permission": {
+    "message": "請允許存取所有網站，以尋找圖片。"
+  },
+  "website_image_not_found": { "message": "未在網站中找到可用圖片" },
+  "local_wallpaper_library": {
+    "message": "本機桌布庫"
+  },
+  "local_wallpaper_default_slot": {
+    "message": "預設位置"
+  },
+  "local_wallpaper_default_slot_description": {
+    "message": "預設位置用於在未開通會員或所選桌布無法使用時顯示，圖片可隨時更換，位置固定在首位，不可移動或刪除。"
+  },
+  "local_wallpaper_move_forward": {
+    "message": "前移"
+  },
+  "local_wallpaper_move_backward": {
+    "message": "後移"
+  },
+  "local_wallpaper_apply": {
+    "message": "設為目前桌布"
+  },
+  "local_wallpaper_usage": {
+    "message": "已用 $used$ / $limit$",
+    "placeholders": {
+      "used": {
+        "content": "$1"
+      },
+      "limit": {
+        "content": "$2"
+      }
+    }
+  },
+  "local_wallpaper_upload_notice": {
+    "message": "上傳須知"
+  },
+  "local_wallpaper_upload_notice_content": {
+    "message": "桌布圖片將上傳至雲端儲存空間。請勿上傳色情低俗、暴恐、侵權或其他違法違規內容。違反法律法規或儲存服務規則的圖片可能被限制存取，導致無法載入。請自行保留原始檔案。"
+  },
+  "local_wallpaper_delete_confirmation": {
+    "message": "刪除後將從所有裝置的桌布庫中移除，是否繼續？"
+  },
+  "local_wallpaper_shared_interval": {
+    "message": "與官方桌布共用切換間隔。本機桌布庫輪播為 Plus 會員權益。"
+  },
+  "local_wallpaper_plus_description": {
+    "message": "會員可儲存最多 $limit$ 張本機桌布，自由設定自動輪播間隔。",
+    "placeholders": {
+      "limit": {
+        "content": "$1"
+      }
+    }
+  },
+  "local_wallpaper_replace_image": { "message": "更換圖片" },
+  "update_promotion_title": {
+    "message": "有了這些新變化"
+  },
+  "update_promotion_changelog_link": {
+    "message": "查看此版本更新日誌"
+  },
+  "wallpaper_flight": { "message": "飛行" },
+  "wallpaper_flight_variant_islands": { "message": "海島" },
+  "wallpaper_flight_variant_planets": { "message": "星球" },
+  "wallpaper_glide": {
+    "message": "滑行"
+  },
+  "wallpaper_glide_variant_snow_glide": {
+    "message": "滑雪"
+  },
+  "wallpaper_glide_variant_sand_glide": {
+    "message": "滑沙"
+  },
+  "search_suggestions": {
+    "message": "搜尋建議"
+  },
+  "search_suggestions_setting_description": {
+    "message": "輸入關鍵字時，顯示所選服務提供的搜尋建議。能否取得取決於目前的網路環境及服務可用情況。"
+  },
+  "not_used": {
+    "message": "不使用"
+  },
+  "search_suggestions_guide_description": {
+    "message": "可選擇搜尋建議提供者。輸入關鍵字時，擴充功能會直接將關鍵字傳送至該提供者，並顯示傳回的建議。"
+  },
+  "search_suggestions_enable_and_open_settings": {
+    "message": "啟用並前往設定"
+  },
+  "search_suggestions_permission_description": {
+    "message": "允許擴充功能存取 $domain$，以取得該服務的搜尋建議。",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_use_for_now": {
+    "message": "暫不使用"
+  },
+  "search_history": {
+    "message": "搜尋紀錄"
+  },
+  "search_history_setting_description": {
+    "message": "儲存最近 5 筆搜尋紀錄，僅儲存在本機。"
+  },
+  "membership_benefit_search_history_subtitle": {
+    "message": "上次搜尋過的，這次不用再想"
+  },
+  "membership_benefit_search_history_description": {
+    "message": "保留最近 5 筆搜尋紀錄，點選即可再次搜尋。紀錄僅儲存在本機。"
+  },
+  "changelog_version_info": {
+    "message": "版本資訊"
+  },
+  "changelog_current_version": {
+    "message": "目前版本（$version$）",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "changelog_unread_updates": {
+    "message": "未讀更新"
+  },
+  "changelog_full_log": {
+    "message": "完整更新日誌"
+  },
+  "changelog_unread": {
+    "message": "未讀"
+  },
+  "changelog_no_unread": {
+    "message": "沒有未讀更新"
+  },
+  "changelog_view_all": {
+    "message": "查看所有更新"
+  },
+  "changelog_add_icon": {
+    "message": "新增更新日誌圖示"
+  },
+  "changelog_add_icon_confirmation": {
+    "message": "更新日誌圖示將會新增至「$group_name$」群組，方便隨時查看更新。在「$settings_path$」中開啟「$badge_setting$」後，圖示上還會顯示未讀數量。",
+    "placeholders": {
+      "settings_path": {
+        "content": "$1"
+      },
+      "badge_setting": {
+        "content": "$2"
+      },
+      "group_name": {
+        "content": "$3"
+      }
+    }
+  },
+  "changelog_mark_all_read": {
+    "message": "全部標為已讀"
+  },
+  "daily_picks": {
+    "message": "每日精選"
+  },
+  "daily_picks_wallpaper_info": {
+    "message": "桌布資訊"
+  },
+  "daily_picks_open_original_image": {
+    "message": "開啟原圖"
+  },
+  "daily_picks_open_source": {
+    "message": "瞭解這張桌布"
+  },
+  "daily_picks_preferred_region": {
+    "message": "偏好地區"
+  },
+  "daily_picks_source_with_region": {
+    "message": "來源：$source$（$region$）",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      },
+      "region": {
+        "content": "$2"
+      }
+    }
+  },
+  "daily_picks_published_at": {
+    "message": "發布時間：$time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily_picks_source": {
+    "message": "來源：$source$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  }
+}
